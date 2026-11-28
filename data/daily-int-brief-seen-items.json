@@ -1,47 +1,5 @@
 {
   "seen_urls": {
-    "2ac80c657999bd25": {
-      "url": "https://thehackernews.com/2026/08/berlin-refuses-to-pay-hackers-who-stole.html",
-      "title": "Berlin Refuses to Pay Hackers Who Stole Data From the City's State Network",
-      "source": "The Hacker News",
-      "seen_at": "2026-08-29T20:24:33.596359+01:00",
-      "brief_slug": "2026-08-29-2024-weekend-lookout-extortion-headlines-website-takeovers-and-exposed-dev-tools"
-    },
-    "5688b35d77474624": {
-      "url": "https://www.bleepingcomputer.com/news/security/over-8-300-gitea-servers-vulnerable-to-code-execution-attacks/",
-      "title": "Over 8,300 Gitea servers vulnerable to code execution attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-08-29T20:24:33.596359+01:00",
-      "brief_slug": "2026-08-29-2024-weekend-lookout-extortion-headlines-website-takeovers-and-exposed-dev-tools"
-    },
-    "20d327a204a5298e": {
-      "url": "https://thehackernews.com/2026/08/five-critical-wordpress-plugin-and.html",
-      "title": "Five Critical WordPress Plugin and Theme Flaws Enable Site Takeover or RCE",
-      "source": "The Hacker News",
-      "seen_at": "2026-08-29T20:24:33.596359+01:00",
-      "brief_slug": "2026-08-29-2024-weekend-lookout-extortion-headlines-website-takeovers-and-exposed-dev-tools"
-    },
-    "c079f13fec47f90b": {
-      "url": "https://thehackernews.com/2026/08/critical-cpanel-flaw-could-let-one.html",
-      "title": "Critical cPanel Flaw Could Let One Hosting Customer Take Root Control of a Whole Server",
-      "source": "The Hacker News",
-      "seen_at": "2026-08-29T20:24:33.596359+01:00",
-      "brief_slug": "2026-08-29-2024-weekend-lookout-extortion-headlines-website-takeovers-and-exposed-dev-tools"
-    },
-    "e7fd30e89bca0fc1": {
-      "url": "https://thehackernews.com/2026/08/terminalfix-uses-fake-cloudflare.html",
-      "title": "TerminalFix Uses Fake Cloudflare CAPTCHAs to Deploy Reverse-Tunnel Backdoor",
-      "source": "The Hacker News",
-      "seen_at": "2026-08-30T13:52:32.207992+01:00",
-      "brief_slug": "2026-08-30-1352-today-s-sme-lookout-fake-cloudflare-captcha-pages-telling-staff-to-run-a-command"
-    },
-    "4543ccb8e5635911": {
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-releases-second-emergency-patch-for-exploited-flaws/",
-      "title": "PaperCut releases second emergency patch for exploited flaws",
-      "source": "BleepingComputer",
-      "seen_at": "2026-08-30T13:52:32.207992+01:00",
-      "brief_slug": "2026-08-30-1352-today-s-sme-lookout-fake-cloudflare-captcha-pages-telling-staff-to-run-a-command"
-    },
     "e972cc9952948fa0": {
       "url": "https://www.bleepingcomputer.com/news/security/chrome-web-store-extensions-caught-stealing-crypto-browser-data/",
       "title": "Chrome Web Store extensions caught stealing crypto, browser data",
@@ -5088,9 +5046,43 @@
       "source": "BleepingComputer",
       "seen_at": "2026-11-27T17:26:58.082927+00:00",
       "brief_slug": "2026-11-27-1726-today-s-sme-cyber-lookout-tampered-downloads-rogue-apps-and-active-web-perimeter"
+    },
+    "dfa374b101675a2c": {
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "title": "pCloud confirms password manager hack after suspicious login alerts",
+      "source": "BleepingComputer",
+      "seen_at": "2026-11-28T16:09:26.182260+00:00",
+      "brief_slug": "2026-11-28-1609-password-manager-incident-compromised-windows-utilities-sme-account-takeover-and"
+    },
+    "98be6a877e816947": {
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "source": "The Hacker News",
+      "seen_at": "2026-11-28T16:09:26.182260+00:00",
+      "brief_slug": "2026-11-28-1609-password-manager-incident-compromised-windows-utilities-sme-account-takeover-and"
+    },
+    "f8b6c594d05d4108": {
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "source": "BleepingComputer",
+      "seen_at": "2026-11-28T16:09:26.182260+00:00",
+      "brief_slug": "2026-11-28-1609-password-manager-incident-compromised-windows-utilities-sme-account-takeover-and"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-11-28-1609-password-manager-incident-compromised-windows-utilities-sme-account-takeover-and",
+      "headline": "Password manager incident + compromised Windows utilities: SME account takeover and supply-chain risk",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams and trusted-software download risk",
+      "published_at": "2026-11-28T16:09:26.182260+00:00",
+      "published_label": "Saturday 28 November 2026, 16:09 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+        "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+        "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+      ]
+    },
     {
       "slug": "2026-11-27-1726-today-s-sme-cyber-lookout-tampered-downloads-rogue-apps-and-active-web-perimeter",
       "headline": "Today’s SME cyber lookout: tampered downloads, rogue apps, and active web/perimeter attacks",
@@ -7470,32 +7462,6 @@
         "https://www.bleepingcomputer.com/news/security/chrome-web-store-extensions-caught-stealing-crypto-browser-data/",
         "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-warns-infostealer-malware-is-hijacking-claude-sessions-to-drain-usage/",
         "https://www.bleepingcomputer.com/news/security/fulcrumsec-claims-manchester-airports-hack-theft-of-86-gb-of-data/"
-      ]
-    },
-    {
-      "slug": "2026-08-30-1352-today-s-sme-lookout-fake-cloudflare-captcha-pages-telling-staff-to-run-a-command",
-      "headline": "Today’s SME lookout: fake “Cloudflare CAPTCHA” pages telling staff to run a command",
-      "risk_level": "High",
-      "todays_lookout": "Phishing and fake verification prompts leading to device takeover",
-      "published_at": "2026-08-30T13:52:32.207992+01:00",
-      "published_label": "Sunday 30 August 2026, 13:52 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/08/terminalfix-uses-fake-cloudflare.html",
-        "https://www.bleepingcomputer.com/news/security/papercut-releases-second-emergency-patch-for-exploited-flaws/"
-      ]
-    },
-    {
-      "slug": "2026-08-29-2024-weekend-lookout-extortion-headlines-website-takeovers-and-exposed-dev-tools",
-      "headline": "Weekend lookout: extortion headlines, website takeovers and exposed dev tools",
-      "risk_level": "High",
-      "todays_lookout": "Supplier/hosting and website compromise risk (plus extortion-themed scam follow-ons)",
-      "published_at": "2026-08-29T20:24:33.596359+01:00",
-      "published_label": "Saturday 29 August 2026, 20:24 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/08/berlin-refuses-to-pay-hackers-who-stole.html",
-        "https://www.bleepingcomputer.com/news/security/over-8-300-gitea-servers-vulnerable-to-code-execution-attacks/",
-        "https://thehackernews.com/2026/08/five-critical-wordpress-plugin-and.html",
-        "https://thehackernews.com/2026/08/critical-cpanel-flaw-could-let-one.html"
       ]
     }
   ]
