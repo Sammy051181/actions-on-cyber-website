@@ -1,33 +1,5 @@
 {
   "seen_urls": {
-    "569d8f31eca67b33": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-exchange-online-outage-causes-email-failures-auth-issues/",
-      "title": "Microsoft Exchange Online outage causes email failures, auth issues",
-      "source": "BleepingComputer",
-      "seen_at": "2026-08-31T22:28:30.137097+01:00",
-      "brief_slug": "2026-08-31-2228-today-s-smb-cyber-brief-microsoft-365-email-disruption-fake-captcha-clickfix-sca"
-    },
-    "aab94ee8133c548e": {
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-terminalfix-attacks-deploying-reverse-tunnels/",
-      "title": "Microsoft warns of TerminalFix attacks deploying reverse tunnels",
-      "source": "BleepingComputer",
-      "seen_at": "2026-08-31T22:28:30.137097+01:00",
-      "brief_slug": "2026-08-31-2228-today-s-smb-cyber-brief-microsoft-365-email-disruption-fake-captcha-clickfix-sca"
-    },
-    "cbe1eb1a526e86a5": {
-      "url": "https://thehackernews.com/2026/08/north-korean-job-fraud-expands-beyond.html",
-      "title": "North Korean Job Fraud Expands Beyond IT Into Healthcare and Sales",
-      "source": "The Hacker News",
-      "seen_at": "2026-08-31T22:28:30.137097+01:00",
-      "brief_slug": "2026-08-31-2228-today-s-smb-cyber-brief-microsoft-365-email-disruption-fake-captcha-clickfix-sca"
-    },
-    "aa5f3d24601269a6": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-asks-users-to-ignore-antivirus-is-turned-off-errors/",
-      "title": "Microsoft asks users to ignore 'Antivirus is turned off' errors",
-      "source": "BleepingComputer",
-      "seen_at": "2026-08-31T22:28:30.137097+01:00",
-      "brief_slug": "2026-08-31-2228-today-s-smb-cyber-brief-microsoft-365-email-disruption-fake-captcha-clickfix-sca"
-    },
     "6a32dcc2b873f122": {
       "url": "https://thehackernews.com/2026/09/threat-actors-dont-want-better-attacks.html",
       "title": "Threat Actors Don’t Want Better Attacks. They Want Repeatable Ones",
@@ -5053,9 +5025,27 @@
       "source": "BleepingComputer",
       "seen_at": "2026-11-29T16:13:47.092252+00:00",
       "brief_slug": "2026-11-29-1613-weekend-watch-breach-driven-phishing-and-fake-account-issues-messages"
+    },
+    "f5da9e15c2fe7add": {
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "source": "BleepingComputer",
+      "seen_at": "2026-11-29T22:41:40.566563+00:00",
+      "brief_slug": "2026-11-29-2241-dark-web-monitoring-prompt-check-for-exposed-logins-sessions-and-api-keys"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-11-29-2241-dark-web-monitoring-prompt-check-for-exposed-logins-sessions-and-api-keys",
+      "headline": "Dark web monitoring prompt: check for exposed logins, sessions and API keys",
+      "risk_level": "Moderate",
+      "todays_lookout": "Account takeover and data access via leaked credentials, session cookies and API keys",
+      "published_at": "2026-11-29T22:41:40.566563+00:00",
+      "published_label": "Sunday 29 November 2026, 22:41 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+      ]
+    },
     {
       "slug": "2026-11-29-1613-weekend-watch-breach-driven-phishing-and-fake-account-issues-messages",
       "headline": "Weekend watch: breach-driven phishing and fake ‘account issues’ messages",
@@ -7432,20 +7422,6 @@
         "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-confirms-chatgpt-outage-as-users-report-errors/",
         "https://thehackernews.com/2026/09/attackers-steal-metr-api-key-and.html",
         "https://thehackernews.com/2026/09/attackers-exploit-critical-langflow-and.html"
-      ]
-    },
-    {
-      "slug": "2026-08-31-2228-today-s-smb-cyber-brief-microsoft-365-email-disruption-fake-captcha-clickfix-sca",
-      "headline": "Today’s SMB cyber brief: Microsoft 365 email disruption + fake CAPTCHA ‘ClickFix’ scams",
-      "risk_level": "High",
-      "todays_lookout": "Cloud disruption scams and fake ‘CAPTCHA’ command-run phishing",
-      "published_at": "2026-08-31T22:28:30.137097+01:00",
-      "published_label": "Monday 31 August 2026, 22:28 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-exchange-online-outage-causes-email-failures-auth-issues/",
-        "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-terminalfix-attacks-deploying-reverse-tunnels/",
-        "https://thehackernews.com/2026/08/north-korean-job-fraud-expands-beyond.html",
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-asks-users-to-ignore-antivirus-is-turned-off-errors/"
       ]
     }
   ]

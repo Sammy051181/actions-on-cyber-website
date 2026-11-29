@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Dark web monitoring prompt: check for exposed logins, sessions and API keys | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" style="display:flex;align-items:center;text-decoration:none;">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+        style="width:220px !important;max-width:220px !important;height:auto !important;display:block !important;object-fit:contain !important;"
+      />
+    </a>
+
+    <nav class="nav">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Dark web monitoring prompt: check for exposed logins, sessions and API keys</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">Moderate</span>
+        <span>Sunday 29 November 2026, 22:41 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Account takeover and data access via leaked credentials, session cookies and API keys
+        </div>
+
+        <h2>What to look out for today</h2>
+<p>A practical weekend prompt: review whether your organisation is monitoring for leaked <strong>email/password pairs</strong>, <strong>stolen session cookies</strong> ("you’re logged in without a password"), and <strong>exposed API keys</strong>. These are common ways attackers get into Microsoft 365/Google, accounting platforms, CRMs, email marketing tools and cloud dashboards.</p>
+<ul>
+  <li>Check if your business has any form of dark web/credential monitoring enabled (via your IT provider, insurer, Microsoft/Google add-ons, or a specialist service).</li>
+  <li>Decide who receives alerts and what the response process is (reset, revoke sessions, rotate keys, notify users, review logs).</li>
+</ul>
+
+<h2>Why this matters to smaller businesses</h2>
+<p>SMEs are heavily dependent on SaaS (email, file storage, finance, payroll, booking systems). A single compromised account or exposed API key can lead to:</p>
+<ul>
+  <li><strong>Invoice fraud</strong> (attackers watch email threads and change bank details).</li>
+  <li><strong>Data theft</strong> (client lists, HR files, contracts).</li>
+  <li><strong>Business disruption</strong> (email lockout, mailbox rules, deleted data, ransomware entry).</li>
+  <li><strong>Supplier/partner impact</strong> if your compromised mailbox is used to phish others.</li>
+</ul>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>Users reporting they were <strong>logged out of email</strong> or prompted to re-login unexpectedly.</li>
+  <li><strong>MFA prompts</strong> the user didn’t initiate (especially repeated prompts).</li>
+  <li>New or changed <strong>email forwarding rules</strong> or "inbox rules".</li>
+  <li>Unfamiliar <strong>API keys</strong>, integrations, or app authorisations connected to key systems.</li>
+  <li>Finance team sees <strong>last-minute payment detail changes</strong> or odd “urgent” payment requests.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Credential stuffing</strong>: trying leaked passwords on your Microsoft 365/Google and other tools (especially if passwords are reused).</li>
+  <li><strong>Session hijacking</strong>: using stolen session cookies to bypass passwords (and sometimes bypass MFA depending on the service and situation).</li>
+  <li><strong>API key abuse</strong>: using exposed keys to access data, send emails, pull backups, or pivot into other connected systems.</li>
+  <li><strong>Targeted phishing</strong>: contacting staff with believable messages using information found in underground discussions or breach dumps.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Confirm monitoring</strong>: Do you have any alerting for leaked credentials for your company domain(s) and key brand names?</li>
+  <li><strong>Revoke sessions</strong> for any suspected accounts and force password resets where needed (don’t just change the password and hope).</li>
+  <li><strong>Check mail rules</strong> for finance and leadership mailboxes (forwarding, delete rules, hidden folders).</li>
+  <li><strong>Inventory API keys</strong>: list what exists, what it connects to, who owns it, and rotate any keys that are unknown, shared, or long-lived.</li>
+  <li><strong>Remind staff</strong>: never approve unexpected MFA prompts; report them immediately.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Do we have <strong>dark web / breached credential monitoring</strong> for our domain(s)? What does it cover (passwords, cookies/sessions, API keys)?</li>
+  <li>What is our <strong>standard response playbook</strong> when a credential leak is detected (time-to-action, who is notified, what gets checked)?</li>
+  <li>Can you show us how we <strong>revoke active sessions</strong> and review <strong>sign-in activity</strong> for Microsoft 365/Google?</li>
+  <li>How are we controlling and rotating <strong>API keys</strong> and third-party app connections to critical systems?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>Not a patch-driven story today. The main risk is account compromise and key/session hygiene across your SaaS tools—focus on monitoring, access controls and a clear response process.</p>
+
+        <h2>One action today</h2>
+        <p>Confirm (or enable) breached-credential monitoring for your company email domain and set a clear internal owner for alerts and response.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>CTA: Use the Actions On Cyber checklist &quot;Account takeover readiness: MFA, session control, and mailbox rule checks&quot;</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/" rel="noopener noreferrer">Webz.io launches self-service dark web APIs with free monthly credits</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+</body>
+</html>
