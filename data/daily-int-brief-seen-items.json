@@ -1,40 +1,5 @@
 {
   "seen_urls": {
-    "6a32dcc2b873f122": {
-      "url": "https://thehackernews.com/2026/09/threat-actors-dont-want-better-attacks.html",
-      "title": "Threat Actors Don’t Want Better Attacks. They Want Repeatable Ones",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-01T13:34:02.788474+01:00",
-      "brief_slug": "2026-09-01-1334-today-s-smb-cyber-lookout-helpful-fix-it-pages-payment-tampering-and-ai-saas-dis"
-    },
-    "3b9bb67e082f2d3b": {
-      "url": "https://cloud.google.com/blog/topics/threat-intelligence/financially-motivated-threat-actor-breeze-comet-targets-brazil/",
-      "title": "Financially Motivated Threat Actor BREEZE COMET Targets Brazil",
-      "source": "Google Threat Intelligence",
-      "seen_at": "2026-09-01T13:34:02.788474+01:00",
-      "brief_slug": "2026-09-01-1334-today-s-smb-cyber-lookout-helpful-fix-it-pages-payment-tampering-and-ai-saas-dis"
-    },
-    "07a313d89eaa7840": {
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-confirms-chatgpt-outage-as-users-report-errors/",
-      "title": "OpenAI confirms ChatGPT outage as users report errors",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-01T13:34:02.788474+01:00",
-      "brief_slug": "2026-09-01-1334-today-s-smb-cyber-lookout-helpful-fix-it-pages-payment-tampering-and-ai-saas-dis"
-    },
-    "651b2a34295b4d12": {
-      "url": "https://thehackernews.com/2026/09/attackers-steal-metr-api-key-and.html",
-      "title": "Attackers Steal METR API Key and Consume AI Credits Worth About $600,000",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-01T13:34:02.788474+01:00",
-      "brief_slug": "2026-09-01-1334-today-s-smb-cyber-lookout-helpful-fix-it-pages-payment-tampering-and-ai-saas-dis"
-    },
-    "9d1d25eb12ecc8ff": {
-      "url": "https://thehackernews.com/2026/09/attackers-exploit-critical-langflow-and.html",
-      "title": "Attackers Exploit Critical Langflow and Rails Flaws in Credential-Probing and C2 Activity",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-01T13:34:02.788474+01:00",
-      "brief_slug": "2026-09-01-1334-today-s-smb-cyber-lookout-helpful-fix-it-pages-payment-tampering-and-ai-saas-dis"
-    },
     "dff23f3c8b114063": {
       "url": "https://thehackernews.com/2026/09/breeze-comet-executes-hundreds-of.html",
       "title": "Breeze Comet Executes Hundreds of Fraudulent Transactions via Brazilian Payment Systems",
@@ -5032,9 +4997,51 @@
       "source": "BleepingComputer",
       "seen_at": "2026-11-29T22:41:40.566563+00:00",
       "brief_slug": "2026-11-29-2241-dark-web-monitoring-prompt-check-for-exposed-logins-sessions-and-api-keys"
+    },
+    "79820743db7c5dda": {
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "source": "BleepingComputer",
+      "seen_at": "2026-11-30T20:13:21.915065+00:00",
+      "brief_slug": "2026-11-30-2013-today-s-smb-cyber-brief-domain-dns-supplier-breach-risk-wordpress-site-takeovers"
+    },
+    "d786a04e5e925c3e": {
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "source": "The Hacker News",
+      "seen_at": "2026-11-30T20:13:21.915065+00:00",
+      "brief_slug": "2026-11-30-2013-today-s-smb-cyber-brief-domain-dns-supplier-breach-risk-wordpress-site-takeovers"
+    },
+    "06e868b9b2484433": {
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "source": "BleepingComputer",
+      "seen_at": "2026-11-30T20:13:21.915065+00:00",
+      "brief_slug": "2026-11-30-2013-today-s-smb-cyber-brief-domain-dns-supplier-breach-risk-wordpress-site-takeovers"
+    },
+    "e523f01cbecc3cd8": {
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "source": "BleepingComputer",
+      "seen_at": "2026-11-30T20:13:21.915065+00:00",
+      "brief_slug": "2026-11-30-2013-today-s-smb-cyber-brief-domain-dns-supplier-breach-risk-wordpress-site-takeovers"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-11-30-2013-today-s-smb-cyber-brief-domain-dns-supplier-breach-risk-wordpress-site-takeovers",
+      "headline": "Today’s SMB Cyber Brief: domain/DNS supplier breach risk, WordPress site takeovers, and credential theft",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams + website takeovers + credential theft",
+      "published_at": "2026-11-30T20:13:21.915065+00:00",
+      "published_label": "Monday 30 November 2026, 20:13 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+        "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+        "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
+      ]
+    },
     {
       "slug": "2026-11-29-2241-dark-web-monitoring-prompt-check-for-exposed-logins-sessions-and-api-keys",
       "headline": "Dark web monitoring prompt: check for exposed logins, sessions and API keys",
@@ -7407,21 +7414,6 @@
         "https://thehackernews.com/2026/09/breeze-comet-executes-hundreds-of.html",
         "https://thehackernews.com/2026/09/iranian-hackers-pose-as-recruiters-to.html",
         "https://www.bleepingcomputer.com/news/security/critical-langflow-flaw-exploited-to-steal-openai-and-aws-keys/"
-      ]
-    },
-    {
-      "slug": "2026-09-01-1334-today-s-smb-cyber-lookout-helpful-fix-it-pages-payment-tampering-and-ai-saas-dis",
-      "headline": "Today’s SMB cyber lookout: “helpful” fix-it pages, payment tampering, and AI/SaaS disruption",
-      "risk_level": "High",
-      "todays_lookout": "Repeatable social engineering leading to account takeover and payment fraud, plus SaaS/AI service disruption and API key misuse",
-      "published_at": "2026-09-01T13:34:02.788474+01:00",
-      "published_label": "Tuesday 01 September 2026, 13:34 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/threat-actors-dont-want-better-attacks.html",
-        "https://cloud.google.com/blog/topics/threat-intelligence/financially-motivated-threat-actor-breeze-comet-targets-brazil/",
-        "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-confirms-chatgpt-outage-as-users-report-errors/",
-        "https://thehackernews.com/2026/09/attackers-steal-metr-api-key-and.html",
-        "https://thehackernews.com/2026/09/attackers-exploit-critical-langflow-and.html"
       ]
     }
   ]

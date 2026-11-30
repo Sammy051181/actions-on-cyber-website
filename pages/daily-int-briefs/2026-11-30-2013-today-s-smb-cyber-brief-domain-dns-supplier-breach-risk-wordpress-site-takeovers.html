@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Today’s SMB Cyber Brief: domain/DNS supplier breach risk, WordPress site takeovers, and credential theft | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" style="display:flex;align-items:center;text-decoration:none;">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+        style="width:220px !important;max-width:220px !important;height:auto !important;display:block !important;object-fit:contain !important;"
+      />
+    </a>
+
+    <nav class="nav">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Today’s SMB Cyber Brief: domain/DNS supplier breach risk, WordPress site takeovers, and credential theft</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Monday 30 November 2026, 20:13 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Supplier incident scams + website takeovers + credential theft
+        </div>
+
+        <h2>What to look out for today</h2>
+<p><strong>1) Supplier risk: easyDNS breach.</strong> Reporting says the domain/DNS provider easyDNS suffered a breach, exposing some customer data and <strong>AWS keys</strong> customers stored with the provider, with reports of misuse.</p>
+<p><strong>2) Website takeovers: active attacks on a popular WordPress plugin.</strong> Attackers are reported to be actively exploiting a critical issue in the <strong>WP Rocket</strong> plugin to break into WordPress sites.</p>
+<p><strong>3) Credential theft at scale.</strong> An AI-assisted campaign (“React2Keys”) is reported to have stolen large numbers of credentials across hundreds of organisations.</p>
+
+<h2>Why this matters to smaller businesses</h2>
+<ul>
+  <li><strong>Domain/DNS providers are a single point of failure.</strong> If a registrar/DNS account is accessed, attackers may redirect your website or email, hijack subdomains, or disrupt services that rely on DNS.</li>
+  <li><strong>WordPress is a business-critical front door.</strong> A compromised website can be used to steal customer data, redirect visitors to scams, send spam, or host malware—damaging trust and potentially causing downtime.</li>
+  <li><strong>Stolen passwords fuel fraud.</strong> Credentials are commonly reused to access Microsoft 365/Google Workspace, accounting platforms, payroll, and banking portals.</li>
+</ul>
+
+<h2>Warning signs</h2>
+<ul>
+  <li><strong>Unexpected domain/DNS changes</strong>: alerts about nameserver updates, new DNS records, new admin users, or changes you didn’t request.</li>
+  <li><strong>Website symptoms</strong>: sudden redirects, new admin accounts in WordPress, unexplained plugin/theme changes, new files, or a spike in spam/outbound traffic.</li>
+  <li><strong>Account security alerts</strong>: password reset emails you didn’t initiate, MFA prompts you didn’t approve, or logins from unusual locations.</li>
+  <li><strong>Increased “supplier support” emails</strong>: messages claiming you must “re-verify” your registrar/DNS account, “secure your AWS keys”, or “confirm billing” urgently.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Supplier-incident impersonation</strong>: criminals use breach news as a hook to send convincing phishing emails and get you to hand over registrar, email, or cloud logins.</li>
+  <li><strong>DNS hijack for payment fraud</strong>: redirecting traffic to lookalike sites or intercepting email flows to insert fake invoice/payment instructions.</li>
+  <li><strong>WordPress foothold to wider compromise</strong>: a website breach can become a stepping stone into email accounts, customer databases, or connected third-party tools.</li>
+  <li><strong>Credential reuse</strong>: stolen passwords are tried against Microsoft 365/Google, accounting/payroll, and remote access tools.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Check your domain/DNS account security</strong>: confirm who has admin access, turn on MFA (prefer authenticator app), and review recent account activity and DNS changes.</li>
+  <li><strong>If you use easyDNS</strong>: treat this as a prompt to review your account immediately, rotate any secrets you stored with a third party (especially cloud keys), and monitor for unusual DNS/hosting activity.</li>
+  <li><strong>For WordPress sites</strong>: confirm who owns plugin updates, check whether WP Rocket is in use, and ensure you can restore from a known-good backup.</li>
+  <li><strong>Reduce password damage</strong>: enforce unique passwords for email, website admin, and finance tools; ensure MFA is enabled on all admin and finance accounts.</li>
+  <li><strong>Brief staff</strong>: remind teams that supplier-breach “verification” emails are a common scam—never use links in emails to sign in; type the known address instead.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Do we have <strong>registrar lock</strong> / equivalent protection enabled, and who can approve domain/DNS changes?</li>
+  <li>How do we <strong>monitor DNS changes</strong> and get alerted immediately (including outside office hours)?</li>
+  <li>Which of our websites run <strong>WordPress</strong>, and do any use <strong>WP Rocket</strong>? Who is responsible for updates and verification?</li>
+  <li>What’s our <strong>restore plan</strong> for the website (RPO/RTO), and when was the last successful restore test?</li>
+  <li>What controls do we have to reduce <strong>credential theft impact</strong> (MFA coverage, admin separation, conditional access, password manager)?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>If your business website uses WordPress, ask your web support to urgently review the reported active exploitation affecting the <strong>WP Rocket</strong> plugin and confirm whether you’re exposed. The key SME takeaway: ensure updates are owned, timely, and backed by a tested rollback/restore plan in case an update or compromise causes disruption.</p>
+
+        <h2>One action today</h2>
+        <p>Review and lock down your domain/DNS account today: verify admin users, enable MFA, and check for any unexpected DNS or nameserver changes.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber checklist: “Invoice &amp; payment change scam controls (supplier email compromise and verification steps)”</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/" rel="noopener noreferrer">easyDNS data breach exposes customer personal info, AWS keys</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html" rel="noopener noreferrer">easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/" rel="noopener noreferrer">Hackers exploit critical WordPress WP Rocket flaw to breach sites</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/" rel="noopener noreferrer">AI-powered React2Keys campaign steals secrets from 400 organizations</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+</body>
+</html>
