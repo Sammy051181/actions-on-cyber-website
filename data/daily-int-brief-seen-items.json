@@ -1,89 +1,5 @@
 {
   "seen_urls": {
-    "dff23f3c8b114063": {
-      "url": "https://thehackernews.com/2026/09/breeze-comet-executes-hundreds-of.html",
-      "title": "Breeze Comet Executes Hundreds of Fraudulent Transactions via Brazilian Payment Systems",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-01T20:23:15.075224+01:00",
-      "brief_slug": "2026-09-01-2023-today-s-smb-cyber-brief-payment-fraud-recruiter-phishing-and-cloud-api-key-theft"
-    },
-    "733c36767b10aa78": {
-      "url": "https://thehackernews.com/2026/09/iranian-hackers-pose-as-recruiters-to.html",
-      "title": "Iranian Hackers Pose as Recruiters to Deliver Cross-Platform RATs Through Coding Tests",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-01T20:23:15.075224+01:00",
-      "brief_slug": "2026-09-01-2023-today-s-smb-cyber-brief-payment-fraud-recruiter-phishing-and-cloud-api-key-theft"
-    },
-    "7de4b68209c1337a": {
-      "url": "https://www.bleepingcomputer.com/news/security/critical-langflow-flaw-exploited-to-steal-openai-and-aws-keys/",
-      "title": "Critical Langflow flaw exploited to steal OpenAI and AWS keys",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-01T20:23:15.075224+01:00",
-      "brief_slug": "2026-09-01-2023-today-s-smb-cyber-brief-payment-fraud-recruiter-phishing-and-cloud-api-key-theft"
-    },
-    "9b6ec5da13192415": {
-      "url": "https://thehackernews.com/2026/09/attackers-exploit-critical-switchvox.html",
-      "title": "Attackers Exploit Critical Switchvox Flaw to Deploy Reverse Shells Without Credentials",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-02T13:06:41.364082+01:00",
-      "brief_slug": "2026-09-02-1306-smb-cyber-brief-uk-voip-remote-access-attacks-admin-tool-abuse-email-security-fa"
-    },
-    "dac4f90cb8aa9351": {
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-actively-exploited-sma1000-zero-day-flaws/",
-      "title": "SonicWall warns of actively exploited SMA1000 zero-day flaws",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-02T13:06:41.364082+01:00",
-      "brief_slug": "2026-09-02-1306-smb-cyber-brief-uk-voip-remote-access-attacks-admin-tool-abuse-email-security-fa"
-    },
-    "da2eb27b1ffaee0f": {
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-abuse-faronics-deploy-admin-tool-to-install-screenconnect/",
-      "title": "Hackers abuse Faronics Deploy admin tool to install ScreenConnect",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-02T13:06:41.364082+01:00",
-      "brief_slug": "2026-09-02-1306-smb-cyber-brief-uk-voip-remote-access-attacks-admin-tool-abuse-email-security-fa"
-    },
-    "c3b88164550175d9": {
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-defender-flags-legitimate-google-search-links-as-malicious/",
-      "title": "Microsoft Defender flags legitimate Google search links as malicious",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-02T13:06:41.364082+01:00",
-      "brief_slug": "2026-09-02-1306-smb-cyber-brief-uk-voip-remote-access-attacks-admin-tool-abuse-email-security-fa"
-    },
-    "711c1fe7b578c0ad": {
-      "url": "https://www.bleepingcomputer.com/news/security/dropbox-accounts-breached-through-lenovo-email-verification-flaw/",
-      "title": "Dropbox accounts breached through Lenovo email verification flaw",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-02T17:34:02.685014+01:00",
-      "brief_slug": "2026-09-02-1734-smb-cyber-intelligence-brief-account-takeover-risk-freelancer-phishing-and-mobil"
-    },
-    "c7121520f5a9a11f": {
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-russian-for-infecting-80-000-freelancers-with-malware/",
-      "title": "US charges Russian for infecting 80,000 freelancers with malware",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-02T17:34:02.685014+01:00",
-      "brief_slug": "2026-09-02-1734-smb-cyber-intelligence-brief-account-takeover-risk-freelancer-phishing-and-mobil"
-    },
-    "eb3bb052eba218a5": {
-      "url": "https://thehackernews.com/2026/09/extradited-russian-hacker-faces-charges.html",
-      "title": "Extradited Russian Hacker Faces Charges Over Excel Malware Campaign That Infected Thousands",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-02T17:34:02.685014+01:00",
-      "brief_slug": "2026-09-02-1734-smb-cyber-intelligence-brief-account-takeover-risk-freelancer-phishing-and-mobil"
-    },
-    "43ff6a4cc6fb5f58": {
-      "url": "https://thehackernews.com/2026/09/meta-ads-push-streamrat-android-trojan.html",
-      "title": "Meta Ads Push StreamRat Android Trojan That Can Gain Near-Complete Device Control",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-02T17:34:02.685014+01:00",
-      "brief_slug": "2026-09-02-1734-smb-cyber-intelligence-brief-account-takeover-risk-freelancer-phishing-and-mobil"
-    },
-    "15866317f6d1df5c": {
-      "url": "https://www.cisa.gov/resources-tools/resources/communicating-under-pressure-best-practices-service-providers",
-      "title": "Communicating Under Pressure: Best Practices for Service Providers",
-      "source": "CISA Cybersecurity Advisories",
-      "seen_at": "2026-09-02T17:34:02.685014+01:00",
-      "brief_slug": "2026-09-02-1734-smb-cyber-intelligence-brief-account-takeover-risk-freelancer-phishing-and-mobil"
-    },
     "28b73ab004907150": {
       "url": "https://thehackernews.com/2026/09/shai-huluds-reach-just-grew-to-469.html",
       "title": "Shai-Hulud's Reach Just Grew to 469 Credential Locations. Here's What That Means",
@@ -5025,9 +4941,67 @@
       "source": "BleepingComputer",
       "seen_at": "2026-11-30T20:13:21.915065+00:00",
       "brief_slug": "2026-11-30-2013-today-s-smb-cyber-brief-domain-dns-supplier-breach-risk-wordpress-site-takeovers"
+    },
+    "744d07f6ce5a9000": {
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-02T04:25:52.814836+00:00",
+      "brief_slug": "2026-12-02-0425-supplier-breach-follow-on-scams-mfa-fraud-pressure-malware-lures-targeting-every"
+    },
+    "7e47f8e33ee47557": {
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-02T04:25:52.814836+00:00",
+      "brief_slug": "2026-12-02-0425-supplier-breach-follow-on-scams-mfa-fraud-pressure-malware-lures-targeting-every"
+    },
+    "b852217eb127e542": {
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-02T04:25:52.814836+00:00",
+      "brief_slug": "2026-12-02-0425-supplier-breach-follow-on-scams-mfa-fraud-pressure-malware-lures-targeting-every"
+    },
+    "f050259bd330d896": {
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-02T04:25:52.814836+00:00",
+      "brief_slug": "2026-12-02-0425-supplier-breach-follow-on-scams-mfa-fraud-pressure-malware-lures-targeting-every"
+    },
+    "461d139653d3040a": {
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "title": "Nextgen Healthcare Mirth Connect",
+      "source": "CISA Cybersecurity Advisories",
+      "seen_at": "2026-12-02T04:25:52.814836+00:00",
+      "brief_slug": "2026-12-02-0425-supplier-breach-follow-on-scams-mfa-fraud-pressure-malware-lures-targeting-every"
+    },
+    "e0b15f17e88bdd76": {
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "source": "CISA Cybersecurity Advisories",
+      "seen_at": "2026-12-02T04:25:52.814836+00:00",
+      "brief_slug": "2026-12-02-0425-supplier-breach-follow-on-scams-mfa-fraud-pressure-malware-lures-targeting-every"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-02-0425-supplier-breach-follow-on-scams-mfa-fraud-pressure-malware-lures-targeting-every",
+      "headline": "Supplier breach follow-on scams + MFA fraud pressure + malware lures targeting everyday work",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams, identity/MFA fraud, and malware lures via developer/AI platforms",
+      "published_at": "2026-12-02T04:25:52.814836+00:00",
+      "published_label": "Wednesday 02 December 2026, 04:25 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+        "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+        "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+        "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+        "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+        "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
+      ]
+    },
     {
       "slug": "2026-11-30-2013-today-s-smb-cyber-brief-domain-dns-supplier-breach-risk-wordpress-site-takeovers",
       "headline": "Today’s SMB Cyber Brief: domain/DNS supplier breach risk, WordPress site takeovers, and credential theft",
@@ -7372,48 +7346,6 @@
         "https://thehackernews.com/2026/09/attackers-turn-trusted-nodejs-runtime.html",
         "https://thehackernews.com/2026/09/fake-software-installers-disable.html",
         "https://www.bleepingcomputer.com/news/security/wordpress-backup-plugin-flaw-exposes-millions-of-sites-to-takeover-attacks/"
-      ]
-    },
-    {
-      "slug": "2026-09-02-1734-smb-cyber-intelligence-brief-account-takeover-risk-freelancer-phishing-and-mobil",
-      "headline": "SMB Cyber Intelligence Brief — account takeover risk, freelancer phishing, and mobile malware via social ads",
-      "risk_level": "Moderate",
-      "todays_lookout": "Supplier identity/account takeovers + attachment phishing + mobile malware promoted in ads",
-      "published_at": "2026-09-02T17:34:02.685014+01:00",
-      "published_label": "Wednesday 02 September 2026, 17:34 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/dropbox-accounts-breached-through-lenovo-email-verification-flaw/",
-        "https://www.bleepingcomputer.com/news/security/us-charges-russian-for-infecting-80-000-freelancers-with-malware/",
-        "https://thehackernews.com/2026/09/extradited-russian-hacker-faces-charges.html",
-        "https://thehackernews.com/2026/09/meta-ads-push-streamrat-android-trojan.html",
-        "https://www.cisa.gov/resources-tools/resources/communicating-under-pressure-best-practices-service-providers"
-      ]
-    },
-    {
-      "slug": "2026-09-02-1306-smb-cyber-brief-uk-voip-remote-access-attacks-admin-tool-abuse-email-security-fa",
-      "headline": "SMB Cyber Brief (UK): VoIP/remote-access attacks + admin-tool abuse + email security false positives",
-      "risk_level": "High",
-      "todays_lookout": "Business telecoms & remote access compromise (plus disruption from security tooling)",
-      "published_at": "2026-09-02T13:06:41.364082+01:00",
-      "published_label": "Wednesday 02 September 2026, 13:06 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/attackers-exploit-critical-switchvox.html",
-        "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-actively-exploited-sma1000-zero-day-flaws/",
-        "https://www.bleepingcomputer.com/news/security/hackers-abuse-faronics-deploy-admin-tool-to-install-screenconnect/",
-        "https://www.bleepingcomputer.com/news/security/microsoft-defender-flags-legitimate-google-search-links-as-malicious/"
-      ]
-    },
-    {
-      "slug": "2026-09-01-2023-today-s-smb-cyber-brief-payment-fraud-recruiter-phishing-and-cloud-api-key-theft",
-      "headline": "Today’s SMB Cyber Brief: payment fraud, ‘recruiter’ phishing, and cloud/API key theft",
-      "risk_level": "High",
-      "todays_lookout": "Payment diversion and credential/key theft via social engineering and exploited SaaS/dev tooling",
-      "published_at": "2026-09-01T20:23:15.075224+01:00",
-      "published_label": "Tuesday 01 September 2026, 20:23 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/breeze-comet-executes-hundreds-of.html",
-        "https://thehackernews.com/2026/09/iranian-hackers-pose-as-recruiters-to.html",
-        "https://www.bleepingcomputer.com/news/security/critical-langflow-flaw-exploited-to-steal-openai-and-aws-keys/"
       ]
     }
   ]
