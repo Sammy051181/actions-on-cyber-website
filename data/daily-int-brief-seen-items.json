@@ -1,75 +1,5 @@
 {
   "seen_urls": {
-    "dc2f42c91d091abc": {
-      "url": "https://www.bleepingcomputer.com/news/security/google-warns-of-new-chrome-zero-day-flaw-exploited-in-attacks/",
-      "title": "Google warns of new Chrome zero-day flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-04T13:07:27.041803+01:00",
-      "brief_slug": "2026-09-04-1307-today-s-smb-cyber-lookout-browser-attacks-wordpress-scanning-and-a-software-supp"
-    },
-    "7eb26d7003dcb87e": {
-      "url": "https://thehackernews.com/2026/09/over-440000-exploit-attempts-target.html",
-      "title": "Over 440,000 Exploit Attempts Target Super Forms and Elementor Pro RCE Flaws",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-04T13:07:27.041803+01:00",
-      "brief_slug": "2026-09-04-1307-today-s-smb-cyber-lookout-browser-attacks-wordpress-scanning-and-a-software-supp"
-    },
-    "25f09ace814107cd": {
-      "url": "https://www.bleepingcomputer.com/news/security/coders-registry-infrastructure-compromised-to-push-malicious-modules/",
-      "title": "Coder's registry infrastructure compromised to push malicious modules",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-04T13:07:27.041803+01:00",
-      "brief_slug": "2026-09-04-1307-today-s-smb-cyber-lookout-browser-attacks-wordpress-scanning-and-a-software-supp"
-    },
-    "9d9736b815d582ed": {
-      "url": "https://thehackernews.com/2026/09/brazetsu-malware-turns-compromised.html",
-      "title": "BraZetsu Malware Turns Compromised Windows Hosts Into Criminal Marketplace Inventory",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-04T13:07:27.041803+01:00",
-      "brief_slug": "2026-09-04-1307-today-s-smb-cyber-lookout-browser-attacks-wordpress-scanning-and-a-software-supp"
-    },
-    "ffe72a79b189453f": {
-      "url": "https://thehackernews.com/2026/09/phishing-campaign-sends-millions-of.html",
-      "title": "Phishing Campaign Sends Millions of Emails Using Invisible Unicode to Evade Filters",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-04T17:20:23.581282+01:00",
-      "brief_slug": "2026-09-04-1720-today-s-sme-cyber-look-out-stealth-phishing-plus-microsoft-365-email-teams-disru"
-    },
-    "1fc275a61f105ad9": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/exchange-online-outage-causes-email-delays-server-busy-errors/",
-      "title": "Exchange Online outage causes email delays, 'Server busy' errors",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-04T17:20:23.581282+01:00",
-      "brief_slug": "2026-09-04-1720-today-s-sme-cyber-look-out-stealth-phishing-plus-microsoft-365-email-teams-disru"
-    },
-    "fface7014a8ec1c2": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-some-users-cant-open-the-teams-desktop-client/",
-      "title": "Microsoft says some users can’t open the Teams desktop client",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-04T17:20:23.581282+01:00",
-      "brief_slug": "2026-09-04-1720-today-s-sme-cyber-look-out-stealth-phishing-plus-microsoft-365-email-teams-disru"
-    },
-    "a1caa1ba3e69ffa8": {
-      "url": "https://www.bleepingcomputer.com/news/security/39-new-methods-that-compromise-passkey-authentication/",
-      "title": "39 New Methods That Compromise Passkey Authentication",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-04T17:20:23.581282+01:00",
-      "brief_slug": "2026-09-04-1720-today-s-sme-cyber-look-out-stealth-phishing-plus-microsoft-365-email-teams-disru"
-    },
-    "beea4dd696f2ff5b": {
-      "url": "https://www.bleepingcomputer.com/news/security/new-crowdstrike-falconflank-zero-day-grants-system-privileges/",
-      "title": "New CrowdStrike 'FalconFlank' zero-day grants SYSTEM privileges",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-04T17:20:23.581282+01:00",
-      "brief_slug": "2026-09-04-1720-today-s-sme-cyber-look-out-stealth-phishing-plus-microsoft-365-email-teams-disru"
-    },
-    "eae08603ec40cb97": {
-      "url": "https://thehackernews.com/2026/09/threatsday-ceo-phishing-kits-5k-dropbox.html",
-      "title": "ThreatsDay: CEO Phishing Kits, 5K Dropbox Account Hacks, OAuth Traps + 17 More Stories",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-04T17:20:23.581282+01:00",
-      "brief_slug": "2026-09-04-1720-today-s-sme-cyber-look-out-stealth-phishing-plus-microsoft-365-email-teams-disru"
-    },
     "c08f05268e88427c": {
       "url": "https://thehackernews.com/2026/09/attackers-exploit-papercut-flaws-to.html",
       "title": "Attackers Exploit PaperCut Flaws to Steal Credentials From Schools and Universities",
@@ -4941,9 +4871,91 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-03T09:00:09.775445+00:00",
       "brief_slug": "2026-12-03-0900-smb-cyber-intelligence-brief-password-manager-exposure-android-screen-streaming-"
+    },
+    "793940aac370e01b": {
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-04T07:53:55.882004+00:00",
+      "brief_slug": "2026-12-04-0753-smb-cyber-intelligence-brief-uk-ransomware-payment-ban-copilot-data-theft-concer"
+    },
+    "ec420abb8ae0238d": {
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-04T07:53:55.882004+00:00",
+      "brief_slug": "2026-12-04-0753-smb-cyber-intelligence-brief-uk-ransomware-payment-ban-copilot-data-theft-concer"
+    },
+    "2c2996ac7b32f567": {
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-04T07:53:55.882004+00:00",
+      "brief_slug": "2026-12-04-0753-smb-cyber-intelligence-brief-uk-ransomware-payment-ban-copilot-data-theft-concer"
+    },
+    "1957f2d003881b60": {
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-04T07:53:55.882004+00:00",
+      "brief_slug": "2026-12-04-0753-smb-cyber-intelligence-brief-uk-ransomware-payment-ban-copilot-data-theft-concer"
+    },
+    "466a4248edb08d80": {
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-04T07:53:55.882004+00:00",
+      "brief_slug": "2026-12-04-0753-smb-cyber-intelligence-brief-uk-ransomware-payment-ban-copilot-data-theft-concer"
+    },
+    "9065187bebf123cf": {
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-04T07:53:55.882004+00:00",
+      "brief_slug": "2026-12-04-0753-smb-cyber-intelligence-brief-uk-ransomware-payment-ban-copilot-data-theft-concer"
+    },
+    "cb9a511461b24048": {
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-04T07:53:55.882004+00:00",
+      "brief_slug": "2026-12-04-0753-smb-cyber-intelligence-brief-uk-ransomware-payment-ban-copilot-data-theft-concer"
+    },
+    "0798c9cecb2de173": {
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-04T07:53:55.882004+00:00",
+      "brief_slug": "2026-12-04-0753-smb-cyber-intelligence-brief-uk-ransomware-payment-ban-copilot-data-theft-concer"
+    },
+    "51d23bbd57d3e9bb": {
+      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-04T07:53:55.882004+00:00",
+      "brief_slug": "2026-12-04-0753-smb-cyber-intelligence-brief-uk-ransomware-payment-ban-copilot-data-theft-concer"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-04-0753-smb-cyber-intelligence-brief-uk-ransomware-payment-ban-copilot-data-theft-concer",
+      "headline": "SMB Cyber Intelligence Brief: UK ransomware payment ban, Copilot data-theft concerns, and breach-driven scams",
+      "risk_level": "High",
+      "todays_lookout": "Ransomware disruption + breach-driven phishing and supplier impersonation (including AI-assisted scams)",
+      "published_at": "2026-12-04T07:53:55.882004+00:00",
+      "published_label": "Friday 04 December 2026, 07:53 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+        "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+        "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+        "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+        "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+        "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+        "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+        "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+        "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+      ]
+    },
     {
       "slug": "2026-12-03-0900-smb-cyber-intelligence-brief-password-manager-exposure-android-screen-streaming-",
       "headline": "SMB Cyber Intelligence Brief: password manager exposure, Android screen-streaming malware, and faster AI-assisted break-ins",
@@ -7258,36 +7270,6 @@
       "source_urls": [
         "https://thehackernews.com/2026/09/attackers-exploit-papercut-flaws-to.html",
         "https://www.bleepingcomputer.com/news/security/idscan-sued-over-alleged-data-breach-affecting-153-million-drivers/"
-      ]
-    },
-    {
-      "slug": "2026-09-04-1720-today-s-sme-cyber-look-out-stealth-phishing-plus-microsoft-365-email-teams-disru",
-      "headline": "Today’s SME cyber look-out: stealth phishing plus Microsoft 365 email/Teams disruption",
-      "risk_level": "High",
-      "todays_lookout": "Phishing designed to bypass filters + cloud comms disruption scams",
-      "published_at": "2026-09-04T17:20:23.581282+01:00",
-      "published_label": "Friday 04 September 2026, 17:20 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/phishing-campaign-sends-millions-of.html",
-        "https://www.bleepingcomputer.com/news/microsoft/exchange-online-outage-causes-email-delays-server-busy-errors/",
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-some-users-cant-open-the-teams-desktop-client/",
-        "https://www.bleepingcomputer.com/news/security/39-new-methods-that-compromise-passkey-authentication/",
-        "https://www.bleepingcomputer.com/news/security/new-crowdstrike-falconflank-zero-day-grants-system-privileges/",
-        "https://thehackernews.com/2026/09/threatsday-ceo-phishing-kits-5k-dropbox.html"
-      ]
-    },
-    {
-      "slug": "2026-09-04-1307-today-s-smb-cyber-lookout-browser-attacks-wordpress-scanning-and-a-software-supp",
-      "headline": "Today’s SMB cyber lookout: browser attacks, WordPress scanning, and a software supply‑chain compromise",
-      "risk_level": "High",
-      "todays_lookout": "Supplier compromise + common-business software being actively targeted (browser and WordPress)",
-      "published_at": "2026-09-04T13:07:27.041803+01:00",
-      "published_label": "Friday 04 September 2026, 13:07 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/google-warns-of-new-chrome-zero-day-flaw-exploited-in-attacks/",
-        "https://thehackernews.com/2026/09/over-440000-exploit-attempts-target.html",
-        "https://www.bleepingcomputer.com/news/security/coders-registry-infrastructure-compromised-to-push-malicious-modules/",
-        "https://thehackernews.com/2026/09/brazetsu-malware-turns-compromised.html"
       ]
     }
   ]
