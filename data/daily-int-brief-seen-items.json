@@ -1,33 +1,5 @@
 {
   "seen_urls": {
-    "bec3d4c719cb0395": {
-      "url": "https://thehackernews.com/2026/09/attackers-hijack-mikrotik-routers.html",
-      "title": "Attackers Hijack MikroTik Routers Through Internet-Exposed SSH Without Authentication",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-06T12:39:06.185671+01:00",
-      "brief_slug": "2026-09-06-1239-sunday-cyber-look-out-internet-exposed-remote-access-e-commerce-backdooring-and-"
-    },
-    "9eeec10be375e2ca": {
-      "url": "https://thehackernews.com/2026/09/unpatched-magento-and-adobe-commerce.html",
-      "title": "Unpatched Magento and Adobe Commerce Zero-Day Exploited to Backdoor Online Stores",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-06T12:39:06.185671+01:00",
-      "brief_slug": "2026-09-06-1239-sunday-cyber-look-out-internet-exposed-remote-access-e-commerce-backdooring-and-"
-    },
-    "7483ae5401bdf41c": {
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-target-critical-citrix-netscaler-auth-bypass-in-attacks/",
-      "title": "Critical Citrix NetScaler auth bypass now leveraged in attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-06T12:39:06.185671+01:00",
-      "brief_slug": "2026-09-06-1239-sunday-cyber-look-out-internet-exposed-remote-access-e-commerce-backdooring-and-"
-    },
-    "1a8ef3d227d42f33": {
-      "url": "https://thehackernews.com/2026/09/four-revstealer-linked-modules-disable.html",
-      "title": "Four REVSTEALER-Linked Modules Disable Windows Update and Defender to Run a Crypto Miner",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-06T12:39:06.185671+01:00",
-      "brief_slug": "2026-09-06-1239-sunday-cyber-look-out-internet-exposed-remote-access-e-commerce-backdooring-and-"
-    },
     "bc441f97e571bc08": {
       "url": "https://www.bleepingcomputer.com/news/security/attackers-conceal-phishing-lures-using-invisible-unicode-characters/",
       "title": "Attackers conceal phishing lures using invisible Unicode characters",
@@ -4934,9 +4906,51 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-04T20:47:05.761548+00:00",
       "brief_slug": "2026-12-04-2047-daily-smb-cyber-intelligence-brief-uk-fri-04-dec-2026"
+    },
+    "2fe91a352c37e690": {
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-05T16:20:24.031896+00:00",
+      "brief_slug": "2026-12-05-1620-today-s-smb-cyber-brief-supplier-download-tampering-router-remote-access-concern"
+    },
+    "2f1e07f4ee29d656": {
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-05T16:20:24.031896+00:00",
+      "brief_slug": "2026-12-05-1620-today-s-smb-cyber-brief-supplier-download-tampering-router-remote-access-concern"
+    },
+    "213cace9a09f6bd0": {
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-05T16:20:24.031896+00:00",
+      "brief_slug": "2026-12-05-1620-today-s-smb-cyber-brief-supplier-download-tampering-router-remote-access-concern"
+    },
+    "59e0e37d0414d79f": {
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-05T16:20:24.031896+00:00",
+      "brief_slug": "2026-12-05-1620-today-s-smb-cyber-brief-supplier-download-tampering-router-remote-access-concern"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-05-1620-today-s-smb-cyber-brief-supplier-download-tampering-router-remote-access-concern",
+      "headline": "Today’s SMB Cyber Brief: supplier download tampering, router remote access concerns, and backup tooling risk",
+      "risk_level": "High",
+      "todays_lookout": "Supplier and toolchain risk (tampered downloads), plus MSP/backup and router access concerns",
+      "published_at": "2026-12-05T16:20:24.031896+00:00",
+      "published_label": "Saturday 05 December 2026, 16:20 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+        "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+      ]
+    },
     {
       "slug": "2026-12-04-2047-daily-smb-cyber-intelligence-brief-uk-fri-04-dec-2026",
       "headline": "Daily SMB Cyber Intelligence Brief (UK) — Fri 04 Dec 2026",
@@ -7246,20 +7260,6 @@
       "published_label": "Sunday 06 September 2026, 16:27 UK time",
       "source_urls": [
         "https://www.bleepingcomputer.com/news/security/attackers-conceal-phishing-lures-using-invisible-unicode-characters/"
-      ]
-    },
-    {
-      "slug": "2026-09-06-1239-sunday-cyber-look-out-internet-exposed-remote-access-e-commerce-backdooring-and-",
-      "headline": "Sunday cyber look-out: internet-exposed remote access, e‑commerce backdooring, and “Defender/Updates disabled” infections",
-      "risk_level": "High",
-      "todays_lookout": "Remote access and online store compromise leading to business disruption and fraud",
-      "published_at": "2026-09-06T12:39:06.185671+01:00",
-      "published_label": "Sunday 06 September 2026, 12:39 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/attackers-hijack-mikrotik-routers.html",
-        "https://thehackernews.com/2026/09/unpatched-magento-and-adobe-commerce.html",
-        "https://www.bleepingcomputer.com/news/security/hackers-target-critical-citrix-netscaler-auth-bypass-in-attacks/",
-        "https://thehackernews.com/2026/09/four-revstealer-linked-modules-disable.html"
       ]
     }
   ]

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Today’s SMB Cyber Brief: supplier download tampering, router remote access concerns, and backup tooling risk | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" style="display:flex;align-items:center;text-decoration:none;">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+        style="width:220px !important;max-width:220px !important;height:auto !important;display:block !important;object-fit:contain !important;"
+      />
+    </a>
+
+    <nav class="nav">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Today’s SMB Cyber Brief: supplier download tampering, router remote access concerns, and backup tooling risk</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Saturday 05 December 2026, 16:20 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Supplier and toolchain risk (tampered downloads), plus MSP/backup and router access concerns
+        </div>
+
+        <h2>What to look out for today</h2>
+<ul>
+  <li><strong>Supplier website compromise leading to malware downloads:</strong> G.SKILL’s official website was reported hacked, with software download links modified to deliver Windows malware/backdoor.</li>
+  <li><strong>Router/vendor remote access during incident response:</strong> GL.iNet confirmed initiating reverse-shell connections to customer routers while responding to a breach—raising questions about how vendors/support tools access your network devices.</li>
+  <li><strong>Backup platform/plugin risk for hosted environments:</strong> Acronis reported hotfixes for an issue in backup extensions used in hosting control panels, described as being exploited in the wild.</li>
+  <li><strong>Mobile “fake app store” pages pushing scams:</strong> Reports of fake Google Play/App Store lookalike pages used to push gambling/casino scams—relevant for staff mobile devices and business-owned phones.</li>
+</ul>
+
+<h2>Why this matters to smaller businesses</h2>
+<p>SMEs often rely on trusted vendor downloads, managed routers, and outsourced IT/hosting platforms. When those supply chains are tampered with, it can bypass normal caution because the link, brand, or tool looks legitimate. A single compromised machine or admin account can lead to business email compromise, ransomware, invoice fraud, or data loss—especially if backups or remote access tooling are involved.</p>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>Staff report installing a “driver”, “update utility”, or “management tool” from a vendor site shortly before unusual pop-ups, slowness, or security alerts.</li>
+  <li>Unexpected remote access behaviour on your router/firewall: new sessions, unexplained management connections, or support access you didn’t explicitly approve.</li>
+  <li>Backup jobs failing, backup agents/plugins behaving oddly, or unexpected configuration changes in hosting panels (cPanel/WHM/Plesk environments).</li>
+  <li>Mobile users being redirected to “app store” pages via adverts or links, especially for gambling/casino apps, and being asked to install profiles/apps outside normal app store flows.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Trojanised downloads:</strong> Attackers swap legitimate download links for malware, gaining a foothold that can steal passwords, access email, or spread inside the business.</li>
+  <li><strong>Abuse of trust in support channels:</strong> If a vendor can remotely access a router/device (even for legitimate incident response), criminals may imitate that process with convincing “support” calls/emails.</li>
+  <li><strong>Targeting the backup layer:</strong> Weaknesses in backup tooling/plugins can be used to disrupt recovery or gain privileged access in hosting environments.</li>
+  <li><strong>Mobile credential theft &amp; payment scams:</strong> Fake store pages and scam apps can harvest credentials or push users into fraudulent payments/subscriptions.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Pause non-essential vendor utility installs</strong> (especially hardware RGB/driver utilities) until your IT provider confirms safe sources and checks recent installs.</li>
+  <li><strong>Inventory who can remotely administer your router/firewall</strong> (vendor, MSP, internal admin) and confirm it’s documented, approved, and logged.</li>
+  <li><strong>Confirm backups are recoverable:</strong> run a quick restore test for one critical file/folder (or one mailbox) and document success.</li>
+  <li><strong>Remind staff:</strong> only install apps from official stores; don’t follow “install/update” prompts from adverts or SMS links; report anything that asks for unusual permissions or subscriptions.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Do we have a process to verify vendor downloads (and to quickly identify machines that installed software in the last 7 days)?</li>
+  <li>Which routers/firewalls do we run and what vendor/MSP remote access methods are enabled? Are they restricted (IP allow-lists/MFA) and fully logged?</li>
+  <li>Are any of our environments using Acronis integrations with hosting control panels? If yes, what was done to reduce risk and validate backup integrity?</li>
+  <li>If a workstation is suspected of installing a trojanised vendor utility, what’s our containment plan (isolate device, reset passwords, check email rules, etc.)?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>If you (or your MSP/hoster) use Acronis backup extensions in hosting control panels, confirm with the responsible provider that the relevant hotfixes are applied and that a restore test has been completed. Treat this as a resilience check as much as a patching task—your ability to restore quickly is the business-critical control.</p>
+
+        <h2>One action today</h2>
+        <p>Ask your IT provider today for a list of any PCs/servers that installed new vendor utilities or admin tools in the last 7 days, and have them confirm the download sources were legitimate and scanned.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber checklist: “Supplier compromise quick response (what to do when a trusted vendor or download site is breached)”</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/" rel="noopener noreferrer">G.SKILL website hacked to distribute malware in software downloads</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/" rel="noopener noreferrer">GL.iNet admits using reverse shells on routers during breach response</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/" rel="noopener noreferrer">Hackers exploit new Acronis Backup vulnerability in the wild</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/" rel="noopener noreferrer">CTM360: Fake Google Play and App Store pages push casino scams</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+</body>
+</html>
