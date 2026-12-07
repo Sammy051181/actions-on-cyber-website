@@ -1,124 +1,5 @@
 {
   "seen_urls": {
-    "9c92a7066f1fef34": {
-      "url": "https://thehackernews.com/2026/09/microsoft-365-attackers-use-help-desk.html",
-      "title": "Fake IT Calls Target Executives in Microsoft 365 Data Theft and Extortion Attacks",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-07T20:57:35.379896+01:00",
-      "brief_slug": "2026-09-07-2057-today-s-smb-cyber-lookout-fake-it-support-calls-and-microsoft-365-mfa-bypass-phi"
-    },
-    "71696e8a58944db5": {
-      "url": "https://www.bleepingcomputer.com/news/security/bigbear-microsoft-365-phishing-service-bypassed-mfa-at-258-organizations/",
-      "title": "BigBear Microsoft 365 phishing service bypassed MFA at 258 organizations",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-07T20:57:35.379896+01:00",
-      "brief_slug": "2026-09-07-2057-today-s-smb-cyber-lookout-fake-it-support-calls-and-microsoft-365-mfa-bypass-phi"
-    },
-    "9dd82c8cbcbd69ab": {
-      "url": "https://www.bleepingcomputer.com/news/security/magento-stylesmuggler-zero-day-exploited-to-deploy-linux-backdoor/",
-      "title": "Magento StyleSmuggler zero-day exploited to deploy Linux backdoor",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-07T20:57:35.379896+01:00",
-      "brief_slug": "2026-09-07-2057-today-s-smb-cyber-lookout-fake-it-support-calls-and-microsoft-365-mfa-bypass-phi"
-    },
-    "0d6572e08bb47211": {
-      "url": "https://www.bleepingcomputer.com/news/security/220-million-traveler-records-exposed-in-vietnam-linked-apis-leak/",
-      "title": "220 million traveler records exposed in Vietnam-linked APIS leak",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-08T13:08:18.876312+01:00",
-      "brief_slug": "2026-09-08-1308-smb-cyber-intelligence-brief-travel-data-scam-wave-risk-poisoned-search-results-"
-    },
-    "640afb9db3b284d4": {
-      "url": "https://thehackernews.com/2026/09/bengalseo-poisons-bing-search-results.html",
-      "title": "BengalSEO Poisons Bing Search Results to Deliver MayaBot and Tech Support Scams",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-08T13:08:18.876312+01:00",
-      "brief_slug": "2026-09-08-1308-smb-cyber-intelligence-brief-travel-data-scam-wave-risk-poisoned-search-results-"
-    },
-    "320a2c58ac735a7c": {
-      "url": "https://blog.talosintelligence.com/clearfake-webdav-infection-chain/",
-      "title": "ClearFake WebDAV infection chain delivers Amatera stealer, ZigCryptoStealer, and NetSupport Manager",
-      "source": "Cisco Talos",
-      "seen_at": "2026-09-08T13:08:18.876312+01:00",
-      "brief_slug": "2026-09-08-1308-smb-cyber-intelligence-brief-travel-data-scam-wave-risk-poisoned-search-results-"
-    },
-    "50c4b3e56fdbb500": {
-      "url": "https://blog.talosintelligence.com/clickfix-moves-into-the-browser/",
-      "title": "ClickFix moves into the browser: Cryptocurrency theft with Google-hosted C2",
-      "source": "Cisco Talos",
-      "seen_at": "2026-09-08T13:08:18.876312+01:00",
-      "brief_slug": "2026-09-08-1308-smb-cyber-intelligence-brief-travel-data-scam-wave-risk-poisoned-search-results-"
-    },
-    "6c7e13172b772333": {
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-build-ai-frameworks-for-widescale-credential-theft/",
-      "title": "Hackers build AI frameworks for widescale credential theft",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-08T13:08:18.876312+01:00",
-      "brief_slug": "2026-09-08-1308-smb-cyber-intelligence-brief-travel-data-scam-wave-risk-poisoned-search-results-"
-    },
-    "24d56919cba73a5c": {
-      "url": "https://thehackernews.com/2026/09/weekly-recap-chrome-0-day-router.html",
-      "title": "⚡ Weekly Recap: Chrome 0-Day, Router Hijacks, Coder Supply Chain Attack and More",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-08T13:08:18.876312+01:00",
-      "brief_slug": "2026-09-08-1308-smb-cyber-intelligence-brief-travel-data-scam-wave-risk-poisoned-search-results-"
-    },
-    "457b9d586cea59c4": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2025-changes-may-cause-app-crashes/",
-      "title": "Microsoft: Windows Server 2025 changes causing app crashes",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-08T13:08:18.876312+01:00",
-      "brief_slug": "2026-09-08-1308-smb-cyber-intelligence-brief-travel-data-scam-wave-risk-poisoned-search-results-"
-    },
-    "21e856b24560d787": {
-      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai/",
-      "title": "GTIG AI Threat Tracker: From Prompting to Autonomy – The Evolution of Adversarial AI",
-      "source": "Google Threat Intelligence",
-      "seen_at": "2026-09-08T17:37:10.964348+01:00",
-      "brief_slug": "2026-09-08-1737-today-s-smb-cyber-lookout-faster-credential-theft-ai-assisted-hidden-risk-in-con"
-    },
-    "c096727d1faeeea2": {
-      "url": "https://thehackernews.com/2026/09/autonomous-ai-agents-compromise.html",
-      "title": "Autonomous AI Agents Compromise Thousands of Credentials in Under Six Hours",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-08T17:37:10.964348+01:00",
-      "brief_slug": "2026-09-08-1737-today-s-smb-cyber-lookout-faster-credential-theft-ai-assisted-hidden-risk-in-con"
-    },
-    "4dfc5b9bb611ed46": {
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-the-forgotten-google-workspace-access-that-can-lead-to-a-breach/",
-      "title": "Webinar: The forgotten Google Workspace access that can lead to a breach",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-08T17:37:10.964348+01:00",
-      "brief_slug": "2026-09-08-1737-today-s-smb-cyber-lookout-faster-credential-theft-ai-assisted-hidden-risk-in-con"
-    },
-    "7233e2d9b1b1aaba": {
-      "url": "https://thehackernews.com/2026/09/chatgpt-flaw-let-planted-prompt-send.html",
-      "title": "ChatGPT Flaw Let a Planted Prompt Send a Victim's Gmail Data to Another Account",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-08T17:37:10.964348+01:00",
-      "brief_slug": "2026-09-08-1737-today-s-smb-cyber-lookout-faster-credential-theft-ai-assisted-hidden-risk-in-con"
-    },
-    "6f67d45fa1d4ff16": {
-      "url": "https://www.bleepingcomputer.com/news/technology/openai-says-chatgpt-outage-causes-image-generation-errors/",
-      "title": "OpenAI says ChatGPT outage causes image generation errors",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-08T17:37:10.964348+01:00",
-      "brief_slug": "2026-09-08-1737-today-s-smb-cyber-lookout-faster-credential-theft-ai-assisted-hidden-risk-in-con"
-    },
-    "65b33f6caf3eb2e0": {
-      "url": "https://www.ncsc.gov.uk/blogs/the-hidden-risks-of-shadow-ai",
-      "title": "The hidden risks of shadow AI",
-      "source": "NCSC All Updates",
-      "seen_at": "2026-09-08T17:37:10.964348+01:00",
-      "brief_slug": "2026-09-08-1737-today-s-smb-cyber-lookout-faster-credential-theft-ai-assisted-hidden-risk-in-con"
-    },
-    "9af5dfe944e1aeb4": {
-      "url": "https://thehackernews.com/2026/09/freeipa-flaw-chain-lets-anonymous.html",
-      "title": "FreeIPA Flaw Chain Lets Anonymous Clients Create Reusable Administrator Credentials",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-08T17:37:10.964348+01:00",
-      "brief_slug": "2026-09-08-1737-today-s-smb-cyber-lookout-faster-credential-theft-ai-assisted-hidden-risk-in-con"
-    },
     "44a5bf98b92e5df5": {
       "url": "https://www.bleepingcomputer.com/news/security/doppelcart-fraud-network-uses-119-000-fake-shops-to-steal-credit-cards/",
       "title": "DoppelCart fraud network uses 119,000 fake shops to steal credit cards",
@@ -4920,9 +4801,75 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-06T16:21:07.653777+00:00",
       "brief_slug": "2026-12-06-1621-supplier-breach-scams-active-tool-exploitation-and-web-trust-changes-today-s-sme"
+    },
+    "26976d8653f2131f": {
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-07T20:45:02.001242+00:00",
+      "brief_slug": "2026-12-07-2045-smb-cyber-intelligence-brief-game-lures-stealing-work-logins-supplier-breach-and"
+    },
+    "25b12c711f53d1ec": {
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-07T20:45:02.001242+00:00",
+      "brief_slug": "2026-12-07-2045-smb-cyber-intelligence-brief-game-lures-stealing-work-logins-supplier-breach-and"
+    },
+    "af75c21e0ebf65af": {
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-07T20:45:02.001242+00:00",
+      "brief_slug": "2026-12-07-2045-smb-cyber-intelligence-brief-game-lures-stealing-work-logins-supplier-breach-and"
+    },
+    "0b5574bdcccb3625": {
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-07T20:45:02.001242+00:00",
+      "brief_slug": "2026-12-07-2045-smb-cyber-intelligence-brief-game-lures-stealing-work-logins-supplier-breach-and"
+    },
+    "b8d919b7dd6471d6": {
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-07T20:45:02.001242+00:00",
+      "brief_slug": "2026-12-07-2045-smb-cyber-intelligence-brief-game-lures-stealing-work-logins-supplier-breach-and"
+    },
+    "7902961a7a9a2556": {
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-07T20:45:02.001242+00:00",
+      "brief_slug": "2026-12-07-2045-smb-cyber-intelligence-brief-game-lures-stealing-work-logins-supplier-breach-and"
+    },
+    "ec032da732ad5af8": {
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-07T20:45:02.001242+00:00",
+      "brief_slug": "2026-12-07-2045-smb-cyber-intelligence-brief-game-lures-stealing-work-logins-supplier-breach-and"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-07-2045-smb-cyber-intelligence-brief-game-lures-stealing-work-logins-supplier-breach-and",
+      "headline": "SMB Cyber Intelligence Brief — Game lures stealing work logins + supplier breach and service disruption scams",
+      "risk_level": "High",
+      "todays_lookout": "Infostealer phishing + supplier/SaaS trust and disruption scams",
+      "published_at": "2026-12-07T20:45:02.001242+00:00",
+      "published_label": "Monday 07 December 2026, 20:45 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+        "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+        "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+        "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+        "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+        "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+      ]
+    },
     {
       "slug": "2026-12-06-1621-supplier-breach-scams-active-tool-exploitation-and-web-trust-changes-today-s-sme",
       "headline": "Supplier breach scams, active tool exploitation, and web trust changes: today’s SME cyber lookout",
@@ -7187,53 +7134,6 @@
         "https://www.bleepingcomputer.com/news/security/google-patches-seventh-chrome-zero-day-exploited-in-attacks-this-year/",
         "https://krebsonsecurity.com/2026/09/microsoft-plugs-nearly-1000-security-holes/",
         "https://thehackernews.com/2026/09/new-cpanel-flaw-lets-hosting-account.html"
-      ]
-    },
-    {
-      "slug": "2026-09-08-1737-today-s-smb-cyber-lookout-faster-credential-theft-ai-assisted-hidden-risk-in-con",
-      "headline": "Today’s SMB cyber lookout: faster credential theft (AI‑assisted) + hidden risk in connected apps",
-      "risk_level": "High",
-      "todays_lookout": "Credential harvesting, shadow AI and SaaS/Workspace connected-app risk",
-      "published_at": "2026-09-08T17:37:10.964348+01:00",
-      "published_label": "Tuesday 08 September 2026, 17:37 UK time",
-      "source_urls": [
-        "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai/",
-        "https://thehackernews.com/2026/09/autonomous-ai-agents-compromise.html",
-        "https://www.bleepingcomputer.com/news/security/webinar-the-forgotten-google-workspace-access-that-can-lead-to-a-breach/",
-        "https://thehackernews.com/2026/09/chatgpt-flaw-let-planted-prompt-send.html",
-        "https://www.bleepingcomputer.com/news/technology/openai-says-chatgpt-outage-causes-image-generation-errors/",
-        "https://www.ncsc.gov.uk/blogs/the-hidden-risks-of-shadow-ai",
-        "https://thehackernews.com/2026/09/freeipa-flaw-chain-lets-anonymous.html"
-      ]
-    },
-    {
-      "slug": "2026-09-08-1308-smb-cyber-intelligence-brief-travel-data-scam-wave-risk-poisoned-search-results-",
-      "headline": "SMB Cyber Intelligence Brief: travel-data scam wave risk + poisoned search results and browser-led credential theft",
-      "risk_level": "High",
-      "todays_lookout": "Impersonation scams and credential theft driven by leaked data + poisoned search results",
-      "published_at": "2026-09-08T13:08:18.876312+01:00",
-      "published_label": "Tuesday 08 September 2026, 13:08 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/220-million-traveler-records-exposed-in-vietnam-linked-apis-leak/",
-        "https://thehackernews.com/2026/09/bengalseo-poisons-bing-search-results.html",
-        "https://blog.talosintelligence.com/clearfake-webdav-infection-chain/",
-        "https://blog.talosintelligence.com/clickfix-moves-into-the-browser/",
-        "https://www.bleepingcomputer.com/news/security/hackers-build-ai-frameworks-for-widescale-credential-theft/",
-        "https://thehackernews.com/2026/09/weekly-recap-chrome-0-day-router.html",
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2025-changes-may-cause-app-crashes/"
-      ]
-    },
-    {
-      "slug": "2026-09-07-2057-today-s-smb-cyber-lookout-fake-it-support-calls-and-microsoft-365-mfa-bypass-phi",
-      "headline": "Today’s SMB cyber lookout: fake IT support calls and Microsoft 365 “MFA bypass” phishing",
-      "risk_level": "High",
-      "todays_lookout": "Microsoft 365 account takeover, data theft and extortion via vishing and AitM phishing",
-      "published_at": "2026-09-07T20:57:35.379896+01:00",
-      "published_label": "Monday 07 September 2026, 20:57 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/microsoft-365-attackers-use-help-desk.html",
-        "https://www.bleepingcomputer.com/news/security/bigbear-microsoft-365-phishing-service-bypassed-mfa-at-258-organizations/",
-        "https://www.bleepingcomputer.com/news/security/magento-stylesmuggler-zero-day-exploited-to-deploy-linux-backdoor/"
       ]
     }
   ]
