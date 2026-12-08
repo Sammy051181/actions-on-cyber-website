@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>SMB Cyber Intelligence Brief: Cloud supplier incident + fake GitHub apps + SIM-swap fraud | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" style="display:flex;align-items:center;text-decoration:none;">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+        style="width:220px !important;max-width:220px !important;height:auto !important;display:block !important;object-fit:contain !important;"
+      />
+    </a>
+
+    <nav class="nav">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>SMB Cyber Intelligence Brief: Cloud supplier incident + fake GitHub apps + SIM-swap fraud</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Tuesday 08 December 2026, 19:30 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Supplier incident scams, credential rotation, and fake software download lures
+        </div>
+
+        <h2>What to look out for today</h2>
+<p><strong>1) Cloud infrastructure supplier incident disruption.</strong> Cloud provider Latitude has taken management services offline and suspended customer access to VMs while investigating a security incident, urging customers to rotate credentials and secrets as a precaution.</p>
+<p><strong>2) Fake “Windows app” downloads hosted on GitHub.</strong> Criminals are posting lots of convincing GitHub repositories pretending to be popular Windows apps, used to trick people into running info-stealing malware.</p>
+<p><strong>3) SIM-swap fraud risk.</strong> Criminals may try to take over phone numbers to intercept SMS codes and access online accounts, especially email, banking and Microsoft/Google admin logins.</p>
+
+<h2>Why this matters to smaller businesses</h2>
+<ul>
+<li><strong>Cloud/hosted outages can halt trading.</strong> If a provider suspends VM access or management consoles, you may lose access to customer-facing services, internal systems, or backups.</li>
+<li><strong>Supplier incidents trigger scam follow-ons.</strong> Attackers often exploit news of an incident to send convincing “urgent password reset”, “reconnect your server” or “pay this invoice to restore service” emails.</li>
+<li><strong>Info-stealers lead to rapid account takeover.</strong> A single staff laptop infection can expose saved passwords, browser sessions and MFA tokens, enabling email compromise, invoice fraud, payroll diversion, and ransomware access.</li>
+<li><strong>SIM swap can bypass weaker MFA.</strong> If you rely on SMS codes, a number takeover can quickly become an email takeover—which then cascades into resets for finance, HMRC, SaaS and banking portals.</li>
+</ul>
+
+<h2>Warning signs</h2>
+<ul>
+<li><strong>Unexpected “rotate credentials now” messages</strong> that link to a login page—especially if they create urgency or ask you to install a “support tool”. (Verify via your provider portal or known support channel.)</li>
+<li><strong>Staff searching for software and landing on GitHub</strong> repos with minimal history, few genuine contributors, or odd instructions like “run this fix” before download.</li>
+<li><strong>Unplanned MFA prompts</strong>, password reset emails you didn’t request, or sign-in alerts from new locations/devices.</li>
+<li><strong>Phones suddenly lose signal</strong>, show “SOS only”, or you’re told your SIM has been changed/ported without you requesting it (a classic SIM-swap indicator).</li>
+<li><strong>Provider console/VM access issues</strong> that don’t match your normal maintenance windows.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+<li><strong>Incident-themed phishing:</strong> emails/SMS impersonating the cloud provider, asking admins to “re-authenticate”, “re-add SSH keys”, “confirm root password”, or “apply emergency settings”.</li>
+<li><strong>Credential stuffing and token replay:</strong> stolen credentials from info-stealers are tried quickly against Microsoft 365, Google Workspace, Xero/QuickBooks, payroll and hosting panels.</li>
+<li><strong>Session hijack:</strong> malware steals browser cookies/sessions, allowing logins without the password prompt in some cases.</li>
+<li><strong>SIM swap to seize email:</strong> attackers intercept SMS codes, reset email passwords, then use mailbox rules to hide payment-change conversations.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+<li><strong>If you use Latitude (or any small IaaS/hosting provider):</strong> treat this as a live supplier incident. Rotate privileged credentials (root/admin), review SSH keys, rotate stored secrets (API keys, database passwords) and increase monitoring for unusual logins/actions.</li>
+<li><strong>Send a short staff note:</strong> “Don’t install apps from random GitHub links. Use approved sources only. If you’re asked to run a ‘fix’ or ‘verification step’, stop and report.”</li>
+<li><strong>Harden admin authentication:</strong> prioritise phishing-resistant MFA (passkeys or authenticator-app number matching where available) for email, finance and cloud admin accounts; avoid SMS MFA for admins where possible.</li>
+<li><strong>Prepare for disruption:</strong> confirm you have an alternative way to access critical services (break-glass admin account stored securely, offline contact list for suppliers, and a documented restore plan).</li>
+<li><strong>Finance controls:</strong> re-brief the team to verify bank detail changes by calling a known number (not one in the email thread) and to be extra cautious of “urgent service restore payment” requests.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+<li>Do we have an up-to-date list of <strong>where our critical systems are hosted</strong> (including smaller hosting/IaaS suppliers) and who can access each console?</li>
+<li>Can you confirm <strong>admin accounts use phishing-resistant MFA</strong> (not SMS) for Microsoft 365/Google, hosting panels, and password managers?</li>
+<li>What monitoring is in place for <strong>new SSH keys, new admin users, unusual sign-ins</strong>, and mass credential changes in our cloud environment?</li>
+<li>Do we have a tested <strong>backup and restore path</strong> that does not depend on the same hosting provider being available?</li>
+<li>What is our rapid response playbook if a laptop is hit by an <strong>info-stealer</strong> (credential resets, session revocation, device isolation, bank/payment checks)?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>Today’s main risks are less about routine patching and more about <strong>supplier disruption and credential theft</strong>. If you are forced to rotate secrets or rebuild servers due to a provider incident, ensure rebuilt systems are based on your current standard images and are fully updated before reintroducing them to production.</p>
+
+        <h2>One action today</h2>
+        <p>Send a same-day staff notice: only install software from approved sources (not random GitHub links) and report any “urgent provider password reset/VM restore” messages before clicking.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber checklist: Supplier incident &amp; business disruption quick-response (contacts, access, comms, credential rotation, and scam controls)</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html" rel="noopener noreferrer">Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/" rel="noopener noreferrer">Hackers flood GitHub with fake Windows apps to spread infostealers</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/" rel="noopener noreferrer">When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+</body>
+</html>

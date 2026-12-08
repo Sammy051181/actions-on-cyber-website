@@ -1,40 +1,5 @@
 {
   "seen_urls": {
-    "44a5bf98b92e5df5": {
-      "url": "https://www.bleepingcomputer.com/news/security/doppelcart-fraud-network-uses-119-000-fake-shops-to-steal-credit-cards/",
-      "title": "DoppelCart fraud network uses 119,000 fake shops to steal credit cards",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-09T13:19:53.979534+01:00",
-      "brief_slug": "2026-09-09-1319-today-s-smb-cyber-lookout-fake-online-shops-stealing-card-details-extortion-scam"
-    },
-    "75062f3bb4ffd3e6": {
-      "url": "https://www.bleepingcomputer.com/news/security/man-gets-15-years-in-prison-for-cyberstalking-and-sextortion/",
-      "title": "Man gets 15 years for extorting women with AI-generated porn videos",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-09T13:19:53.979534+01:00",
-      "brief_slug": "2026-09-09-1319-today-s-smb-cyber-lookout-fake-online-shops-stealing-card-details-extortion-scam"
-    },
-    "7c0412571004850e": {
-      "url": "https://www.bleepingcomputer.com/news/security/google-patches-seventh-chrome-zero-day-exploited-in-attacks-this-year/",
-      "title": "Google warns of new Chrome zero-day bug exploited in attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-09T13:19:53.979534+01:00",
-      "brief_slug": "2026-09-09-1319-today-s-smb-cyber-lookout-fake-online-shops-stealing-card-details-extortion-scam"
-    },
-    "6e80b0fb56bfd77a": {
-      "url": "https://krebsonsecurity.com/2026/09/microsoft-plugs-nearly-1000-security-holes/",
-      "title": "Microsoft Plugs Nearly 1,000 Security Holes",
-      "source": "Krebs on Security",
-      "seen_at": "2026-09-09T13:19:53.979534+01:00",
-      "brief_slug": "2026-09-09-1319-today-s-smb-cyber-lookout-fake-online-shops-stealing-card-details-extortion-scam"
-    },
-    "369f97b0285eecf9": {
-      "url": "https://thehackernews.com/2026/09/new-cpanel-flaw-lets-hosting-account.html",
-      "title": "New cPanel Flaw Lets a Hosting Account With Mail Privileges Run Code as Root",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-09T13:19:53.979534+01:00",
-      "brief_slug": "2026-09-09-1319-today-s-smb-cyber-lookout-fake-online-shops-stealing-card-details-extortion-scam"
-    },
     "a7397cc291ced5fd": {
       "url": "https://thehackernews.com/2026/09/infostealer-logs-expose-replayable-ai.html",
       "title": "Infostealer Logs Expose Replayable AI Tokens That Can Bypass MFA",
@@ -4850,9 +4815,43 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-07T20:45:02.001242+00:00",
       "brief_slug": "2026-12-07-2045-smb-cyber-intelligence-brief-game-lures-stealing-work-logins-supplier-breach-and"
+    },
+    "cd5ba9f020f66dcf": {
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-08T19:30:20.689630+00:00",
+      "brief_slug": "2026-12-08-1930-smb-cyber-intelligence-brief-cloud-supplier-incident-fake-github-apps-sim-swap-f"
+    },
+    "4ce45e8eb6bdb33e": {
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-08T19:30:20.689630+00:00",
+      "brief_slug": "2026-12-08-1930-smb-cyber-intelligence-brief-cloud-supplier-incident-fake-github-apps-sim-swap-f"
+    },
+    "607006a094eef4ce": {
+      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-08T19:30:20.689630+00:00",
+      "brief_slug": "2026-12-08-1930-smb-cyber-intelligence-brief-cloud-supplier-incident-fake-github-apps-sim-swap-f"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-08-1930-smb-cyber-intelligence-brief-cloud-supplier-incident-fake-github-apps-sim-swap-f",
+      "headline": "SMB Cyber Intelligence Brief: Cloud supplier incident + fake GitHub apps + SIM-swap fraud",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams, credential rotation, and fake software download lures",
+      "published_at": "2026-12-08T19:30:20.689630+00:00",
+      "published_label": "Tuesday 08 December 2026, 19:30 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+        "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+        "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
+      ]
+    },
     {
       "slug": "2026-12-07-2045-smb-cyber-intelligence-brief-game-lures-stealing-work-logins-supplier-breach-and",
       "headline": "SMB Cyber Intelligence Brief — Game lures stealing work logins + supplier breach and service disruption scams",
@@ -7119,21 +7118,6 @@
         "https://www.bleepingcomputer.com/news/security/mfas-weakest-link-account-recovery-is-the-new-attack-path/",
         "https://www.bleepingcomputer.com/news/security/veradigm-discloses-patient-data-breach-after-gentlemen-gang-claims-attack/",
         "https://blog.talosintelligence.com/fmc-ongoing-exploitation/"
-      ]
-    },
-    {
-      "slug": "2026-09-09-1319-today-s-smb-cyber-lookout-fake-online-shops-stealing-card-details-extortion-scam",
-      "headline": "Today’s SMB cyber lookout: fake online shops stealing card details, extortion scams, and browser risk",
-      "risk_level": "High",
-      "todays_lookout": "Payment-card fraud via fake online shops + scam-driven extortion and phishing",
-      "published_at": "2026-09-09T13:19:53.979534+01:00",
-      "published_label": "Wednesday 09 September 2026, 13:19 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/doppelcart-fraud-network-uses-119-000-fake-shops-to-steal-credit-cards/",
-        "https://www.bleepingcomputer.com/news/security/man-gets-15-years-in-prison-for-cyberstalking-and-sextortion/",
-        "https://www.bleepingcomputer.com/news/security/google-patches-seventh-chrome-zero-day-exploited-in-attacks-this-year/",
-        "https://krebsonsecurity.com/2026/09/microsoft-plugs-nearly-1000-security-holes/",
-        "https://thehackernews.com/2026/09/new-cpanel-flaw-lets-hosting-account.html"
       ]
     }
   ]
