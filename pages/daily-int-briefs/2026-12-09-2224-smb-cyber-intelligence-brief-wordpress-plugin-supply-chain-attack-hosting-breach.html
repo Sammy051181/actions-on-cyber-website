@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>SMB Cyber Intelligence Brief: WordPress plugin supply-chain attack, hosting breach fallout, and ransomware disruption risks | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" style="display:flex;align-items:center;text-decoration:none;">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+        style="width:220px !important;max-width:220px !important;height:auto !important;display:block !important;object-fit:contain !important;"
+      />
+    </a>
+
+    <nav class="nav">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>SMB Cyber Intelligence Brief: WordPress plugin supply-chain attack, hosting breach fallout, and ransomware disruption risks</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Wednesday 09 December 2026, 22:24 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Supplier &amp; SaaS compromise leading to account takeover and service disruption
+        </div>
+
+        <h2>What to look out for today</h2>
+<ul>
+  <li><strong>WordPress supply-chain risk:</strong> attackers poisoned notification feeds for multiple WordPress plugins (ExtendThemes ecosystem) to run malicious code and <strong>create rogue administrator accounts</strong> without changing the plugin code on WordPress.org.</li>
+  <li><strong>Hosting/provider breach ripple effects:</strong> Latitude.sh reported a breach that led to <strong>customer server hacks</strong> and disruption to its management platform/VMs.</li>
+  <li><strong>Ransomware disruption trend:</strong> the Emperador ransomware group is reported using a <strong>Microsoft-signed</strong> tool to disable security products before encrypting files.</li>
+  <li><strong>Account takeover via phone numbers:</strong> the UK NCSC has highlighted SIM-swap fraud as a route into online accounts (especially where SMS is used for sign-in/reset).</li>
+</ul>
+
+<h2>Why this matters to smaller businesses</h2>
+<p>SMEs often rely on a small number of key systems (website, hosting, email, accounting/payments) and a few suppliers to keep the business running. A compromised website admin account can be used to redirect customers, steal enquiries, or plant further malware. A hosting breach can quickly turn into downtime, data loss, or urgent rebuild costs. Ransomware that first disables security tools increases the chances an attack becomes a full business outage rather than a contained incident.</p>
+
+<h2>Warning signs</h2>
+<ul>
+  <li><strong>Website:</strong> a new WordPress admin user you don’t recognise; unexpected changes to admin roles; new plugins/themes you didn’t approve; unexplained redirects or pop-ups; sudden SEO/spam pages.</li>
+  <li><strong>Hosting:</strong> alerts about new SSH keys, new users, or unusual console access; unexpected reboots; firewall/security group changes; sudden outbound traffic spikes.</li>
+  <li><strong>Security tooling:</strong> endpoint protection suddenly disabled/uninstalled; lots of “tamper protection” or service-stop events; backups becoming inaccessible.</li>
+  <li><strong>Identity/telecoms:</strong> phones losing service (“no signal”) unexpectedly; password reset texts you didn’t request; account recovery attempts for email/banking.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Supply-chain technique:</strong> instead of changing a plugin file you might scan for, attackers can abuse a <em>remote feed</em> used by plugins (e.g. notifications) to deliver malicious behaviour, then silently add an admin account for persistent access.</li>
+  <li><strong>Provider breach follow-on:</strong> if attackers gain access to a hosting provider’s management layer, they may pivot into customer systems to steal data, plant backdoors, or deploy ransomware.</li>
+  <li><strong>Ransomware staging:</strong> disabling security controls first can allow encryption and lateral movement to proceed faster, increasing downtime and recovery costs.</li>
+  <li><strong>SIM swap:</strong> criminals may take over a mobile number to intercept login codes or password resets for email, payroll, or banking.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>WordPress owners:</strong> audit all admin users today (remove anything unknown), reset admin passwords, and confirm <strong>2-step verification</strong> is enabled for admin accounts. Review recently installed/updated plugins and check whether you use ExtendThemes-related plugins.</li>
+  <li><strong>Hosting customers:</strong> review your hosting control panel for new users/keys and rotate credentials/API keys used for management. Ensure you have a recent <strong>offline or immutable backup</strong> you can restore from.</li>
+  <li><strong>Ransomware readiness:</strong> confirm backups are working (test a restore of one file/folder), and ensure staff know how to report suspicious emails and unexpected “security disabled” warnings immediately.</li>
+  <li><strong>Reduce SIM-swap exposure:</strong> avoid SMS for critical admin access where possible; use authenticator apps or passkeys, and ensure your telecoms provider account has a strong PIN/password.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Can you <strong>check our WordPress site</strong> for any unauthorised admin accounts and indicators of plugin-feed abuse, and confirm admin MFA is enforced?</li>
+  <li>Do we have an up-to-date inventory of <strong>who has admin access</strong> to hosting panels, WordPress, and domain/DNS?</li>
+  <li>If our hosting provider is breached, what is our <strong>rebuild plan</strong> (restore steps, DNS changes, clean-server deployment) and how quickly can we execute it?</li>
+  <li>How are our endpoints protected against attempts to <strong>disable security tools</strong>, and what alerts will you see if that happens?</li>
+  <li>Are our backups protected from ransomware (separate credentials, immutability/offline copy), and when was the last <strong>restore test</strong>?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>Several vendors have issued high-severity fixes (including enterprise IT and firewall products, and SAP Commerce Cloud). For most SMEs, the key step is to ask your IT provider whether any of your <strong>internet-facing</strong> systems or managed services use these products and whether updates are being prioritised—especially if you run hosted business platforms or outsource network security to a managed provider.</p>
+
+        <h2>One action today</h2>
+        <p>Audit your WordPress admin users today (remove any unknown admins) and enforce MFA for all admin accounts.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber CTA: Use our “Supplier &amp; SaaS incident quick-check” checklist (access review, credential rotation, and backup/restore verification).</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html" rel="noopener noreferrer">Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/" rel="noopener noreferrer">ExtendThemes supply chain attack creates rogue WordPress admins</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/" rel="noopener noreferrer">Bare metal host Latitude.sh breach led to customer server hacks</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/" rel="noopener noreferrer">Emperador ransomware uses new SystemKiller tool to disable security</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts" rel="noopener noreferrer">SIM swap fraud: how criminals use phone numbers to access your online accounts</a> <span class="muted">(NCSC All Updates)</span></li><li><a href="https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html" rel="noopener noreferrer">Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/" rel="noopener noreferrer">SAP patches max severity flaws in Commerce Cloud, API Gateway</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+</body>
+</html>

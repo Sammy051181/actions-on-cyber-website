@@ -1,103 +1,5 @@
 {
   "seen_urls": {
-    "a7397cc291ced5fd": {
-      "url": "https://thehackernews.com/2026/09/infostealer-logs-expose-replayable-ai.html",
-      "title": "Infostealer Logs Expose Replayable AI Tokens That Can Bypass MFA",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-09T20:16:38.474912+01:00",
-      "brief_slug": "2026-09-09-2016-today-s-smb-cyber-lookout-infostealers-mfa-recovery-scams-and-vendor-breach-ripp"
-    },
-    "7b70efb6ff4b477e": {
-      "url": "https://www.bleepingcomputer.com/news/security/mfas-weakest-link-account-recovery-is-the-new-attack-path/",
-      "title": "MFA's Weakest Link: Account Recovery Is the New Attack Path",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-09T20:16:38.474912+01:00",
-      "brief_slug": "2026-09-09-2016-today-s-smb-cyber-lookout-infostealers-mfa-recovery-scams-and-vendor-breach-ripp"
-    },
-    "1f143425b810d0d3": {
-      "url": "https://www.bleepingcomputer.com/news/security/veradigm-discloses-patient-data-breach-after-gentlemen-gang-claims-attack/",
-      "title": "Veradigm warns of patient data breach after ransomware gang claims attack",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-09T20:16:38.474912+01:00",
-      "brief_slug": "2026-09-09-2016-today-s-smb-cyber-lookout-infostealers-mfa-recovery-scams-and-vendor-breach-ripp"
-    },
-    "0ef308ce9d4e9c5d": {
-      "url": "https://blog.talosintelligence.com/fmc-ongoing-exploitation/",
-      "title": "Active exploitation of Cisco Secure Firewall Management Center vulnerabilities",
-      "source": "Cisco Talos",
-      "seen_at": "2026-09-09T20:16:38.474912+01:00",
-      "brief_slug": "2026-09-09-2016-today-s-smb-cyber-lookout-infostealers-mfa-recovery-scams-and-vendor-breach-ripp"
-    },
-    "e8f0461d27489cea": {
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-watchguard-rce-flaw-now-exploited-in-ransomware-attacks/",
-      "title": "CISA: WatchGuard RCE flaw now exploited in ransomware attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-10T13:13:46.949214+01:00",
-      "brief_slug": "2026-09-10-1313-actively-exploited-firewall-appliance-attacks-supplier-email-breach-phishing"
-    },
-    "8e055682245b5bc3": {
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-confirms-cve-2026-20079-secure-fmc-flaw-exploited-in-attacks/",
-      "title": "Cisco confirms CVE-2026-20079 Secure FMC flaw exploited in attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-10T13:13:46.949214+01:00",
-      "brief_slug": "2026-09-10-1313-actively-exploited-firewall-appliance-attacks-supplier-email-breach-phishing"
-    },
-    "d90663f60bbdab48": {
-      "url": "https://www.cisa.gov/news-events/alerts/2026/09/09/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "seen_at": "2026-09-10T13:13:46.949214+01:00",
-      "brief_slug": "2026-09-10-1313-actively-exploited-firewall-appliance-attacks-supplier-email-breach-phishing"
-    },
-    "06d5e914515aea02": {
-      "url": "https://www.bleepingcomputer.com/news/security/trezor-warns-users-of-email-provider-breach-phishing-attacks/",
-      "title": "Trezor warns users of email provider breach, phishing attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-10T13:13:46.949214+01:00",
-      "brief_slug": "2026-09-10-1313-actively-exploited-firewall-appliance-attacks-supplier-email-breach-phishing"
-    },
-    "da907d9c99a0183c": {
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-fmc-flaws-exploited-by-ransomware-gang-state-sponsored-hackers/",
-      "title": "Cisco FMC flaws exploited by ransomware gang, state-sponsored hackers",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-10T17:26:15.801979+01:00",
-      "brief_slug": "2026-09-10-1726-today-s-smb-cyber-lookout-edge-devices-and-print-servers-under-pressure-ransomwa"
-    },
-    "33af29f71c8c9221": {
-      "url": "https://thehackernews.com/2026/09/check-point-discloses-two-98-rated-vpn.html",
-      "title": "Check Point Discloses Two 9.8-Rated VPN Certificate Flaws Enabling Unauthenticated RCE",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-10T17:26:15.801979+01:00",
-      "brief_slug": "2026-09-10-1726-today-s-smb-cyber-lookout-edge-devices-and-print-servers-under-pressure-ransomwa"
-    },
-    "09079ade99fff94c": {
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-exploited-papercut-flaws-to-hack-395-organizations/",
-      "title": "AI-powered attack exploited PaperCut flaws to hack 395 organizations",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-10T17:26:15.801979+01:00",
-      "brief_slug": "2026-09-10-1726-today-s-smb-cyber-lookout-edge-devices-and-print-servers-under-pressure-ransomwa"
-    },
-    "87c0628b9f68a2fd": {
-      "url": "https://www.bleepingcomputer.com/news/security/new-bluemoon-kit-exploited-windows-and-chrome-zero-day-flaws/",
-      "title": "New 'BlueMoon' kit exploited Windows and Chrome zero-day flaws",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-10T17:26:15.801979+01:00",
-      "brief_slug": "2026-09-10-1726-today-s-smb-cyber-lookout-edge-devices-and-print-servers-under-pressure-ransomwa"
-    },
-    "9927501cbbee3b72": {
-      "url": "https://thehackernews.com/2026/09/four-spy-groups-used-same-chrome-and.html",
-      "title": "Four Spy Groups Used the Same Chrome and Windows Exploit Kit Within a Week",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-10T17:26:15.801979+01:00",
-      "brief_slug": "2026-09-10-1726-today-s-smb-cyber-lookout-edge-devices-and-print-servers-under-pressure-ransomwa"
-    },
-    "5c2c44a4efeab7a0": {
-      "url": "https://www.bleepingcomputer.com/news/security/idscan-confirms-breach-tied-to-153-million-stolen-drivers-licenses/",
-      "title": "IDScan confirms breach tied to 153 million stolen driver’s licenses",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-10T17:26:15.801979+01:00",
-      "brief_slug": "2026-09-10-1726-today-s-smb-cyber-lookout-edge-devices-and-print-servers-under-pressure-ransomwa"
-    },
     "42df196f2b731e5c": {
       "url": "https://www.bleepingcomputer.com/news/security/trezor-347-000-users-targeted-in-phishing-attacks-after-brevo-breach/",
       "title": "Trezor: 347,000 users targeted in phishing attacks after Brevo breach",
@@ -4836,9 +4738,75 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-08T19:30:20.689630+00:00",
       "brief_slug": "2026-12-08-1930-smb-cyber-intelligence-brief-cloud-supplier-incident-fake-github-apps-sim-swap-f"
+    },
+    "73e283f9ebc99267": {
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-09T22:24:29.486674+00:00",
+      "brief_slug": "2026-12-09-2224-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-attack-hosting-breach"
+    },
+    "67eacec2ed8a1757": {
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-09T22:24:29.486674+00:00",
+      "brief_slug": "2026-12-09-2224-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-attack-hosting-breach"
+    },
+    "e796232c43d6b382": {
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-09T22:24:29.486674+00:00",
+      "brief_slug": "2026-12-09-2224-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-attack-hosting-breach"
+    },
+    "e8f6b91cd5774079": {
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-09T22:24:29.486674+00:00",
+      "brief_slug": "2026-12-09-2224-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-attack-hosting-breach"
+    },
+    "189cd55c10433b33": {
+      "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+      "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+      "source": "NCSC All Updates",
+      "seen_at": "2026-12-09T22:24:29.486674+00:00",
+      "brief_slug": "2026-12-09-2224-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-attack-hosting-breach"
+    },
+    "336e0ce7e8e4586e": {
+      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-09T22:24:29.486674+00:00",
+      "brief_slug": "2026-12-09-2224-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-attack-hosting-breach"
+    },
+    "2cac1da9bf1daa2f": {
+      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-09T22:24:29.486674+00:00",
+      "brief_slug": "2026-12-09-2224-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-attack-hosting-breach"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-09-2224-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-attack-hosting-breach",
+      "headline": "SMB Cyber Intelligence Brief: WordPress plugin supply-chain attack, hosting breach fallout, and ransomware disruption risks",
+      "risk_level": "High",
+      "todays_lookout": "Supplier & SaaS compromise leading to account takeover and service disruption",
+      "published_at": "2026-12-09T22:24:29.486674+00:00",
+      "published_label": "Wednesday 09 December 2026, 22:24 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+        "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+        "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+        "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+        "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+        "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+        "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
+      ]
+    },
     {
       "slug": "2026-12-08-1930-smb-cyber-intelligence-brief-cloud-supplier-incident-fake-github-apps-sim-swap-f",
       "headline": "SMB Cyber Intelligence Brief: Cloud supplier incident + fake GitHub apps + SIM-swap fraud",
@@ -7074,50 +7042,6 @@
         "https://www.bleepingcomputer.com/news/security/new-android-malware-encrypts-files-steals-data-and-harasses-victims/",
         "https://thehackernews.com/2026/09/gigabud-creates-android-work-profiles.html",
         "https://www.bleepingcomputer.com/news/security/surfshark-vpn-says-hackers-breached-internal-testing-proxy-servers/"
-      ]
-    },
-    {
-      "slug": "2026-09-10-1726-today-s-smb-cyber-lookout-edge-devices-and-print-servers-under-pressure-ransomwa",
-      "headline": "Today’s SMB cyber lookout: edge devices and print servers under pressure (ransomware risk)",
-      "risk_level": "High",
-      "todays_lookout": "Supplier and edge-security compromise leading to ransomware and account takeover",
-      "published_at": "2026-09-10T17:26:15.801979+01:00",
-      "published_label": "Thursday 10 September 2026, 17:26 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/cisco-fmc-flaws-exploited-by-ransomware-gang-state-sponsored-hackers/",
-        "https://thehackernews.com/2026/09/check-point-discloses-two-98-rated-vpn.html",
-        "https://www.bleepingcomputer.com/news/security/ai-powered-attack-exploited-papercut-flaws-to-hack-395-organizations/",
-        "https://www.bleepingcomputer.com/news/security/new-bluemoon-kit-exploited-windows-and-chrome-zero-day-flaws/",
-        "https://thehackernews.com/2026/09/four-spy-groups-used-same-chrome-and.html",
-        "https://www.bleepingcomputer.com/news/security/idscan-confirms-breach-tied-to-153-million-stolen-drivers-licenses/"
-      ]
-    },
-    {
-      "slug": "2026-09-10-1313-actively-exploited-firewall-appliance-attacks-supplier-email-breach-phishing",
-      "headline": "Actively exploited firewall/appliance attacks + supplier email breach phishing",
-      "risk_level": "High",
-      "todays_lookout": "Ransomware entry via internet-facing security appliances and supplier-style phishing",
-      "published_at": "2026-09-10T13:13:46.949214+01:00",
-      "published_label": "Thursday 10 September 2026, 13:13 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/cisa-watchguard-rce-flaw-now-exploited-in-ransomware-attacks/",
-        "https://www.bleepingcomputer.com/news/security/cisco-confirms-cve-2026-20079-secure-fmc-flaw-exploited-in-attacks/",
-        "https://www.cisa.gov/news-events/alerts/2026/09/09/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-        "https://www.bleepingcomputer.com/news/security/trezor-warns-users-of-email-provider-breach-phishing-attacks/"
-      ]
-    },
-    {
-      "slug": "2026-09-09-2016-today-s-smb-cyber-lookout-infostealers-mfa-recovery-scams-and-vendor-breach-ripp",
-      "headline": "Today’s SMB cyber lookout: infostealers, MFA recovery scams, and vendor breach ripple effects",
-      "risk_level": "High",
-      "todays_lookout": "Account takeover via infostealers and account-recovery social engineering (plus supplier breach ripple effects)",
-      "published_at": "2026-09-09T20:16:38.474912+01:00",
-      "published_label": "Wednesday 09 September 2026, 20:16 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/infostealer-logs-expose-replayable-ai.html",
-        "https://www.bleepingcomputer.com/news/security/mfas-weakest-link-account-recovery-is-the-new-attack-path/",
-        "https://www.bleepingcomputer.com/news/security/veradigm-discloses-patient-data-breach-after-gentlemen-gang-claims-attack/",
-        "https://blog.talosintelligence.com/fmc-ongoing-exploitation/"
       ]
     }
   ]
