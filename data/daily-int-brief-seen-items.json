@@ -1,75 +1,5 @@
 {
   "seen_urls": {
-    "42df196f2b731e5c": {
-      "url": "https://www.bleepingcomputer.com/news/security/trezor-347-000-users-targeted-in-phishing-attacks-after-brevo-breach/",
-      "title": "Trezor: 347,000 users targeted in phishing attacks after Brevo breach",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-11T13:11:47.150330+01:00",
-      "brief_slug": "2026-09-11-1311-smb-cyber-brief-supplier-triggered-phishing-actively-exploited-admin-tools-firew"
-    },
-    "788925358fae7cd2": {
-      "url": "https://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html",
-      "title": "Cisco FMC Flaws Exploited to Steal Credentials and Deploy Qilin Ransomware",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-11T13:11:47.150330+01:00",
-      "brief_slug": "2026-09-11-1311-smb-cyber-brief-supplier-triggered-phishing-actively-exploited-admin-tools-firew"
-    },
-    "af3b87dfbf9c1260": {
-      "url": "https://thehackernews.com/2026/09/papercut-replaces-emergency-patches.html",
-      "title": "PaperCut Replaces Emergency Patches With Fixes for Two Actively Exploited Flaws",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-11T13:11:47.150330+01:00",
-      "brief_slug": "2026-09-11-1311-smb-cyber-brief-supplier-triggered-phishing-actively-exploited-admin-tools-firew"
-    },
-    "b8fb164281cc000e": {
-      "url": "https://www.bleepingcomputer.com/news/security/new-android-malware-encrypts-files-steals-data-and-harasses-victims/",
-      "title": "New Android malware encrypts files, steals data, and harasses victims",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-11T13:11:47.150330+01:00",
-      "brief_slug": "2026-09-11-1311-smb-cyber-brief-supplier-triggered-phishing-actively-exploited-admin-tools-firew"
-    },
-    "4cb585b593c9dde3": {
-      "url": "https://thehackernews.com/2026/09/gigabud-creates-android-work-profiles.html",
-      "title": "Gigabud Creates Android Work Profiles to Hide From Banking App Malware Checks",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-11T13:11:47.150330+01:00",
-      "brief_slug": "2026-09-11-1311-smb-cyber-brief-supplier-triggered-phishing-actively-exploited-admin-tools-firew"
-    },
-    "1b1eebcbc6b8a9f4": {
-      "url": "https://www.bleepingcomputer.com/news/security/surfshark-vpn-says-hackers-breached-internal-testing-proxy-servers/",
-      "title": "Surfshark VPN says hackers breached internal testing, proxy servers",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-11T13:11:47.150330+01:00",
-      "brief_slug": "2026-09-11-1311-smb-cyber-brief-supplier-triggered-phishing-actively-exploited-admin-tools-firew"
-    },
-    "4cfe001916713209": {
-      "url": "https://www.bleepingcomputer.com/news/security/how-threat-actors-are-turning-trusted-ai-platforms-into-an-attack-surface/",
-      "title": "How Threat Actors Are Turning Trusted AI Platforms Into an Attack Surface",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-11T17:28:21.751398+01:00",
-      "brief_slug": "2026-09-11-1728-today-s-smb-lookout-trusted-ai-tools-being-used-as-a-new-phishing-and-malware-de"
-    },
-    "0f8accb03f1064f0": {
-      "url": "https://thehackernews.com/2026/09/claude-used-to-automate-exploitation.html",
-      "title": "Claude Used to Automate Exploitation and Data Theft Across Multiple Victims",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-11T17:28:21.751398+01:00",
-      "brief_slug": "2026-09-11-1728-today-s-smb-lookout-trusted-ai-tools-being-used-as-a-new-phishing-and-malware-de"
-    },
-    "dae251a2004b33d7": {
-      "url": "https://thehackernews.com/2026/09/russian-state-sponsored-hackers-use.html",
-      "title": "Russian State-Sponsored Hackers Use Claude to Rebuild Malware After Detection",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-11T17:28:21.751398+01:00",
-      "brief_slug": "2026-09-11-1728-today-s-smb-lookout-trusted-ai-tools-being-used-as-a-new-phishing-and-malware-de"
-    },
-    "6d77d0f66755e664": {
-      "url": "https://thehackernews.com/2026/09/attackers-chain-jfrog-artifactory-flaws.html",
-      "title": "Attackers Chain JFrog Artifactory Flaws to Gain Admin Control and Plant Backdoors",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-11T17:28:21.751398+01:00",
-      "brief_slug": "2026-09-11-1728-today-s-smb-lookout-trusted-ai-tools-being-used-as-a-new-phishing-and-malware-de"
-    },
     "82dfd2b2ae389af2": {
       "url": "https://www.bleepingcomputer.com/news/security/passkey-themed-phishing-attacks-lead-to-microsoft-365-data-theft/",
       "title": "Passkey-themed phishing attacks lead to Microsoft 365 data theft",
@@ -4787,9 +4717,51 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-09T22:24:29.486674+00:00",
       "brief_slug": "2026-12-09-2224-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-attack-hosting-breach"
+    },
+    "3452fe20104f71c1": {
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-11T00:06:56.202560+00:00",
+      "brief_slug": "2026-12-11-0006-actively-exploited-firewall-and-iis-asp-net-attacks-reduce-exposure-before-the-w"
+    },
+    "d9c92f87278d2306": {
+      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-11T00:06:56.202560+00:00",
+      "brief_slug": "2026-12-11-0006-actively-exploited-firewall-and-iis-asp-net-attacks-reduce-exposure-before-the-w"
+    },
+    "8e409a758871572f": {
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-11T00:06:56.202560+00:00",
+      "brief_slug": "2026-12-11-0006-actively-exploited-firewall-and-iis-asp-net-attacks-reduce-exposure-before-the-w"
+    },
+    "0578992c795c5f0e": {
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "source": "CISA Cybersecurity Advisories",
+      "seen_at": "2026-12-11T00:06:56.202560+00:00",
+      "brief_slug": "2026-12-11-0006-actively-exploited-firewall-and-iis-asp-net-attacks-reduce-exposure-before-the-w"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-11-0006-actively-exploited-firewall-and-iis-asp-net-attacks-reduce-exposure-before-the-w",
+      "headline": "Actively exploited firewall and IIS/ASP.NET attacks: reduce exposure before the weekend",
+      "risk_level": "High",
+      "todays_lookout": "Internet-facing firewall & web server compromise leading to ransomware and disruption",
+      "published_at": "2026-12-11T00:06:56.202560+00:00",
+      "published_label": "Friday 11 December 2026, 00:06 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+        "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+        "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+        "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+      ]
+    },
     {
       "slug": "2026-12-09-2224-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-attack-hosting-breach",
       "headline": "SMB Cyber Intelligence Brief: WordPress plugin supply-chain attack, hosting breach fallout, and ransomware disruption risks",
@@ -7012,36 +6984,6 @@
       "source_urls": [
         "https://www.bleepingcomputer.com/news/security/passkey-themed-phishing-attacks-lead-to-microsoft-365-data-theft/",
         "https://www.bleepingcomputer.com/news/security/artifactory-flaws-chained-in-attacks-deploying-backdoor-malware/"
-      ]
-    },
-    {
-      "slug": "2026-09-11-1728-today-s-smb-lookout-trusted-ai-tools-being-used-as-a-new-phishing-and-malware-de",
-      "headline": "Today’s SMB lookout: trusted AI tools being used as a new phishing and malware delivery route",
-      "risk_level": "Moderate",
-      "todays_lookout": "AI platform abuse, phishing lures and identity compromise",
-      "published_at": "2026-09-11T17:28:21.751398+01:00",
-      "published_label": "Friday 11 September 2026, 17:28 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/how-threat-actors-are-turning-trusted-ai-platforms-into-an-attack-surface/",
-        "https://thehackernews.com/2026/09/claude-used-to-automate-exploitation.html",
-        "https://thehackernews.com/2026/09/russian-state-sponsored-hackers-use.html",
-        "https://thehackernews.com/2026/09/attackers-chain-jfrog-artifactory-flaws.html"
-      ]
-    },
-    {
-      "slug": "2026-09-11-1311-smb-cyber-brief-supplier-triggered-phishing-actively-exploited-admin-tools-firew",
-      "headline": "SMB Cyber Brief: supplier-triggered phishing + actively exploited admin tools (firewall/printing)",
-      "risk_level": "High",
-      "todays_lookout": "Supplier incident scams and actively exploited business admin platforms",
-      "published_at": "2026-09-11T13:11:47.150330+01:00",
-      "published_label": "Friday 11 September 2026, 13:11 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/trezor-347-000-users-targeted-in-phishing-attacks-after-brevo-breach/",
-        "https://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html",
-        "https://thehackernews.com/2026/09/papercut-replaces-emergency-patches.html",
-        "https://www.bleepingcomputer.com/news/security/new-android-malware-encrypts-files-steals-data-and-harasses-victims/",
-        "https://thehackernews.com/2026/09/gigabud-creates-android-work-profiles.html",
-        "https://www.bleepingcomputer.com/news/security/surfshark-vpn-says-hackers-breached-internal-testing-proxy-servers/"
       ]
     }
   ]
