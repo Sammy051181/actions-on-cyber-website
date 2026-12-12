@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Today’s SME cyber lookout: silent payment diversion via browser extensions + supplier breach follow‑ons | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" style="display:flex;align-items:center;text-decoration:none;">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+        style="width:220px !important;max-width:220px !important;height:auto !important;display:block !important;object-fit:contain !important;"
+      />
+    </a>
+
+    <nav class="nav">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Today’s SME cyber lookout: silent payment diversion via browser extensions + supplier breach follow‑ons</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Saturday 12 December 2026, 00:28 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Payment fraud via browser add-ons and supplier-incident phishing
+        </div>
+
+        <h2>What to look out for today</h2>
+<p><strong>1) Payment diversion from inside the browser:</strong> reports describe a malicious Chrome extension that can hijack online banking sessions and <em>quietly swap the payee</em> (and sometimes the amount) while the user thinks they’re making a normal transfer.</p>
+<p><strong>2) Supplier breach follow-ons:</strong> a disclosed breach at a third-party payment provider used by Ryanair may drive phishing, fake refund messages, and identity-based scams. Separately, GitHub has confirmed some enterprise customer data was exposed as part of a wider breach of internal repositories.</p>
+
+<h2>Why this matters to smaller businesses</h2>
+<ul>
+  <li><strong>Finance teams are prime targets:</strong> if a payment can be altered at the last second, normal “we set up the payment ourselves” assumptions may fail.</li>
+  <li><strong>Supplier incidents ripple outward:</strong> even if your organisation isn’t directly breached, criminals can use public breach news to craft convincing emails, calls, and fake refund/chargeback requests.</li>
+  <li><strong>Trust in SaaS and platforms:</strong> where customer data is held by suppliers (payments, developer platforms, cloud tools), attackers may use exposed details to improve impersonation attempts.</li>
+</ul>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>Staff report a browser extension they don’t recognise, or “helpful” add-ons for PDFs, coupons, AI tools, screen sharing, or banking utilities.</li>
+  <li>Payments show as sent to an unexpected beneficiary, or beneficiary details change between approval and confirmation.</li>
+  <li>Unusual prompts in online banking (extra authorisations, new security steps, or sudden “session expired” messages) followed by a request to retry.</li>
+  <li>Emails/SMS/calls referencing airline refunds, travel disruption, or “payment provider security incidents” pushing urgency or links.</li>
+  <li>Messages claiming to be from GitHub/Microsoft/your developer tooling provider asking for credential resets via a link.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Malicious extension route:</strong> trick a user into installing a Chrome extension (often via a realistic website, email lure, or “update needed” prompt). Once installed, it can interfere with what the user sees during a bank transfer.</li>
+  <li><strong>Breach-themed phishing route:</strong> use well-publicised incidents (e.g., a payment provider breach affecting a big brand) to send believable refund/compensation forms, “verify your booking” prompts, or fake invoices.</li>
+  <li><strong>Business email compromise support:</strong> if attackers learn company names, contacts, or internal details from supplier exposure, it can make invoice and mandate-change scams more convincing.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Lock down browser extensions:</strong> review installed extensions on finance/admin machines and remove anything non-essential. Where possible, restrict who can install extensions.</li>
+  <li><strong>Add a payment ‘beneficiary check’ step:</strong> for all new payees or changed bank details, verify via a known-good phone number (not one supplied in the email). Consider a dual-approval step that includes reading back the sort code/account number.</li>
+  <li><strong>Brief staff on breach-themed lures:</strong> tell teams to treat “refund/compensation/security incident” emails as suspicious—especially anything pushing links, attachments, or urgency.</li>
+  <li><strong>Monitor for payment anomalies:</strong> spot-check recent transfers for unexpected beneficiaries or amounts; investigate immediately if anything looks off.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Can we <strong>restrict Chrome/Edge extension installation</strong> (especially on finance devices) and enforce an allow-list?</li>
+  <li>Do we have <strong>central visibility</strong> of browser extensions installed across company laptops?</li>
+  <li>What controls do we have to reduce payment fraud risk (e.g., device hardening for banking, phishing-resistant MFA where available, web filtering)?</li>
+  <li>If a supplier incident affects us, what’s our <strong>rapid comms plan</strong> to warn staff and customers about impersonation scams?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>Keep an eye on urgent security updates for widely used remote access and gateway products. If your business (or your IT provider) runs Citrix NetScaler in a customer-managed setup, confirm they have a prompt process to apply critical fixes and verify exposure—these types of systems are often targeted because they sit on the edge of networks.</p>
+
+        <h2>One action today</h2>
+        <p>Today, review and remove non-essential browser extensions on any device used for online banking, and restrict extension installs for finance/admin users.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber CTA: “Invoice &amp; payment change scam checklist (call-back verification and dual approval)”</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html" rel="noopener noreferrer">Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/" rel="noopener noreferrer">Ryanair data breach at payment provider impacts 500,000 passengers</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html" rel="noopener noreferrer">GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html" rel="noopener noreferrer">Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass</a> <span class="muted">(The Hacker News)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+</body>
+</html>
