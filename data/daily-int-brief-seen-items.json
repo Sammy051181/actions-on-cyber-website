@@ -1,26 +1,5 @@
 {
   "seen_urls": {
-    "fa59062d0b2fe8ab": {
-      "url": "https://thehackernews.com/2026/09/attackers-use-passkey-phishing-to.html",
-      "title": "Attackers Use Passkey Phishing to Hijack Microsoft Cloud Accounts and Exfiltrate Data",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-13T13:43:05.756538+01:00",
-      "brief_slug": "2026-09-13-1343-today-s-smb-cyber-lookout-passkey-themed-phishing-targeting-microsoft-cloud-acco"
-    },
-    "b2a972265875efe1": {
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-tencent-app-flaw-to-deploy-grayrabbit-malware/",
-      "title": "Hackers exploit Tencent app flaw to deploy GrayRabbit malware",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-13T19:46:45.463766+01:00",
-      "brief_slug": "2026-09-13-1946-sunday-brief-watch-for-malware-via-popular-windows-apps-and-ai-driven-secret-the"
-    },
-    "ed5e0e272a953e8d": {
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-abused-claude-to-extract-secrets-from-18m-android-apps/",
-      "title": "Hackers abused Claude to extract secrets from 1.8M Android apps",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-13T19:46:45.463766+01:00",
-      "brief_slug": "2026-09-13-1946-sunday-brief-watch-for-malware-via-popular-windows-apps-and-ai-driven-secret-the"
-    },
     "0952b915a227a263": {
       "url": "https://www.bleepingcomputer.com/news/security/webinar-how-malicious-oauth-apps-can-lead-to-google-workspace-breaches/",
       "title": "Webinar: How malicious OAuth apps can lead to Google Workspace breaches",
@@ -4703,9 +4682,43 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-12T00:28:25.699517+00:00",
       "brief_slug": "2026-12-12-0028-today-s-sme-cyber-lookout-silent-payment-diversion-via-browser-extensions-suppli"
+    },
+    "4e897eff3b0ce097": {
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-12T23:04:09.666328+00:00",
+      "brief_slug": "2026-12-12-2304-weekend-smb-cyber-brief-terraform-supplier-breach-outage-plus-disruption-and-ran"
+    },
+    "cc540a0c6027b7f1": {
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-12T23:04:09.666328+00:00",
+      "brief_slug": "2026-12-12-2304-weekend-smb-cyber-brief-terraform-supplier-breach-outage-plus-disruption-and-ran"
+    },
+    "0d050d0a2e1157bd": {
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-12T23:04:09.666328+00:00",
+      "brief_slug": "2026-12-12-2304-weekend-smb-cyber-brief-terraform-supplier-breach-outage-plus-disruption-and-ran"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-12-2304-weekend-smb-cyber-brief-terraform-supplier-breach-outage-plus-disruption-and-ran",
+      "headline": "Weekend SMB Cyber Brief: Terraform supplier breach/outage, plus disruption and ransomware themes",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams and cloud/service disruption",
+      "published_at": "2026-12-12T23:04:09.666328+00:00",
+      "published_label": "Saturday 12 December 2026, 23:04 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+        "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+      ]
+    },
     {
       "slug": "2026-12-12-0028-today-s-sme-cyber-lookout-silent-payment-diversion-via-browser-extensions-suppli",
       "headline": "Today’s SME cyber lookout: silent payment diversion via browser extensions + supplier breach follow‑ons",
@@ -6893,29 +6906,6 @@
         "https://www.bleepingcomputer.com/news/security/webinar-how-malicious-oauth-apps-can-lead-to-google-workspace-breaches/",
         "https://www.bleepingcomputer.com/news/security/revolut-discloses-data-breach-exposing-financial-info-passports/",
         "https://www.bleepingcomputer.com/news/microsoft/microsoft-september-updates-cause-rds-failures-on-windows-server/"
-      ]
-    },
-    {
-      "slug": "2026-09-13-1946-sunday-brief-watch-for-malware-via-popular-windows-apps-and-ai-driven-secret-the",
-      "headline": "Sunday brief: watch for malware via popular Windows apps, and AI-driven secret theft",
-      "risk_level": "High",
-      "todays_lookout": "Malware delivery via third‑party desktop apps + secret theft via AI tooling",
-      "published_at": "2026-09-13T19:46:45.463766+01:00",
-      "published_label": "Sunday 13 September 2026, 19:46 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/hackers-exploit-tencent-app-flaw-to-deploy-grayrabbit-malware/",
-        "https://www.bleepingcomputer.com/news/security/hackers-abused-claude-to-extract-secrets-from-18m-android-apps/"
-      ]
-    },
-    {
-      "slug": "2026-09-13-1343-today-s-smb-cyber-lookout-passkey-themed-phishing-targeting-microsoft-cloud-acco",
-      "headline": "Today’s SMB cyber lookout: passkey-themed phishing targeting Microsoft cloud accounts",
-      "risk_level": "High",
-      "todays_lookout": "Cloud account takeover + CEO/finance impersonation scams",
-      "published_at": "2026-09-13T13:43:05.756538+01:00",
-      "published_label": "Sunday 13 September 2026, 13:43 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/attackers-use-passkey-phishing-to.html"
       ]
     }
   ]
