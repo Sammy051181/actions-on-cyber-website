@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Sunday brief: phishing lures, mobile app fraud risk, and supplier dependency checks | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" style="display:flex;align-items:center;text-decoration:none;">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+        style="width:220px !important;max-width:220px !important;height:auto !important;display:block !important;object-fit:contain !important;"
+      />
+    </a>
+
+    <nav class="nav">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Sunday brief: phishing lures, mobile app fraud risk, and supplier dependency checks</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">Moderate</span>
+        <span>Sunday 13 December 2026, 22:50 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Phishing lures and third‑party/service dependency risk (mobile apps, DNS/resolvers)
+        </div>
+
+        <h2>What to look out for today</h2>
+<p>Today’s theme is practical: criminals are using more convincing phishing lures and scaling up fraud against mobile apps and online services. Separately, a change to a major public DNS service in Belgium is a useful reminder to map your dependencies and have a fallback plan for critical internet services.</p>
+<ul>
+  <li><strong>Phishing with topical “news” lures</strong> – targeted emails referencing real events to get people to open messages or click links.</li>
+  <li><strong>Mobile app / online service fraud</strong> – attackers reverse-engineer apps to find credentials, API endpoints, and ways to automate fraud.</li>
+  <li><strong>Supplier dependency risk (DNS/resolver changes)</strong> – if staff, sites or devices rely on a specific resolver, service changes can cause avoidable disruption.</li>
+</ul>
+
+<h2>Why this matters to smaller businesses</h2>
+<p>SMEs are often targeted because they have less time to verify unusual requests and may rely heavily on a few cloud and network providers. A single successful phish or credential theft can lead to invoice fraud, payroll diversion, account takeovers, or ransomware. Even non-security service changes (like DNS) can break access to business apps if you’re unknowingly dependent on one provider.</p>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>Emails or messages referencing a major incident or humanitarian event and urging immediate action (download, open an attachment, “review document”).</li>
+  <li>Unexpected MFA prompts, password reset emails, or login alerts from Microsoft 365, Google, Xero, QuickBooks, banking, or CRM tools.</li>
+  <li>Customers or staff reporting the mobile app “acting oddly”: repeated logouts, failed payments, or new device sign-ins.</li>
+  <li>Sudden issues reaching websites or cloud services from one location/network (can indicate DNS/resolver configuration or filtering changes).</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Spear-phishing</strong>: attackers tailor messages using real-world news to increase credibility and get a foothold (credentials, malware, or remote access).</li>
+  <li><strong>App/API abuse</strong>: attackers analyse mobile apps to discover hidden endpoints and authentication flows, then attempt credential stuffing, token theft, or transaction fraud at scale.</li>
+  <li><strong>Follow-on fraud</strong>: once inside an email account, criminals watch for invoices and payment runs, then send believable “bank details changed” messages.</li>
+  <li><strong>Dependency blind spots</strong>: relying on a single DNS resolver (directly or via an IT supplier baseline) can create a single point of failure if policies or availability change.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Run a 5-minute staff reminder</strong>: no clicking links/attachments from “news lures”; verify requests using a known-good phone number or internal chat.</li>
+  <li><strong>Review your payment-change process</strong>: require a call-back verification for any supplier bank detail change (even if it appears to come from a known contact).</li>
+  <li><strong>Check account takeover signals</strong>: review recent sign-in alerts for your email and finance tools; confirm MFA is enabled for all admin and finance users.</li>
+  <li><strong>Map critical internet dependencies</strong>: ask what DNS resolvers your offices, laptops, and security products actually use, and document a fallback.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>“Can you show us our current DNS/resolver configuration across office networks and managed laptops, and what the fallback is if a provider changes policy or goes offline?”</li>
+  <li>“Do we have conditional access / risk-based sign-in controls for Microsoft 365/Google, especially for finance and admin accounts?”</li>
+  <li>“How quickly would you detect and respond to unusual email forwarding rules or suspicious inbox access (common after a phish)?”</li>
+  <li>“If one of our mobile apps is targeted for fraud, what monitoring/alerts do we have for unusual logins, payment failures, or API abuse?”</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>No specific patch action is the main takeaway today. The more immediate risk is people being tricked by convincing phishing and account takeover attempts, plus hidden reliance on single providers (like DNS). Focus on verification steps, MFA, and visibility of sign-ins and configurations.</p>
+
+        <h2>One action today</h2>
+        <p>Send a short internal note today: treat event-themed emails as suspicious, and verify any payment/bank-detail change by calling a trusted number before acting.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>CTA: Use the Actions On Cyber checklist “How to verify supplier bank detail changes (invoice fraud playbook)”</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html" rel="noopener noreferrer">China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/" rel="noopener noreferrer">Mobile Apps Are on the Front Line of Financial Cybercrime</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/" rel="noopener noreferrer">Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+</body>
+</html>

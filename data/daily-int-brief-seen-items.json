@@ -1,68 +1,5 @@
 {
   "seen_urls": {
-    "0952b915a227a263": {
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-malicious-oauth-apps-can-lead-to-google-workspace-breaches/",
-      "title": "Webinar: How malicious OAuth apps can lead to Google Workspace breaches",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-14T15:01:44.097165+01:00",
-      "brief_slug": "2026-09-14-1501-smb-cyber-intelligence-brief-oauth-consent-scams-revolut-breach-ripple-effects-a"
-    },
-    "9c68dabef82ce017": {
-      "url": "https://www.bleepingcomputer.com/news/security/revolut-discloses-data-breach-exposing-financial-info-passports/",
-      "title": "Revolut discloses data breach exposing financial info, passports",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-14T15:01:44.097165+01:00",
-      "brief_slug": "2026-09-14-1501-smb-cyber-intelligence-brief-oauth-consent-scams-revolut-breach-ripple-effects-a"
-    },
-    "d736f387a99b1e2c": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-september-updates-cause-rds-failures-on-windows-server/",
-      "title": "Microsoft: September updates cause RDS failures on Windows Server",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-14T15:01:44.097165+01:00",
-      "brief_slug": "2026-09-14-1501-smb-cyber-intelligence-brief-oauth-consent-scams-revolut-breach-ripple-effects-a"
-    },
-    "5aa4d6dc4864a889": {
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-target-exposed-vite-dev-servers-to-steal-aws-azure-secrets/",
-      "title": "Hackers target exposed Vite dev servers to steal AWS, Azure secrets",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-14T21:18:09.527640+01:00",
-      "brief_slug": "2026-09-14-2118-today-s-smb-cyber-lookout-cloud-secret-theft-hijacked-trusted-accounts-pushing-m"
-    },
-    "6aad7771fb494b1d": {
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-hijack-hbo-max-reddit-account-to-push-malware-in-clickfix-ads/",
-      "title": "Hackers hijack HBO Max Reddit account to push malware in ClickFix ads",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-14T21:18:09.527640+01:00",
-      "brief_slug": "2026-09-14-2118-today-s-smb-cyber-lookout-cloud-secret-theft-hijacked-trusted-accounts-pushing-m"
-    },
-    "0c060fb984f7c691": {
-      "url": "https://www.bleepingcomputer.com/news/security/twitch-extension-with-30k-installs-exposes-users-oauth-tokens/",
-      "title": "Twitch extension with 30K installs exposes users’ OAuth tokens",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-14T21:18:09.527640+01:00",
-      "brief_slug": "2026-09-14-2118-today-s-smb-cyber-lookout-cloud-secret-theft-hijacked-trusted-accounts-pushing-m"
-    },
-    "69430c4b5fd5fb96": {
-      "url": "https://thehackernews.com/2026/09/malicious-twitch-browser-extension.html",
-      "title": "Malicious Twitch Browser Extension Leaks OAuth Tokens From Nearly 31,000 Users",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-14T21:18:09.527640+01:00",
-      "brief_slug": "2026-09-14-2118-today-s-smb-cyber-lookout-cloud-secret-theft-hijacked-trusted-accounts-pushing-m"
-    },
-    "31d7ea4cc106507d": {
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-hackers-now-exploit-max-severity-gitlab-flaw-in-attacks/",
-      "title": "CISA: Hackers now exploit max severity GitLab flaw in attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-14T21:18:09.527640+01:00",
-      "brief_slug": "2026-09-14-2118-today-s-smb-cyber-lookout-cloud-secret-theft-hijacked-trusted-accounts-pushing-m"
-    },
-    "09d1dd4eafdffbfc": {
-      "url": "https://thehackernews.com/2026/09/red-heron-exploits-gitea-rce-to.html",
-      "title": "Red Heron Exploits Gitea RCE to Compromise 13 Organizations Across Six Countries",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-14T21:18:09.527640+01:00",
-      "brief_slug": "2026-09-14-2118-today-s-smb-cyber-lookout-cloud-secret-theft-hijacked-trusted-accounts-pushing-m"
-    },
     "689ffb8dd99a9fcf": {
       "url": "https://thehackernews.com/2026/09/china-linked-hackers-exploit-chrome.html",
       "title": "China-Linked Hackers Exploit Chrome-Windows Zero-Day Chain to Deploy GRIMWEDGE",
@@ -4703,9 +4640,43 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-12T23:04:09.666328+00:00",
       "brief_slug": "2026-12-12-2304-weekend-smb-cyber-brief-terraform-supplier-breach-outage-plus-disruption-and-ran"
+    },
+    "69e168621df9b11b": {
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-13T22:50:01.980191+00:00",
+      "brief_slug": "2026-12-13-2250-sunday-brief-phishing-lures-mobile-app-fraud-risk-and-supplier-dependency-checks"
+    },
+    "15777dabaecf73c1": {
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-13T22:50:01.980191+00:00",
+      "brief_slug": "2026-12-13-2250-sunday-brief-phishing-lures-mobile-app-fraud-risk-and-supplier-dependency-checks"
+    },
+    "e09c4e9a2870d8e0": {
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-13T22:50:01.980191+00:00",
+      "brief_slug": "2026-12-13-2250-sunday-brief-phishing-lures-mobile-app-fraud-risk-and-supplier-dependency-checks"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-13-2250-sunday-brief-phishing-lures-mobile-app-fraud-risk-and-supplier-dependency-checks",
+      "headline": "Sunday brief: phishing lures, mobile app fraud risk, and supplier dependency checks",
+      "risk_level": "Moderate",
+      "todays_lookout": "Phishing lures and third‑party/service dependency risk (mobile apps, DNS/resolvers)",
+      "published_at": "2026-12-13T22:50:01.980191+00:00",
+      "published_label": "Sunday 13 December 2026, 22:50 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+        "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+        "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+      ]
+    },
     {
       "slug": "2026-12-12-2304-weekend-smb-cyber-brief-terraform-supplier-breach-outage-plus-disruption-and-ran",
       "headline": "Weekend SMB Cyber Brief: Terraform supplier breach/outage, plus disruption and ransomware themes",
@@ -6877,35 +6848,6 @@
         "https://www.bleepingcomputer.com/news/security/cisa-critical-vmware-vcenter-rce-flaw-now-exploited-by-ransomware-gangs/",
         "https://thehackernews.com/2026/09/mass-scanning-campaign-exploits-vite.html",
         "https://thehackernews.com/2026/09/litespeed-enterprise-flaw-could-let-one.html"
-      ]
-    },
-    {
-      "slug": "2026-09-14-2118-today-s-smb-cyber-lookout-cloud-secret-theft-hijacked-trusted-accounts-pushing-m",
-      "headline": "Today’s SMB cyber lookout: cloud secret theft, hijacked trusted accounts pushing malware, and risky browser extensions",
-      "risk_level": "High",
-      "todays_lookout": "Credential theft & malware via trusted tools (cloud/dev servers, browser extensions, social ads)",
-      "published_at": "2026-09-14T21:18:09.527640+01:00",
-      "published_label": "Monday 14 September 2026, 21:18 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/hackers-target-exposed-vite-dev-servers-to-steal-aws-azure-secrets/",
-        "https://www.bleepingcomputer.com/news/security/hackers-hijack-hbo-max-reddit-account-to-push-malware-in-clickfix-ads/",
-        "https://www.bleepingcomputer.com/news/security/twitch-extension-with-30k-installs-exposes-users-oauth-tokens/",
-        "https://thehackernews.com/2026/09/malicious-twitch-browser-extension.html",
-        "https://www.bleepingcomputer.com/news/security/cisa-hackers-now-exploit-max-severity-gitlab-flaw-in-attacks/",
-        "https://thehackernews.com/2026/09/red-heron-exploits-gitea-rce-to.html"
-      ]
-    },
-    {
-      "slug": "2026-09-14-1501-smb-cyber-intelligence-brief-oauth-consent-scams-revolut-breach-ripple-effects-a",
-      "headline": "SMB Cyber Intelligence Brief: OAuth consent scams, Revolut breach ripple effects, and Windows Server RDS disruption",
-      "risk_level": "High",
-      "todays_lookout": "Cloud account takeover via OAuth consent + supplier impersonation + remote access disruption",
-      "published_at": "2026-09-14T15:01:44.097165+01:00",
-      "published_label": "Monday 14 September 2026, 15:01 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/webinar-how-malicious-oauth-apps-can-lead-to-google-workspace-breaches/",
-        "https://www.bleepingcomputer.com/news/security/revolut-discloses-data-breach-exposing-financial-info-passports/",
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-september-updates-cause-rds-failures-on-windows-server/"
       ]
     }
   ]
