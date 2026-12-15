@@ -696,7 +696,7 @@ def page_header(title: str, asset_prefix: str) -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
   <title>{html.escape(title)} | Actions On Cyber</title>
-  <link rel="stylesheet" href="{asset_prefix}assets/styles.css" />
+  <link rel="stylesheet" href="{asset_prefix}assets/styles.css?v=20261215-menu2" />
   <link rel="icon" href="{asset_prefix}assets/actions-on-cyber-logo.png" type="image/png" />
 </head>
 <body>
@@ -738,7 +738,7 @@ def page_footer(asset_prefix: str) -> str:
     <p>&copy; {year} Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
   </div>
 </footer>
-<script src="{asset_prefix}assets/script.js"></script>
+<script src="{asset_prefix}assets/script.js?v=20261215-menu2"></script>
 </body>
 </html>
 """

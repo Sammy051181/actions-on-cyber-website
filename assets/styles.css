@@ -85,6 +85,10 @@ a{color:inherit}
   .site-header.nav-ready .nav a{display:flex;align-items:center;min-height:44px;padding:8px;border-radius:6px}
   .site-header.nav-ready .nav a:focus-visible{outline-offset:-2px}
 }
+/* Collapse before the script initialises, without hiding no-script navigation. */
+@media (max-width:1100px) and (scripting: enabled){
+  .site-header:has(.mobile-toggle) .nav:not(.open){display:none}
+}
 @media(max-width:359px){
   .site-header.nav-ready .nav.open{grid-template-columns:minmax(0,1fr)}
 }

@@ -25,6 +25,12 @@ document.addEventListener('DOMContentLoaded', function(){
     document.addEventListener('click', function(event){
       if(nav.classList.contains('open') && !header.contains(event.target)) setOpen(false, false);
     });
+    nav.addEventListener('click', function(event){
+      if(compact.matches && event.target.closest('a[href]')) setOpen(false, false);
+    });
+    window.addEventListener('pageshow', function(event){
+      if(event.persisted) setOpen(false, false);
+    });
     compact.addEventListener('change', function(){ setOpen(false, false); });
   });
 
