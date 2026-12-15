@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Today’s SMB cyber lookout: Microsoft 365 “brand spoofing” phishing + software supply‑chain tampering | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" style="display:flex;align-items:center;text-decoration:none;">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+        style="width:220px !important;max-width:220px !important;height:auto !important;display:block !important;object-fit:contain !important;"
+      />
+    </a>
+
+    <nav class="nav">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Today’s SMB cyber lookout: Microsoft 365 “brand spoofing” phishing + software supply‑chain tampering</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Tuesday 15 December 2026, 03:34 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Phishing that looks authenticated + compromised installers/plugins (supply-chain risk)
+        </div>
+
+        <h2>What to look out for today</h2>
+<p><strong>1) Phishing emails that look “properly authenticated” in Microsoft 365.</strong> Reporting says attackers have been able to impersonate well-known brands at scale and still land in inboxes, even where organisations rely on Microsoft 365’s normal email authentication checks.</p>
+<p><strong>2) “Trusted” downloads/updates that are actually tampered with.</strong> There are reports of an official Windows Mailbird installer/update packages being modified to deliver malware, and a Python package used with Zotero/AI workflows being compromised.</p>
+<p><strong>3) WordPress supplier/plugin channel abuse.</strong> A WordPress plugin notification/feed was reportedly abused to push malicious JavaScript, which can lead to website backdoors and customer-data risk.</p>
+<p><strong>4) Follow-on scams from big-name incidents.</strong> Deloitte has disclosed a payroll-related breach affecting employees’ payroll information. Expect criminals to reuse this sort of news to run convincing “HR/payroll verification” and identity-themed scams.</p>
+<p><strong>5) Ransomware pressure doesn’t go away.</strong> Even with a reported law-enforcement disruption of Akira ransomware infrastructure, SMEs should expect copycats, retaliation, and opportunistic attacks to continue.</p>
+
+<h2>Why this matters to smaller businesses</h2>
+<ul>
+  <li><strong>Invoice/payment fraud risk:</strong> Brand-spoofing phishing commonly targets finance teams with fake “payment overdue”, “bank detail change”, or “new purchase order” emails.</li>
+  <li><strong>Account takeover risk:</strong> If a staff member enters Microsoft 365 credentials into a convincing page, attackers can access mailboxes, SharePoint/OneDrive files, and contacts for further fraud.</li>
+  <li><strong>Supplier/SaaS dependency:</strong> If you depend on Microsoft 365 or third-party plugins and desktop tools, a platform weakness or supplier compromise can bypass your usual trust signals.</li>
+  <li><strong>Website compromise hurts revenue and trust:</strong> A backdoored WordPress site can be used to skim enquiries, redirect customers, distribute malware, or damage SEO.</li>
+</ul>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>Emails that look “legit” (logos, tone, even seeming to pass checks) but push urgency: <em>pay today</em>, <em>download the document</em>, <em>re-authenticate</em>, <em>confirm payroll details</em>.</li>
+  <li>Messages asking staff to open links to view “shared files”, “secure voicemail”, “DocuSign/Adobe review”, or “new HR policy”.</li>
+  <li>Unexpected prompts to install/upgrade software, especially from email links or pop-ups rather than your usual software management process.</li>
+  <li>Website behaviour changes: new pop-ups, strange redirects, unexpected JavaScript warnings in admin tools, or sudden SEO/traffic anomalies.</li>
+  <li>Payroll-themed outreach to staff (SMS/email) asking to “verify NI number/bank account/payslip access” following widely reported breach news.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Exploit “trust cues” in Microsoft 365:</strong> Attackers craft brand-impersonation emails that appear more trustworthy than typical spam and trick staff into handing over credentials or approving MFA prompts.</li>
+  <li><strong>Supply-chain delivery:</strong> If a legitimate installer, update mechanism, plugin feed, or package repository is compromised, malware arrives through channels staff and IT teams are used to trusting.</li>
+  <li><strong>Website foothold to business compromise:</strong> A WordPress backdoor can be used to steal admin credentials, modify payment pages/forms, or pivot into hosting accounts and email.</li>
+  <li><strong>News-jacking:</strong> Criminals reference real breaches/takedowns to make scams feel timely (“due to the Deloitte payroll incident, please reconfirm…”).</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Run a 10-minute staff warning:</strong> “Even if an email looks authentic, don’t trust it by default. Verify payment changes out-of-band.”</li>
+  <li><strong>Re-check finance controls:</strong> Ensure a bank-detail change requires a call-back to a known number (from your own records, not the email) and a second approver.</li>
+  <li><strong>Lock down software installation:</strong> Limit who can install/update desktop apps; prefer central deployment (MDM/RMM) over ad-hoc downloads.</li>
+  <li><strong>WordPress hygiene:</strong> If you run WordPress, review admin users, check recently added plugins/snippets, and consider temporarily tightening change control (no “quick fixes” in production).</li>
+  <li><strong>Backups as resilience:</strong> Confirm you have at least one offline/immutable backup copy and a realistic restore test schedule (ransomware groups try to destroy backups first).</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Microsoft 365: <strong>What additional phishing protections</strong> are in place beyond basic email authentication (e.g., impersonation protection, safe links/attachments, anomaly detection)?</li>
+  <li>Microsoft 365: <strong>Do we have MFA fatigue protection</strong> (number matching/stronger prompts) and alerting for suspicious sign-ins?</li>
+  <li>Endpoints: <strong>Who can install software</strong> and how do we verify installers/updates are coming through trusted management channels?</li>
+  <li>Websites: <strong>How are WordPress updates and plugins governed</strong> (approval, monitoring, rollback)? Who is watching for malicious changes?</li>
+  <li>Backups: <strong>Are backups isolated from normal admin accounts</strong> and do we test restores? What happens if attackers target our backup system first?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>No specific patch/CVE action is the key takeaway today. The practical focus is reducing reliance on “looks legitimate” signals: strengthen Microsoft 365 anti-phishing controls, restrict software installation/updates, and tighten website/plugin change control. Treat supplier and update channels as potential risk paths, not automatically trusted ones.</p>
+
+        <h2>One action today</h2>
+        <p>Send a same-day internal note: “Treat brand emails as untrusted—verify payment/bank-detail changes by phone using known numbers; don’t install updates from email links.”</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber checklist: Payment change (invoice/bank details) verification playbook</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/" rel="noopener noreferrer">Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html" rel="noopener noreferrer">Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/" rel="noopener noreferrer">Official Windows Mailbird installer compromised to push malware</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/" rel="noopener noreferrer">Hackers poison Popup Maker plugin feed to backdoor WordPress websites</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/" rel="noopener noreferrer">Deloitte discloses data breach affecting employee payroll info</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/" rel="noopener noreferrer">Akira ransomware disrupted in global takedown of 300 servers, domains</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/" rel="noopener noreferrer">Backup is now a security control: Building the 2027 MSP stack</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html" rel="noopener noreferrer">Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS</a> <span class="muted">(The Hacker News)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+</body>
+</html>
