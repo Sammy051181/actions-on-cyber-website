@@ -1,13 +1,32 @@
 
 document.addEventListener('DOMContentLoaded', function(){
-  const toggle = document.querySelector('.mobile-toggle');
-  const nav = document.querySelector('.nav');
-  if(toggle && nav){
+  document.querySelectorAll('.site-header').forEach(function(header){
+    const toggle = header.querySelector('.mobile-toggle');
+    const nav = toggle && document.getElementById(toggle.getAttribute('aria-controls'));
+    if(!nav || !header.contains(nav)) return;
+
+    const compact = window.matchMedia('(max-width: 1100px)');
+    function setOpen(open, returnFocus){
+      nav.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      if(returnFocus) toggle.focus();
+    }
+
+    header.classList.add('nav-ready');
     toggle.addEventListener('click', function(){
-      nav.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', nav.classList.contains('open') ? 'true' : 'false');
+      setOpen(!nav.classList.contains('open'), false);
     });
-  }
+    header.addEventListener('keydown', function(event){
+      if(event.key === 'Escape' && nav.classList.contains('open')){
+        event.preventDefault();
+        setOpen(false, true);
+      }
+    });
+    document.addEventListener('click', function(event){
+      if(nav.classList.contains('open') && !header.contains(event.target)) setOpen(false, false);
+    });
+    compact.addEventListener('change', function(){ setOpen(false, false); });
+  });
 
   document.querySelectorAll('[data-mailto-form]').forEach(function(form){
     form.addEventListener('submit', function(e){

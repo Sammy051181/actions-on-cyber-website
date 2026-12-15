@@ -20,15 +20,15 @@
 
 <header class="site-header">
   <div class="container header-inner">
-    <a href="../index.html" class="brand" style="display:flex;align-items:center;text-decoration:none;">
+    <a href="../index.html" class="brand" aria-label="Actions On Cyber home">
       <img
         src="../assets/actions-on-cyber-logo.png"
         alt="Actions On Cyber"
-        style="width:220px !important;max-width:220px !important;height:auto !important;display:block !important;object-fit:contain !important;"
       />
     </a>
 
-    <nav class="nav">
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
       <a href="../pages/daily-int-brief.html">Daily Intelligence</a>
       <a href="../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
       <a href="../pages/field-manual.html">Field Manual</a>
@@ -253,5 +253,6 @@
     <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
   </div>
 </footer>
+<script src="../assets/script.js"></script>
 </body>
 </html>

@@ -711,15 +711,15 @@ def page_header(title: str, asset_prefix: str) -> str:
 
 <header class="site-header">
   <div class="container header-inner">
-    <a href="{asset_prefix}index.html" class="brand" style="display:flex;align-items:center;text-decoration:none;">
+    <a href="{asset_prefix}index.html" class="brand" aria-label="Actions On Cyber home">
       <img
         src="{asset_prefix}assets/actions-on-cyber-logo.png"
         alt="Actions On Cyber"
-        style="width:220px !important;max-width:220px !important;height:auto !important;display:block !important;object-fit:contain !important;"
       />
     </a>
 
-    <nav class="nav">
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
       <a href="{asset_prefix}pages/daily-int-brief.html">Daily Intelligence</a>
       <a href="{asset_prefix}pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
       <a href="{asset_prefix}pages/field-manual.html">Field Manual</a>
@@ -730,7 +730,7 @@ def page_header(title: str, asset_prefix: str) -> str:
 """
 
 
-def page_footer() -> str:
+def page_footer(asset_prefix: str) -> str:
     year = now_london().year
     return f"""
 <footer class="site-footer">
@@ -738,6 +738,7 @@ def page_footer() -> str:
     <p>&copy; {year} Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
   </div>
 </footer>
+<script src="{asset_prefix}assets/script.js"></script>
 </body>
 </html>
 """
@@ -816,7 +817,7 @@ def build_archive_page(brief: Dict[str, Any], source_items: List[Dict[str, Any]]
     </div>
   </section>
 </main>
-{page_footer()}"""
+{page_footer("../../")}"""
 
 
 def build_index_page(state: Dict[str, Any]) -> str:
@@ -907,7 +908,7 @@ def build_index_page(state: Dict[str, Any]) -> str:
     </div>
   </section>
 </main>
-{page_footer()}"""
+{page_footer("../")}"""
 
 
 # ============================================================
