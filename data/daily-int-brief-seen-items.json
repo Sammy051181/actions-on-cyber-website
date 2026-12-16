@@ -1,40 +1,5 @@
 {
   "seen_urls": {
-    "d58c7f1a86f68a9c": {
-      "url": "https://thehackernews.com/2026/09/one-extension-could-hijack-ai.html",
-      "title": "One Extension Could Hijack AI Assistants Across Chrome, Comet, Edge, Opera Neon and Claude",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-17T13:35:28.979910+01:00",
-      "brief_slug": "2026-09-17-1335-today-s-smb-cyber-lookout-risky-browser-extensions-ai-assistants-and-ransomware-"
-    },
-    "05d6635d4d2b474f": {
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-wants-claude-to-analyze-your-bank-account-and-financial-data/",
-      "title": "Anthropic wants Claude to analyze your bank account and financial data",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-17T13:35:28.979910+01:00",
-      "brief_slug": "2026-09-17-1335-today-s-smb-cyber-lookout-risky-browser-extensions-ai-assistants-and-ransomware-"
-    },
-    "df68e97f1c7644dd": {
-      "url": "https://www.bleepingcomputer.com/news/security/the-true-cost-of-a-ransomware-attack-with-and-without-bcdr/",
-      "title": "The true cost of a ransomware attack, with and without BCDR",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-17T13:35:28.979910+01:00",
-      "brief_slug": "2026-09-17-1335-today-s-smb-cyber-lookout-risky-browser-extensions-ai-assistants-and-ransomware-"
-    },
-    "7b0b53cd6f29b40f": {
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-what-happens-in-the-first-hours-of-a-google-workspace-breach/",
-      "title": "Webinar: What happens in the first hours of a Google Workspace breach",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-17T13:35:28.979910+01:00",
-      "brief_slug": "2026-09-17-1335-today-s-smb-cyber-lookout-risky-browser-extensions-ai-assistants-and-ransomware-"
-    },
-    "6822e9562399c57d": {
-      "url": "https://blog.talosintelligence.com/ransomware-incidents-in-japan-in-the-first-half-of-2026/",
-      "title": "Ransomware incidents in Japan in the first half of 2026: Investigation of The Gentlemen’s infrastructure and evidence of Qilin's AI use",
-      "source": "Cisco Talos",
-      "seen_at": "2026-09-17T13:35:28.979910+01:00",
-      "brief_slug": "2026-09-17-1335-today-s-smb-cyber-lookout-risky-browser-extensions-ai-assistants-and-ransomware-"
-    },
     "ff28c02e7e1b51ea": {
       "url": "https://www.bleepingcomputer.com/news/security/brevo-supply-chain-attack-injected-clickfix-scripts-on-customer-sites/",
       "title": "Brevo supply-chain attack injected ClickFix scripts on customer sites",
@@ -4640,9 +4605,59 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-16T02:56:24.855511+00:00",
       "brief_slug": "2026-12-16-0256-today-s-smb-cyber-lookout-fast-microsoft-365-takeovers-payment-gateway-breach-fa"
+    },
+    "0200a934a9174ce3": {
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-16T17:57:29.224341+00:00",
+      "brief_slug": "2026-12-16-1757-smb-cyber-brief-fast-microsoft-365-takeovers-ransomware-targeting-virtualisation"
+    },
+    "acb43ccfffaa77ff": {
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-16T17:57:29.224341+00:00",
+      "brief_slug": "2026-12-16-1757-smb-cyber-brief-fast-microsoft-365-takeovers-ransomware-targeting-virtualisation"
+    },
+    "9f8fa196a1f04f68": {
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "source": "Krebs on Security",
+      "seen_at": "2026-12-16T17:57:29.224341+00:00",
+      "brief_slug": "2026-12-16-1757-smb-cyber-brief-fast-microsoft-365-takeovers-ransomware-targeting-virtualisation"
+    },
+    "d151caade2fef17a": {
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-16T17:57:29.224341+00:00",
+      "brief_slug": "2026-12-16-1757-smb-cyber-brief-fast-microsoft-365-takeovers-ransomware-targeting-virtualisation"
+    },
+    "00f658beba86e889": {
+      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-16T17:57:29.224341+00:00",
+      "brief_slug": "2026-12-16-1757-smb-cyber-brief-fast-microsoft-365-takeovers-ransomware-targeting-virtualisation"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-16-1757-smb-cyber-brief-fast-microsoft-365-takeovers-ransomware-targeting-virtualisation",
+      "headline": "SMB Cyber Brief: Fast Microsoft 365 takeovers + ransomware targeting virtualisation",
+      "risk_level": "High",
+      "todays_lookout": "Email and Microsoft 365 account takeover leading to ransomware and business disruption",
+      "published_at": "2026-12-16T17:57:29.224341+00:00",
+      "published_label": "Wednesday 16 December 2026, 17:57 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+        "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+        "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+        "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
+      ]
+    },
     {
       "slug": "2026-12-16-0256-today-s-smb-cyber-lookout-fast-microsoft-365-takeovers-payment-gateway-breach-fa",
       "headline": "Today’s SMB cyber lookout: fast Microsoft 365 takeovers, payment gateway breach fallout, and supplier update/CI trust risk",
@@ -6789,21 +6804,6 @@
       "published_label": "Thursday 17 September 2026, 20:43 UK time",
       "source_urls": [
         "https://www.bleepingcomputer.com/news/security/brevo-supply-chain-attack-injected-clickfix-scripts-on-customer-sites/"
-      ]
-    },
-    {
-      "slug": "2026-09-17-1335-today-s-smb-cyber-lookout-risky-browser-extensions-ai-assistants-and-ransomware-",
-      "headline": "Today’s SMB cyber lookout: risky browser extensions, AI assistants, and ransomware readiness",
-      "risk_level": "Moderate",
-      "todays_lookout": "Browser extension & AI assistant data exposure, plus ransomware disruption planning",
-      "published_at": "2026-09-17T13:35:28.979910+01:00",
-      "published_label": "Thursday 17 September 2026, 13:35 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/one-extension-could-hijack-ai.html",
-        "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-wants-claude-to-analyze-your-bank-account-and-financial-data/",
-        "https://www.bleepingcomputer.com/news/security/the-true-cost-of-a-ransomware-attack-with-and-without-bcdr/",
-        "https://www.bleepingcomputer.com/news/security/webinar-what-happens-in-the-first-hours-of-a-google-workspace-breach/",
-        "https://blog.talosintelligence.com/ransomware-incidents-in-japan-in-the-first-half-of-2026/"
       ]
     }
   ]
