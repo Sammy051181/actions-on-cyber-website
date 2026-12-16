@@ -1,54 +1,5 @@
 {
   "seen_urls": {
-    "85fda3d5eeb60539": {
-      "url": "https://www.bleepingcomputer.com/news/security/malcious-admin-menu-editor-pro-plugin-backdoors-1-500-wordpress-sites/",
-      "title": "Malcious Admin Menu Editor Pro plugin backdoors 1,500 WordPress sites",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-16T13:36:00.197370+01:00",
-      "brief_slug": "2026-09-16-1336-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-risk-hosting-backup-p"
-    },
-    "eee1a3572e34c6fd": {
-      "url": "https://thehackernews.com/2026/09/attackers-exploit-woocommerce-wholesale.html",
-      "title": "Attackers Exploit WooCommerce Wholesale Lead Capture Flaw to Plant PHP Web Shells",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-16T13:36:00.197370+01:00",
-      "brief_slug": "2026-09-16-1336-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-risk-hosting-backup-p"
-    },
-    "61abe81ccc88a573": {
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-actively-exploited-flaw-in-its-cpanel-backup-plugin/",
-      "title": "Acronis warns of actively exploited flaw in its cPanel backup plugin",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-16T13:36:00.197370+01:00",
-      "brief_slug": "2026-09-16-1336-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-risk-hosting-backup-p"
-    },
-    "0c1a781fba3e0a0a": {
-      "url": "https://thehackernews.com/2026/09/wordpress-adds-automated-plugin-reviews.html",
-      "title": "WordPress Adds Automated Plugin Reviews to Block High-Risk Updates Before Distribution",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-16T13:36:00.197370+01:00",
-      "brief_slug": "2026-09-16-1336-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-risk-hosting-backup-p"
-    },
-    "f2f24ea2e19aab10": {
-      "url": "https://thehackernews.com/2026/09/n0va-phishkit-targets-us-and-eu.html",
-      "title": "N0va Phishkit Targets US and EU Businesses: A New Challenge for Identity Security",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-16T20:33:14.011081+01:00",
-      "brief_slug": "2026-09-16-2033-today-s-smb-cyber-lookout-modern-phishing-for-account-takeover-risky-browser-ext"
-    },
-    "7eb18c524e79a413": {
-      "url": "https://www.bleepingcomputer.com/news/security/malware-bypasses-browser-checks-to-force-install-chrome-edge-extensions/",
-      "title": "Malware bypasses browser checks to force install Chrome, Edge extensions",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-16T20:33:14.011081+01:00",
-      "brief_slug": "2026-09-16-2033-today-s-smb-cyber-lookout-modern-phishing-for-account-takeover-risky-browser-ext"
-    },
-    "c3c3b1a31e587f22": {
-      "url": "https://www.cisa.gov/resources-tools/resources/using-cyber-decoys-strengthen-detection-and-response",
-      "title": "Using Cyber Decoys to Strengthen Detection and Response",
-      "source": "CISA Cybersecurity Advisories",
-      "seen_at": "2026-09-16T20:33:14.011081+01:00",
-      "brief_slug": "2026-09-16-2033-today-s-smb-cyber-lookout-modern-phishing-for-account-takeover-risky-browser-ext"
-    },
     "d58c7f1a86f68a9c": {
       "url": "https://thehackernews.com/2026/09/one-extension-could-hijack-ai.html",
       "title": "One Extension Could Hijack AI Assistants Across Chrome, Comet, Edge, Opera Neon and Claude",
@@ -4640,9 +4591,75 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-15T03:34:55.935122+00:00",
       "brief_slug": "2026-12-15-0334-today-s-smb-cyber-lookout-microsoft-365-brand-spoofing-phishing-software-supply-"
+    },
+    "ea1a1277ecd142b8": {
+      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-16T02:56:24.855511+00:00",
+      "brief_slug": "2026-12-16-0256-today-s-smb-cyber-lookout-fast-microsoft-365-takeovers-payment-gateway-breach-fa"
+    },
+    "1eb1a0c9f2bbd2e9": {
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-16T02:56:24.855511+00:00",
+      "brief_slug": "2026-12-16-0256-today-s-smb-cyber-lookout-fast-microsoft-365-takeovers-payment-gateway-breach-fa"
+    },
+    "d7f0924d219c0d15": {
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-16T02:56:24.855511+00:00",
+      "brief_slug": "2026-12-16-0256-today-s-smb-cyber-lookout-fast-microsoft-365-takeovers-payment-gateway-breach-fa"
+    },
+    "4697d64897f313be": {
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-16T02:56:24.855511+00:00",
+      "brief_slug": "2026-12-16-0256-today-s-smb-cyber-lookout-fast-microsoft-365-takeovers-payment-gateway-breach-fa"
+    },
+    "14a6436aaf2efbe5": {
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-16T02:56:24.855511+00:00",
+      "brief_slug": "2026-12-16-0256-today-s-smb-cyber-lookout-fast-microsoft-365-takeovers-payment-gateway-breach-fa"
+    },
+    "6a8be1d8e01ebc48": {
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-16T02:56:24.855511+00:00",
+      "brief_slug": "2026-12-16-0256-today-s-smb-cyber-lookout-fast-microsoft-365-takeovers-payment-gateway-breach-fa"
+    },
+    "c157087e4efda944": {
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-16T02:56:24.855511+00:00",
+      "brief_slug": "2026-12-16-0256-today-s-smb-cyber-lookout-fast-microsoft-365-takeovers-payment-gateway-breach-fa"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-16-0256-today-s-smb-cyber-lookout-fast-microsoft-365-takeovers-payment-gateway-breach-fa",
+      "headline": "Today’s SMB cyber lookout: fast Microsoft 365 takeovers, payment gateway breach fallout, and supplier update/CI trust risk",
+      "risk_level": "High",
+      "todays_lookout": "Microsoft 365 phishing takeovers + supplier/payment-provider ripple effects",
+      "published_at": "2026-12-16T02:56:24.855511+00:00",
+      "published_label": "Wednesday 16 December 2026, 02:56 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+        "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+        "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+        "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+        "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+        "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+        "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+      ]
+    },
     {
       "slug": "2026-12-15-0334-today-s-smb-cyber-lookout-microsoft-365-brand-spoofing-phishing-software-supply-",
       "headline": "Today’s SMB cyber lookout: Microsoft 365 “brand spoofing” phishing + software supply‑chain tampering",
@@ -6787,33 +6804,6 @@
         "https://www.bleepingcomputer.com/news/security/the-true-cost-of-a-ransomware-attack-with-and-without-bcdr/",
         "https://www.bleepingcomputer.com/news/security/webinar-what-happens-in-the-first-hours-of-a-google-workspace-breach/",
         "https://blog.talosintelligence.com/ransomware-incidents-in-japan-in-the-first-half-of-2026/"
-      ]
-    },
-    {
-      "slug": "2026-09-16-2033-today-s-smb-cyber-lookout-modern-phishing-for-account-takeover-risky-browser-ext",
-      "headline": "Today’s SMB cyber lookout: modern phishing for account takeover + risky browser extensions",
-      "risk_level": "High",
-      "todays_lookout": "Identity theft and session hijacking (phishing kits + malicious browser extensions)",
-      "published_at": "2026-09-16T20:33:14.011081+01:00",
-      "published_label": "Wednesday 16 September 2026, 20:33 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/n0va-phishkit-targets-us-and-eu.html",
-        "https://www.bleepingcomputer.com/news/security/malware-bypasses-browser-checks-to-force-install-chrome-edge-extensions/",
-        "https://www.cisa.gov/resources-tools/resources/using-cyber-decoys-strengthen-detection-and-response"
-      ]
-    },
-    {
-      "slug": "2026-09-16-1336-smb-cyber-intelligence-brief-wordpress-plugin-supply-chain-risk-hosting-backup-p",
-      "headline": "SMB Cyber Intelligence Brief: WordPress plugin supply-chain risk + hosting backup plugin exploitation",
-      "risk_level": "High",
-      "todays_lookout": "Website/plugin supply-chain and hosting control panel compromise",
-      "published_at": "2026-09-16T13:36:00.197370+01:00",
-      "published_label": "Wednesday 16 September 2026, 13:36 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/malcious-admin-menu-editor-pro-plugin-backdoors-1-500-wordpress-sites/",
-        "https://thehackernews.com/2026/09/attackers-exploit-woocommerce-wholesale.html",
-        "https://www.bleepingcomputer.com/news/security/acronis-warns-of-actively-exploited-flaw-in-its-cpanel-backup-plugin/",
-        "https://thehackernews.com/2026/09/wordpress-adds-automated-plugin-reviews.html"
       ]
     }
   ]

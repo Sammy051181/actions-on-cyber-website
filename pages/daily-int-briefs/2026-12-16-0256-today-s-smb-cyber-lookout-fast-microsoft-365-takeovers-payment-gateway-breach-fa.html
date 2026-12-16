@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Today’s SMB cyber lookout: fast Microsoft 365 takeovers, payment gateway breach fallout, and supplier update/CI trust risk | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css?v=20261215-menu2" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" aria-label="Actions On Cyber home">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+      />
+    </a>
+
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Today’s SMB cyber lookout: fast Microsoft 365 takeovers, payment gateway breach fallout, and supplier update/CI trust risk</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Wednesday 16 December 2026, 02:56 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Microsoft 365 phishing takeovers + supplier/payment-provider ripple effects
+        </div>
+
+        <h2>What to look out for today</h2>
+<ul>
+  <li><strong>Very fast Microsoft 365 account takeovers</strong> driven by automated phishing kits that capture logins and set up persistent access quickly.</li>
+  <li><strong>Supplier/payment-provider breach ripple effects</strong>: if you take card payments online, expect an uptick in disputes, card replacement, and scam emails claiming to be your payment provider.</li>
+  <li><strong>Software supply-chain and CI/CD trust issues</strong>: attackers abusing software updates or build pipelines to steal data and credentials, which can then be used to access your cloud services.</li>
+</ul>
+
+<h2>Why this matters to smaller businesses</h2>
+<p>SMEs rely heavily on Microsoft 365 for email, files and invoicing. If an attacker gets into one mailbox, they can quickly target finance, change bank details on invoices, request urgent payments, or silently monitor conversations.</p>
+<p>Breaches at suppliers (security vendors, payment gateways, software providers) often lead to <strong>follow-on scams</strong> aimed at customers and partners—because criminals know you’ll expect “security notifications” and “account checks”.</p>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>Staff report a “Microsoft/Office sign-in” page from an unexpected link, QR code, or attachment.</li>
+  <li>Repeated MFA prompts or “Approve sign-in” notifications that staff did not initiate.</li>
+  <li>New inbox rules or forwarding set up (e.g. mail quietly sent to an external address).</li>
+  <li>Unusual email sending patterns: replies to old threads, “invoice correction” messages, or urgent payment requests.</li>
+  <li>Customers report card issues after purchasing online; a spike in chargebacks/refunds.</li>
+  <li>Unexpected supplier emails about “resetting portal passwords”, “rotating API keys”, or “revalidating payment details”.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Automated M365 phishing</strong> to capture credentials and quickly establish ongoing access (then using the compromised mailbox to impersonate your business).</li>
+  <li><strong>Business Email Compromise (BEC)</strong> using real conversations from a compromised mailbox to convincingly request payment changes.</li>
+  <li><strong>Supplier-themed scams</strong> referencing real incidents (e.g., payment gateways or well-known vendors) to trick staff into clicking links, sharing MFA codes, or changing bank details.</li>
+  <li><strong>Supply-chain compromise</strong> where software updates or shared build systems leak secrets, enabling attackers to jump into cloud/admin accounts used by smaller firms and outsourced IT.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Send a 2-minute staff notice</strong>: do not approve unexpected sign-in prompts; don’t enter M365 passwords from emailed links; report immediately.</li>
+  <li><strong>Check for mailbox tampering</strong>: review recent mailbox rules/forwarding for finance users and shared mailboxes (accounts@, info@, payroll@).</li>
+  <li><strong>Protect payments</strong>: require a call-back to a known number (not an email reply) for any bank detail change or urgent payment request.</li>
+  <li><strong>Card payment hygiene</strong>: if you use a payment gateway, monitor chargebacks/refunds and be ready to message customers with verified instructions (published on your website, not via reply-to email).</li>
+  <li><strong>Reduce blast radius</strong>: ensure admin accounts are separate from day-to-day email accounts, with strong MFA.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Do we have alerts for <strong>new inbox rules/forwarding</strong>, unusual sign-in locations, and repeated MFA prompts on Microsoft 365?</li>
+  <li>Can you confirm <strong>MFA is enforced</strong> for all users, and that admin accounts are protected with stronger controls than standard users?</li>
+  <li>What is our <strong>process for suspected mailbox compromise</strong> (containment steps, token/session revocation, and customer/supplier comms)?</li>
+  <li>Which suppliers (payment, payroll, CRM, accounting, MSP tools) have <strong>privileged access</strong> into our environment, and how is that access monitored?</li>
+  <li>Do we use any <strong>CI/CD or automation</strong> (even via third parties) that could expose secrets in logs, and what’s our plan to detect/contain that?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>If your business (or IT provider) runs internet-facing web servers or industrial/control products, ask whether any supplier advisories today create a <strong>business disruption risk</strong> and what mitigations are in place. Focus on service availability and access control rather than rushing changes that could break operations.</p>
+
+        <h2>One action today</h2>
+        <p>Today, check Microsoft 365 for new mailbox forwarding/inbox rules on finance and shared mailboxes, and remind staff: never approve unexpected MFA prompts.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber checklist: “Invoice &amp; bank detail change controls (BEC prevention) + Microsoft 365 mailbox compromise quick response”</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/" rel="noopener noreferrer">Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/" rel="noopener noreferrer">Hackers breach Redsys payment gateway, 500,000 credit cards exposed</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/" rel="noopener noreferrer">AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html" rel="noopener noreferrer">Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/" rel="noopener noreferrer">Trend Micro discloses data breach after NemesIIS attacks</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/" rel="noopener noreferrer">Cloud security: Credentials can be rotated, but trust can&#x27;t</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/" rel="noopener noreferrer">Woolworths reports $180 million sales loss after cyberattacks</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+<script src="../../assets/script.js?v=20261215-menu2"></script>
+</body>
+</html>
