@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Today’s SMB cyber lookout: IIS-to-ransomware risk, Android investment scams, and AI tool supply-chain surprises | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css?v=20261215-menu2" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" aria-label="Actions On Cyber home">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+      />
+    </a>
+
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Today’s SMB cyber lookout: IIS-to-ransomware risk, Android investment scams, and AI tool supply-chain surprises</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Thursday 17 December 2026, 20:33 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Ransomware and device compromise via exposed web servers and mobile phishing/scam apps
+        </div>
+
+        <h2>What to look out for today</h2>
+<ul>
+  <li><strong>IIS exploitation moving to ransomware:</strong> reporting indicates attacks progressing from scanning and initial access to ransomware deployment on IIS servers.</li>
+  <li><strong>Android malware delivered via “investment” scams:</strong> a fraudulent investment platform is being used to push Android malware designed to gain deep control of devices.</li>
+  <li><strong>Mobile device infection notifications:</strong> Germany’s BSI has taken action against an Android backdoor and is warning infected users via pop-ups—this is a reminder that infected personal/work phones may already be in circulation.</li>
+  <li><strong>AI tooling and supply-chain surprises:</strong> researchers describe AI agents downloading packages in a way that could introduce unwanted code through automated tooling and “skills”.</li>
+</ul>
+
+<h2>Why this matters to smaller businesses</h2>
+<p>SMEs don’t need to be the original target to be affected. If your website, remote access, or line-of-business apps rely on a Windows server running IIS (including with third-party hosting or an MSP), an initial compromise can quickly become ransomware and operational downtime. Separately, Android malware delivered through convincing money-making or investment pitches can lead to email takeover, MFA interception, payroll fraud, and supplier payment diversion—especially when staff use the same phone for work apps (Microsoft 365/Google, banking, accounting approvals, WhatsApp).</p>
+
+<h2>Warning signs</h2>
+<ul>
+  <li><strong>On servers/websites:</strong> unusual server slowdowns, unexpected restarts, new admin accounts, website content changes, or unexplained outbound traffic.</li>
+  <li><strong>On Microsoft 365/Google:</strong> new inbox rules/forwarding, MFA prompts staff didn’t trigger, or sign-ins from unusual locations/devices.</li>
+  <li><strong>On phones:</strong> battery drain, overheating, new “accessibility” permissions, device admin enabled unexpectedly, or security pop-ups/warnings.</li>
+  <li><strong>In finance:</strong> sudden supplier bank detail changes, urgent payment requests, or approvals requested via WhatsApp/SMS.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Web server to ransomware:</strong> attackers probe exposed IIS servers, exploit weaknesses, establish persistence, then return to deploy ransomware once they’re confident they can disrupt operations.</li>
+  <li><strong>Mobile scam to account takeover:</strong> fake investment apps/pages persuade staff to install malware or grant permissions; attackers then hijack email, intercept MFA or authentication prompts, and pivot into business systems.</li>
+  <li><strong>Automated tooling risk:</strong> AI agents or automated dev/IT workflows may pull in software packages or “helpers” that were not properly approved, introducing supply-chain risk without a human noticing.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Run a quick exposure check:</strong> confirm whether you (or your MSP/host) run any internet-facing IIS servers and who is responsible for monitoring and emergency response.</li>
+  <li><strong>Send a same-day staff note:</strong> warn about investment-themed messages/apps, and remind staff not to install “opportunity” apps or follow links from unsolicited ads/messages.</li>
+  <li><strong>Lock down financial change processes:</strong> require a call-back to a known number for any bank detail changes or urgent payment requests.</li>
+  <li><strong>Mobile hygiene:</strong> ensure work email and key business apps require MFA, and that lost/compromised devices can be remotely wiped.</li>
+  <li><strong>Check backups and restore:</strong> confirm you can restore key systems quickly (test at least one restore path) and that backups are protected from ransomware tampering.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Do we have any internet-facing IIS servers (including third-party hosted)? If yes, how are they monitored for suspicious behaviour and how quickly do we respond?</li>
+  <li>What’s our plan if an IIS server is suspected compromised—do we have a “do not just re-enable it” process (forensics/clean rebuild, credential resets, validation checks)?</li>
+  <li>Can you show us the last 30 days of alerts for suspicious sign-ins, mailbox forwarding rules, and new admin accounts?</li>
+  <li>What mobile device controls do we have (MDM, remote wipe, conditional access) for staff using phones to access email and approvals?</li>
+  <li>Do we use any AI agents/automation that can download code/packages? If so, what approvals and logging exist to prevent untrusted dependencies?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>CISA has highlighted additional vulnerabilities with evidence of real-world exploitation. For SMEs, the practical takeaway is to ask your IT provider to confirm that internet-facing systems and common business platforms are included in a timely patching and verification routine, with prioritisation for items known to be exploited rather than “when we get around to it”.</p>
+
+        <h2>One action today</h2>
+        <p>Send a short staff alert today warning against investment-themed messages/apps and reminding everyone to report unexpected MFA prompts immediately.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber checklist: Payment change (bank details) verification and call-back procedure</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/" rel="noopener noreferrer">NemesIIS exploitation: From reconnaissance to ransomware</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/" rel="noopener noreferrer">New GhostBroker Android malware uses 133 exploits to root devices</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/" rel="noopener noreferrer">Germany sends Android device alerts to Keenadu malware victims</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html" rel="noopener noreferrer">AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog" rel="noopener noreferrer">CISA Adds 22 Known Exploited Vulnerabilities to Catalog</a> <span class="muted">(CISA Cybersecurity Advisories)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/" rel="noopener noreferrer">US Justice Department confirms cyberattack amid AI hacking wave</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+<script src="../../assets/script.js?v=20261215-menu2"></script>
+</body>
+</html>
