@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Today’s SMB cyber lookout: perimeter device attacks, web checkout skimmers, and breach follow‑on scams | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css?v=20261215-menu2" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" aria-label="Actions On Cyber home">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+      />
+    </a>
+
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Today’s SMB cyber lookout: perimeter device attacks, web checkout skimmers, and breach follow‑on scams</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Thursday 17 December 2026, 14:19 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Actively exploited firewall/vCenter/Drupal weaknesses + follow-on phishing and payment skimming risk
+        </div>
+
+        <h2>What to look out for today</h2>
+<ul>
+  <li><strong>Internet-facing security appliances under attack</strong> (notably Cisco and Fortinet kit) where attackers can take control, create admin accounts, or disrupt connectivity.</li>
+  <li><strong>VMware vCenter compromise risk</strong> that can cascade into broad business outage (virtual servers, file services, line-of-business apps).</li>
+  <li><strong>Drupal site data exposure risk</strong> where restricted content may be accessed if the JSON:API module is in use.</li>
+  <li><strong>Website payment card skimming</strong> that hides behind trusted content delivery networks (CDNs), potentially affecting online checkout pages.</li>
+  <li><strong>Follow-on scams after big-name breaches</strong> (customers and staff receiving convincing emails/SMS referencing real bookings or purchases).</li>
+</ul>
+
+<h2>Why this matters to smaller businesses</h2>
+<p>SMEs often rely on a small number of “front door” systems (firewalls/VPN, virtualisation platforms, website CMS, booking/payment plugins) and third parties (MSPs, hosting, CDNs, SaaS). When these are actively exploited, the outcome is usually <strong>downtime</strong> (VPN offline, servers encrypted, phones/remote access disrupted) and <strong>secondary fraud</strong> (invoice scams, credential theft, card fraud) rather than subtle espionage.</p>
+<p>Today’s mix also increases <strong>supplier-risk</strong>: even if you do everything right, a compromised plugin, component, or booking platform can still trigger impersonation scams that land in your inbox.</p>
+
+<h2>Warning signs</h2>
+<ul>
+  <li><strong>VPN/remote access instability</strong>: sudden dropouts, repeated reboots, or unusual firewall alerts.</li>
+  <li><strong>Unexpected new admin users</strong> or changed authentication settings on firewalls, FortiWeb, or management portals.</li>
+  <li><strong>vCenter “oddness”</strong>: new logins at strange times, unfamiliar IP addresses, disabled security tools, or configuration changes you can’t explain.</li>
+  <li><strong>Website checkout anomalies</strong>: customers reporting card fraud after purchase, unexpected scripts on payment pages, or changes to site templates/plugins without a change request.</li>
+  <li><strong>“We’re updating our payment details” emails</strong> or messages referencing genuine bookings/orders (common after travel/retail-style breaches).</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Take over edge devices</strong> (firewalls/WAF) to intercept traffic, harvest credentials, pivot into the network, or disable security controls before ransomware.</li>
+  <li><strong>Abuse admin access</strong> to create persistence (rogue admin accounts), then return later for data theft or disruption.</li>
+  <li><strong>Leverage management platforms</strong> (e.g., vCenter) to reach many systems quickly—turning a single compromise into an estate-wide incident.</li>
+  <li><strong>Inject payment skimmers</strong> into websites by loading malicious code from otherwise trusted infrastructure (CDNs), making it harder to spot with basic checks.</li>
+  <li><strong>Run targeted credential phishing</strong> against professional services (law firms, consultancies) and anyone handling sensitive client work—often via convincing “document share” or “secure message” lures.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Confirm ownership of your “internet edge”</strong>: list who manages your firewall/VPN, WAF, and hosting (in-house, MSP, or a supplier) and ensure you can reach them quickly.</li>
+  <li><strong>Ask for a rapid check for unexpected admin accounts</strong> on firewalls/WAFs and in vCenter, plus review recent authentication logs for unusual access.</li>
+  <li><strong>Re-brief staff on payment-change requests</strong>: require a call-back to a known number (not one in the email) before changing bank details.</li>
+  <li><strong>Website owners</strong>: ask whoever maintains your site to confirm there were no unapproved script/template changes on checkout pages and that monitoring is in place for third-party scripts.</li>
+  <li><strong>Prepare for follow-on breach scams</strong>: if you use booking/retail platforms, warn customer-facing teams that scammers may reference real orders/reservations to sound credible.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Which <strong>internet-facing devices</strong> do we have (Cisco ASA/FTD, Fortinet FortiWeb, VMware vCenter, Drupal sites), and who is accountable for each?</li>
+  <li>Have you checked for <strong>unexpected admin accounts</strong> and suspicious logins on perimeter devices and vCenter in the last 24–48 hours?</li>
+  <li>Do we have <strong>secure remote management</strong> in place (separate admin accounts, MFA where supported, restricted access by IP/location)?</li>
+  <li>What’s our <strong>containment plan</strong> if the firewall/VPN is compromised (how do we keep trading, how do staff work, how do we contact customers)?</li>
+  <li>For our website: how do you <strong>monitor third-party scripts</strong> and detect skimming on payment pages?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>Several vendors are warning of <strong>active exploitation</strong> affecting common SME infrastructure (including Cisco ASA/FTD, Fortinet FortiWeb, VMware vCenter and Drupal). Treat this as an urgent operational risk: if you run any of these systems, confirm today that your IT provider has assessed exposure and applied vendor fixes/mitigations where needed, and that logs have been reviewed for signs of tampering.</p>
+
+        <h2>One action today</h2>
+        <p>Today, get your IT provider to confirm (in writing) whether you run Cisco ASA/FTD, FortiWeb, VMware vCenter or Drupal JSON:API, and that they’ve checked for unauthorised admin accounts/logins and applied the vendor’s current mitigations/fixes.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber checklist: “Bank detail change (invoice fraud) call-back process”</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/" rel="noopener noreferrer">Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html" rel="noopener noreferrer">Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/" rel="noopener noreferrer">Hackers exploit critical FortiWeb flaw to create rogue admin accounts</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/" rel="noopener noreferrer">CISA warns of critical VMware vCenter Server flaw exploited in attacks</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html" rel="noopener noreferrer">Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html" rel="noopener noreferrer">Hackers Abuse jsDelivr and Lowe&#x27;s CDNs to Deploy WebRTC Payment Card Skimmers</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/" rel="noopener noreferrer">Luxury watchmaker OMEGA discloses data breach impacting customers</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/" rel="noopener noreferrer">Hostelworld data breach exposes guest bookings, contact details</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html" rel="noopener noreferrer">Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing</a> <span class="muted">(The Hacker News)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+<script src="../../assets/script.js?v=20261215-menu2"></script>
+</body>
+</html>

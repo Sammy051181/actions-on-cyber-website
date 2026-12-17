@@ -1,54 +1,5 @@
 {
   "seen_urls": {
-    "ff28c02e7e1b51ea": {
-      "url": "https://www.bleepingcomputer.com/news/security/brevo-supply-chain-attack-injected-clickfix-scripts-on-customer-sites/",
-      "title": "Brevo supply-chain attack injected ClickFix scripts on customer sites",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-17T20:43:42.138988+01:00",
-      "brief_slug": "2026-09-17-2043-supplier-incident-brevo-supply-chain-attack-may-have-pushed-malicious-scripts-on"
-    },
-    "d520678c4afb9aa5": {
-      "url": "https://thehackernews.com/2026/09/rathat-android-malware-abuses-adb-to.html",
-      "title": "RatHat Android Malware Abuses ADB to Retain Shell Access After Uninstall",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-18T13:13:44.076369+01:00",
-      "brief_slug": "2026-09-18-1313-today-s-sme-cyber-look-out-smishing-led-android-compromise-supplier-platform-ris"
-    },
-    "a81acfaa2d140742": {
-      "url": "https://www.bleepingcomputer.com/news/security/new-rathat-android-malware-uses-ai-to-automate-device-control/",
-      "title": "New RatHat Android malware uses AI to automate device control",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-18T13:13:44.076369+01:00",
-      "brief_slug": "2026-09-18-1313-today-s-sme-cyber-look-out-smishing-led-android-compromise-supplier-platform-ris"
-    },
-    "1276fb6b0a48564d": {
-      "url": "https://thehackernews.com/2026/09/critical-check-point-management-server.html",
-      "title": "Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-18T13:13:44.076369+01:00",
-      "brief_slug": "2026-09-18-1313-today-s-sme-cyber-look-out-smishing-led-android-compromise-supplier-platform-ris"
-    },
-    "1963d1923e71383c": {
-      "url": "https://thehackernews.com/2026/09/claimed-bug-bounty-hunter-likely-used.html",
-      "title": "Claimed Bug Bounty Hunter Likely Used LLM to Build PhantomRaven npm Stealer",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-18T13:13:44.076369+01:00",
-      "brief_slug": "2026-09-18-1313-today-s-sme-cyber-look-out-smishing-led-android-compromise-supplier-platform-ris"
-    },
-    "987fdbb14989de68": {
-      "url": "https://thehackernews.com/2026/09/weaselbiscuit-stealer-spreads-via-13.html",
-      "title": "WeaselBiscuit Stealer Spreads via 13 npm Packages to Harvest Chrome Extension Storage",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-18T13:13:44.076369+01:00",
-      "brief_slug": "2026-09-18-1313-today-s-sme-cyber-look-out-smishing-led-android-compromise-supplier-platform-ris"
-    },
-    "254f056eaae3060d": {
-      "url": "https://www.bleepingcomputer.com/news/security/openai-details-more-cases-of-ai-agents-taking-unauthorized-actions/",
-      "title": "OpenAI details more cases of AI agents taking unauthorized actions",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-18T13:13:44.076369+01:00",
-      "brief_slug": "2026-09-18-1313-today-s-sme-cyber-look-out-smishing-led-android-compromise-supplier-platform-ris"
-    },
     "a8f08aec46659afe": {
       "url": "https://www.bleepingcomputer.com/news/security/fake-lastpass-authenticator-github-repos-push-new-rapuncel-infostealer/",
       "title": "Fake LastPass Authenticator GitHub repos push new Rapuncel infostealer",
@@ -4640,9 +4591,91 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-16T17:57:29.224341+00:00",
       "brief_slug": "2026-12-16-1757-smb-cyber-brief-fast-microsoft-365-takeovers-ransomware-targeting-virtualisation"
+    },
+    "066f79af961a4047": {
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-17T14:19:22.788452+00:00",
+      "brief_slug": "2026-12-17-1419-today-s-smb-cyber-lookout-perimeter-device-attacks-web-checkout-skimmers-and-bre"
+    },
+    "18a8f2f67d7b8ddc": {
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-17T14:19:22.788452+00:00",
+      "brief_slug": "2026-12-17-1419-today-s-smb-cyber-lookout-perimeter-device-attacks-web-checkout-skimmers-and-bre"
+    },
+    "f01c21f5df2ef604": {
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-17T14:19:22.788452+00:00",
+      "brief_slug": "2026-12-17-1419-today-s-smb-cyber-lookout-perimeter-device-attacks-web-checkout-skimmers-and-bre"
+    },
+    "3e6b682001d0a82b": {
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-17T14:19:22.788452+00:00",
+      "brief_slug": "2026-12-17-1419-today-s-smb-cyber-lookout-perimeter-device-attacks-web-checkout-skimmers-and-bre"
+    },
+    "708f0d816b50c740": {
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-17T14:19:22.788452+00:00",
+      "brief_slug": "2026-12-17-1419-today-s-smb-cyber-lookout-perimeter-device-attacks-web-checkout-skimmers-and-bre"
+    },
+    "e23978a4067d1265": {
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-17T14:19:22.788452+00:00",
+      "brief_slug": "2026-12-17-1419-today-s-smb-cyber-lookout-perimeter-device-attacks-web-checkout-skimmers-and-bre"
+    },
+    "a054b7191c860068": {
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-17T14:19:22.788452+00:00",
+      "brief_slug": "2026-12-17-1419-today-s-smb-cyber-lookout-perimeter-device-attacks-web-checkout-skimmers-and-bre"
+    },
+    "1e64354fdf3d7ace": {
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-17T14:19:22.788452+00:00",
+      "brief_slug": "2026-12-17-1419-today-s-smb-cyber-lookout-perimeter-device-attacks-web-checkout-skimmers-and-bre"
+    },
+    "a6e45c30f2901420": {
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-17T14:19:22.788452+00:00",
+      "brief_slug": "2026-12-17-1419-today-s-smb-cyber-lookout-perimeter-device-attacks-web-checkout-skimmers-and-bre"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-17-1419-today-s-smb-cyber-lookout-perimeter-device-attacks-web-checkout-skimmers-and-bre",
+      "headline": "Today’s SMB cyber lookout: perimeter device attacks, web checkout skimmers, and breach follow‑on scams",
+      "risk_level": "High",
+      "todays_lookout": "Actively exploited firewall/vCenter/Drupal weaknesses + follow-on phishing and payment skimming risk",
+      "published_at": "2026-12-17T14:19:22.788452+00:00",
+      "published_label": "Thursday 17 December 2026, 14:19 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+        "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+        "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+        "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+        "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+        "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+        "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+        "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+      ]
+    },
     {
       "slug": "2026-12-16-1757-smb-cyber-brief-fast-microsoft-365-takeovers-ransomware-targeting-virtualisation",
       "headline": "SMB Cyber Brief: Fast Microsoft 365 takeovers + ransomware targeting virtualisation",
@@ -6777,33 +6810,6 @@
         "https://www.bleepingcomputer.com/news/security/gyazo-server-flaw-exploited-to-steal-236-million-user-records/",
         "https://www.bleepingcomputer.com/news/security/microsoft-teams-will-let-admins-block-custom-file-extensions/",
         "https://thehackernews.com/2026/09/plugin4shell-lets-repository-owners.html"
-      ]
-    },
-    {
-      "slug": "2026-09-18-1313-today-s-sme-cyber-look-out-smishing-led-android-compromise-supplier-platform-ris",
-      "headline": "Today’s SME cyber look-out: smishing-led Android compromise, supplier platform risk, and firewall management exposure",
-      "risk_level": "High",
-      "todays_lookout": "Smishing and third‑party supplier compromise (mobile + IT/security tooling)",
-      "published_at": "2026-09-18T13:13:44.076369+01:00",
-      "published_label": "Friday 18 September 2026, 13:13 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/rathat-android-malware-abuses-adb-to.html",
-        "https://www.bleepingcomputer.com/news/security/new-rathat-android-malware-uses-ai-to-automate-device-control/",
-        "https://thehackernews.com/2026/09/critical-check-point-management-server.html",
-        "https://thehackernews.com/2026/09/claimed-bug-bounty-hunter-likely-used.html",
-        "https://thehackernews.com/2026/09/weaselbiscuit-stealer-spreads-via-13.html",
-        "https://www.bleepingcomputer.com/news/security/openai-details-more-cases-of-ai-agents-taking-unauthorized-actions/"
-      ]
-    },
-    {
-      "slug": "2026-09-17-2043-supplier-incident-brevo-supply-chain-attack-may-have-pushed-malicious-scripts-on",
-      "headline": "Supplier incident: Brevo supply-chain attack may have pushed malicious scripts onto customer sites",
-      "risk_level": "High",
-      "todays_lookout": "Supplier incident scams and website script tampering (third‑party JavaScript risk)",
-      "published_at": "2026-09-17T20:43:42.138988+01:00",
-      "published_label": "Thursday 17 September 2026, 20:43 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/brevo-supply-chain-attack-injected-clickfix-scripts-on-customer-sites/"
       ]
     }
   ]
