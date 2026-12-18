@@ -1,33 +1,5 @@
 {
   "seen_urls": {
-    "47bdb82a4099c8a1": {
-      "url": "https://thehackernews.com/2026/09/crowdsec-says-tanstack-npm-attack-led.html",
-      "title": "CrowdSec Says TanStack npm Attack Led to Copy of 170 Private GitHub Repositories",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-19T12:55:40.975924+01:00",
-      "brief_slug": "2026-09-19-1255-today-s-sme-cyber-lookout-supply-chain-credential-theft-wordpress-admin-link-tra"
-    },
-    "55eb40df3f2670c8": {
-      "url": "https://thehackernews.com/2026/09/new-wordpress-click2shell-flaw-forces.html",
-      "title": "New WordPress Click2Shell Flaw Forces Theme Installs, Can Chain to Code Execution",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-19T12:55:40.975924+01:00",
-      "brief_slug": "2026-09-19-1255-today-s-sme-cyber-lookout-supply-chain-credential-theft-wordpress-admin-link-tra"
-    },
-    "cd92185ba9f6eeaa": {
-      "url": "https://www.bleepingcomputer.com/news/security/secure-enterprise-sharing-with-access-reviews-for-microsoft-365/",
-      "title": "Secure enterprise sharing with access reviews for Microsoft 365",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-19T12:55:40.975924+01:00",
-      "brief_slug": "2026-09-19-1255-today-s-sme-cyber-lookout-supply-chain-credential-theft-wordpress-admin-link-tra"
-    },
-    "6f8939c423c210c0": {
-      "url": "https://www.bleepingcomputer.com/news/security/what-recent-ai-powered-attacks-mean-for-your-identity-security/",
-      "title": "What Recent AI-Powered Attacks Mean for Your Identity Security",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-19T12:55:40.975924+01:00",
-      "brief_slug": "2026-09-19-1255-today-s-sme-cyber-lookout-supply-chain-credential-theft-wordpress-admin-link-tra"
-    },
     "14e87e3a15b5ebd6": {
       "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-hacks-clop-leak-site-threatens-to-extort-ransomware-gang/",
       "title": "ShinyHunters hacks Clop leak site, threatens to extort ransomware gang",
@@ -4668,9 +4640,67 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-17T20:33:48.874403+00:00",
       "brief_slug": "2026-12-17-2033-today-s-smb-cyber-lookout-iis-to-ransomware-risk-android-investment-scams-and-ai"
+    },
+    "e164c92de51000c3": {
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "title": "1Password links November security breach to fake job interview",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-18T13:50:19.095423+00:00",
+      "brief_slug": "2026-12-18-1350-today-s-smb-cyber-brief-supplier-breach-scams-and-trust-tool-compromise-risk"
+    },
+    "2bd2e75cb227c591": {
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-18T13:50:19.095423+00:00",
+      "brief_slug": "2026-12-18-1350-today-s-smb-cyber-brief-supplier-breach-scams-and-trust-tool-compromise-risk"
+    },
+    "9081b49b64df400b": {
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-18T13:50:19.095423+00:00",
+      "brief_slug": "2026-12-18-1350-today-s-smb-cyber-brief-supplier-breach-scams-and-trust-tool-compromise-risk"
+    },
+    "bcd2b6e5002fddf8": {
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-18T13:50:19.095423+00:00",
+      "brief_slug": "2026-12-18-1350-today-s-smb-cyber-brief-supplier-breach-scams-and-trust-tool-compromise-risk"
+    },
+    "f9a8b23a89fb60bd": {
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-18T13:50:19.095423+00:00",
+      "brief_slug": "2026-12-18-1350-today-s-smb-cyber-brief-supplier-breach-scams-and-trust-tool-compromise-risk"
+    },
+    "5a1980c1988ffc52": {
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-18T13:50:19.095423+00:00",
+      "brief_slug": "2026-12-18-1350-today-s-smb-cyber-brief-supplier-breach-scams-and-trust-tool-compromise-risk"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-18-1350-today-s-smb-cyber-brief-supplier-breach-scams-and-trust-tool-compromise-risk",
+      "headline": "Today’s SMB cyber brief: supplier breach scams and “trust tool” compromise risk",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams, payroll/ID data misuse, and attacks on email security/backup tools",
+      "published_at": "2026-12-18T13:50:19.095423+00:00",
+      "published_label": "Friday 18 December 2026, 13:50 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+        "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+        "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+        "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+        "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+      ]
+    },
     {
       "slug": "2026-12-17-2033-today-s-smb-cyber-lookout-iis-to-ransomware-risk-android-investment-scams-and-ai",
       "headline": "Today’s SMB cyber lookout: IIS-to-ransomware risk, Android investment scams, and AI tool supply-chain surprises",
@@ -6812,20 +6842,6 @@
         "https://www.bleepingcomputer.com/news/security/north-korean-waterplum-hackers-infected-30-000-devices-worldwide/",
         "https://thehackernews.com/2026/09/google-gemini-broke-into-real-company.html",
         "https://thehackernews.com/2026/09/cisa-flags-three-linux-kernel.html"
-      ]
-    },
-    {
-      "slug": "2026-09-19-1255-today-s-sme-cyber-lookout-supply-chain-credential-theft-wordpress-admin-link-tra",
-      "headline": "Today’s SME cyber lookout: supply‑chain credential theft, WordPress admin link traps, and over-shared cloud files",
-      "risk_level": "High",
-      "todays_lookout": "Supplier & SaaS identity compromise (GitHub/npm, WordPress admin sessions, cloud file sharing sprawl)",
-      "published_at": "2026-09-19T12:55:40.975924+01:00",
-      "published_label": "Saturday 19 September 2026, 12:55 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/crowdsec-says-tanstack-npm-attack-led.html",
-        "https://thehackernews.com/2026/09/new-wordpress-click2shell-flaw-forces.html",
-        "https://www.bleepingcomputer.com/news/security/secure-enterprise-sharing-with-access-reviews-for-microsoft-365/",
-        "https://www.bleepingcomputer.com/news/security/what-recent-ai-powered-attacks-mean-for-your-identity-security/"
       ]
     }
   ]
