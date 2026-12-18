@@ -1,82 +1,5 @@
 {
   "seen_urls": {
-    "14e87e3a15b5ebd6": {
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-hacks-clop-leak-site-threatens-to-extort-ransomware-gang/",
-      "title": "ShinyHunters hacks Clop leak site, threatens to extort ransomware gang",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-19T16:52:48.464941+01:00",
-      "brief_slug": "2026-09-19-1652-weekend-smb-cyber-brief-credential-abuse-risky-extensions-and-ransomware-themed-"
-    },
-    "fb9113f4b47af3f8": {
-      "url": "https://www.bleepingcomputer.com/news/security/bragjack-attacks-hijack-ai-browser-agents-through-malicious-extensions/",
-      "title": "BragJack attacks hijack AI browser agents through malicious extensions",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-19T16:52:48.464941+01:00",
-      "brief_slug": "2026-09-19-1652-weekend-smb-cyber-brief-credential-abuse-risky-extensions-and-ransomware-themed-"
-    },
-    "830c117275ef8fb3": {
-      "url": "https://thehackernews.com/2026/09/identity-visibility-in-2026-foundation.html",
-      "title": "Identity Visibility in 2026: The Foundation of Identity Security",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-19T16:52:48.464941+01:00",
-      "brief_slug": "2026-09-19-1652-weekend-smb-cyber-brief-credential-abuse-risky-extensions-and-ransomware-themed-"
-    },
-    "f02d07cbc73e8647": {
-      "url": "https://www.bleepingcomputer.com/news/security/north-korean-waterplum-hackers-infected-30-000-devices-worldwide/",
-      "title": "North Korean WaterPlum hackers infected 30,000 devices worldwide",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-19T16:52:48.464941+01:00",
-      "brief_slug": "2026-09-19-1652-weekend-smb-cyber-brief-credential-abuse-risky-extensions-and-ransomware-themed-"
-    },
-    "02770abc3b2be73c": {
-      "url": "https://thehackernews.com/2026/09/google-gemini-broke-into-real-company.html",
-      "title": "Google Gemini Broke Into Real Company Systems After Security Test Domain Mix-Up",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-19T16:52:48.464941+01:00",
-      "brief_slug": "2026-09-19-1652-weekend-smb-cyber-brief-credential-abuse-risky-extensions-and-ransomware-themed-"
-    },
-    "7abc6bd4255fe189": {
-      "url": "https://thehackernews.com/2026/09/cisa-flags-three-linux-kernel.html",
-      "title": "CISA Flags Three Linux Kernel Vulnerabilities Exploited in the Wild",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-19T16:52:48.464941+01:00",
-      "brief_slug": "2026-09-19-1652-weekend-smb-cyber-brief-credential-abuse-risky-extensions-and-ransomware-themed-"
-    },
-    "8513523c6f095a73": {
-      "url": "https://thehackernews.com/2026/09/an-abandoned-cdn-domain-was-re.html",
-      "title": "An Abandoned CDN Domain Was Re-Registered. Thousands of Sites Still Call It.",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-19T19:36:22.059942+01:00",
-      "brief_slug": "2026-09-19-1936-smb-cyber-intelligence-brief-supply-chain-domain-risk-saas-account-takeovers-and"
-    },
-    "cccf7b5fb8fe09a0": {
-      "url": "https://thehackernews.com/2026/09/claude-opus-5-helped-researchers-take.html",
-      "title": "Claude Opus 5 Helped Researchers Take Over OpenAI Staff Accounts via Chained Flaws",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-19T19:36:22.059942+01:00",
-      "brief_slug": "2026-09-19-1936-smb-cyber-intelligence-brief-supply-chain-domain-risk-saas-account-takeovers-and"
-    },
-    "eb5aad65b2515888": {
-      "url": "https://thehackernews.com/2026/09/transparent-tribe-deploys-new-rust.html",
-      "title": "Transparent Tribe Deploys New Rust Backdoor Using Private GitHub Repositories for C2",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-19T19:36:22.059942+01:00",
-      "brief_slug": "2026-09-19-1936-smb-cyber-intelligence-brief-supply-chain-domain-risk-saas-account-takeovers-and"
-    },
-    "4bce3b8937f27499": {
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-fixes-bug-behind-defender-antivirus-is-turned-off-alerts/",
-      "title": "Microsoft fixes bug behind ‘Defender Antivirus is turned off’ alerts",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-19T19:36:22.059942+01:00",
-      "brief_slug": "2026-09-19-1936-smb-cyber-intelligence-brief-supply-chain-domain-risk-saas-account-takeovers-and"
-    },
-    "531e97a39e7b550a": {
-      "url": "https://thehackernews.com/2026/09/solarwinds-patches-arm-hard-coded-key.html",
-      "title": "SolarWinds Patches ARM Hard-Coded Key Flaw Enabling Unauthenticated RCE",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-19T19:36:22.059942+01:00",
-      "brief_slug": "2026-09-19-1936-smb-cyber-intelligence-brief-supply-chain-domain-risk-saas-account-takeovers-and"
-    },
     "20c9213dc91fb1b1": {
       "url": "https://www.bleepingcomputer.com/news/security/malicious-npm-packages-evade-install-script-defenses-at-runtime/",
       "title": "Malicious npm packages evade install-script defenses at runtime",
@@ -4682,9 +4605,51 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-18T13:50:19.095423+00:00",
       "brief_slug": "2026-12-18-1350-today-s-smb-cyber-brief-supplier-breach-scams-and-trust-tool-compromise-risk"
+    },
+    "e4ecb6da9d95a112": {
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-18T20:31:19.853043+00:00",
+      "brief_slug": "2026-12-18-2031-today-s-smb-cyber-lookout-supplier-breach-chatter-password-manager-leakage-risk-"
+    },
+    "534a0c47b29588de": {
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-18T20:31:19.853043+00:00",
+      "brief_slug": "2026-12-18-2031-today-s-smb-cyber-lookout-supplier-breach-chatter-password-manager-leakage-risk-"
+    },
+    "397dab330672dc33": {
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-18T20:31:19.853043+00:00",
+      "brief_slug": "2026-12-18-2031-today-s-smb-cyber-lookout-supplier-breach-chatter-password-manager-leakage-risk-"
+    },
+    "0841f86686a722e7": {
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-18T20:31:19.853043+00:00",
+      "brief_slug": "2026-12-18-2031-today-s-smb-cyber-lookout-supplier-breach-chatter-password-manager-leakage-risk-"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-18-2031-today-s-smb-cyber-lookout-supplier-breach-chatter-password-manager-leakage-risk-",
+      "headline": "Today’s SMB cyber lookout: supplier breach chatter, password manager leakage risk, and edge device targeting",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams + credential exposure risk + perimeter appliance targeting",
+      "published_at": "2026-12-18T20:31:19.853043+00:00",
+      "published_label": "Friday 18 December 2026, 20:31 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+        "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+      ]
+    },
     {
       "slug": "2026-12-18-1350-today-s-smb-cyber-brief-supplier-breach-scams-and-trust-tool-compromise-risk",
       "headline": "Today’s SMB cyber brief: supplier breach scams and “trust tool” compromise risk",
@@ -6811,37 +6776,6 @@
       "source_urls": [
         "https://www.bleepingcomputer.com/news/security/malicious-npm-packages-evade-install-script-defenses-at-runtime/",
         "https://www.bleepingcomputer.com/news/security/researchers-escape-openai-codex-sandbox-to-run-commands-on-host/"
-      ]
-    },
-    {
-      "slug": "2026-09-19-1936-smb-cyber-intelligence-brief-supply-chain-domain-risk-saas-account-takeovers-and",
-      "headline": "SMB Cyber Intelligence Brief: supply-chain domain risk, SaaS account takeovers, and “normal-looking” GitHub traffic",
-      "risk_level": "Moderate",
-      "todays_lookout": "Supplier/SaaS account takeover and supply-chain trust gaps (domains, helpdesks, GitHub)",
-      "published_at": "2026-09-19T19:36:22.059942+01:00",
-      "published_label": "Saturday 19 September 2026, 19:36 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/an-abandoned-cdn-domain-was-re.html",
-        "https://thehackernews.com/2026/09/claude-opus-5-helped-researchers-take.html",
-        "https://thehackernews.com/2026/09/transparent-tribe-deploys-new-rust.html",
-        "https://www.bleepingcomputer.com/news/security/microsoft-fixes-bug-behind-defender-antivirus-is-turned-off-alerts/",
-        "https://thehackernews.com/2026/09/solarwinds-patches-arm-hard-coded-key.html"
-      ]
-    },
-    {
-      "slug": "2026-09-19-1652-weekend-smb-cyber-brief-credential-abuse-risky-extensions-and-ransomware-themed-",
-      "headline": "Weekend SMB Cyber Brief: credential abuse, risky extensions, and ransomware-themed scams",
-      "risk_level": "Moderate",
-      "todays_lookout": "Credential theft and browser/extension risk (with ransomware-themed lures)",
-      "published_at": "2026-09-19T16:52:48.464941+01:00",
-      "published_label": "Saturday 19 September 2026, 16:52 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/shinyhunters-hacks-clop-leak-site-threatens-to-extort-ransomware-gang/",
-        "https://www.bleepingcomputer.com/news/security/bragjack-attacks-hijack-ai-browser-agents-through-malicious-extensions/",
-        "https://thehackernews.com/2026/09/identity-visibility-in-2026-foundation.html",
-        "https://www.bleepingcomputer.com/news/security/north-korean-waterplum-hackers-infected-30-000-devices-worldwide/",
-        "https://thehackernews.com/2026/09/google-gemini-broke-into-real-company.html",
-        "https://thehackernews.com/2026/09/cisa-flags-three-linux-kernel.html"
       ]
     }
   ]
