@@ -1,19 +1,5 @@
 {
   "seen_urls": {
-    "20c9213dc91fb1b1": {
-      "url": "https://www.bleepingcomputer.com/news/security/malicious-npm-packages-evade-install-script-defenses-at-runtime/",
-      "title": "Malicious npm packages evade install-script defenses at runtime",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-20T19:46:30.068045+01:00",
-      "brief_slug": "2026-09-20-1946-today-s-sme-cyber-lookout-software-supply-chain-risk-malicious-npm-packages-and-"
-    },
-    "8cf078285ecfd72b": {
-      "url": "https://www.bleepingcomputer.com/news/security/researchers-escape-openai-codex-sandbox-to-run-commands-on-host/",
-      "title": "Researchers escape OpenAI Codex sandbox to run commands on host",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-20T19:46:30.068045+01:00",
-      "brief_slug": "2026-09-20-1946-today-s-sme-cyber-lookout-software-supply-chain-risk-malicious-npm-packages-and-"
-    },
     "7de86307010bfa2d": {
       "url": "https://thehackernews.com/2026/09/jade-sleet-linked-to-indian-it-provider.html",
       "title": "Jade Sleet Linked to Indian IT Provider Breach With FLATROOF and ROOFDECK Backdoors",
@@ -4668,9 +4654,67 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-19T13:13:45.708440+00:00",
       "brief_slug": "2026-12-19-1313-weekend-smb-cyber-brief-accounting-saas-disruption-exploited-phone-backups-and-b"
+    },
+    "69409391dcca332b": {
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-19T19:49:42.177131+00:00",
+      "brief_slug": "2026-12-19-1949-today-s-sme-cyber-lookout-helpful-code-fixes-that-install-malware-fake-apps-hija"
+    },
+    "492f9b46b46e28d3": {
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-19T19:49:42.177131+00:00",
+      "brief_slug": "2026-12-19-1949-today-s-sme-cyber-lookout-helpful-code-fixes-that-install-malware-fake-apps-hija"
+    },
+    "a0648b0097d0a2f4": {
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-19T19:49:42.177131+00:00",
+      "brief_slug": "2026-12-19-1949-today-s-sme-cyber-lookout-helpful-code-fixes-that-install-malware-fake-apps-hija"
+    },
+    "c2b894121577beff": {
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-19T19:49:42.177131+00:00",
+      "brief_slug": "2026-12-19-1949-today-s-sme-cyber-lookout-helpful-code-fixes-that-install-malware-fake-apps-hija"
+    },
+    "892bd56fb5533e90": {
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-19T19:49:42.177131+00:00",
+      "brief_slug": "2026-12-19-1949-today-s-sme-cyber-lookout-helpful-code-fixes-that-install-malware-fake-apps-hija"
+    },
+    "a7f4d78e53b2dc5d": {
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-19T19:49:42.177131+00:00",
+      "brief_slug": "2026-12-19-1949-today-s-sme-cyber-lookout-helpful-code-fixes-that-install-malware-fake-apps-hija"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-19-1949-today-s-sme-cyber-lookout-helpful-code-fixes-that-install-malware-fake-apps-hija",
+      "headline": "Today’s SME cyber lookout: “helpful” code fixes that install malware, fake apps hijacking accounts, and disruption risk from supplier attacks",
+      "risk_level": "High",
+      "todays_lookout": "Malware-by-instructions, account takeover, and supplier/SaaS dependency disruption",
+      "published_at": "2026-12-19T19:49:42.177131+00:00",
+      "published_label": "Saturday 19 December 2026, 19:49 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+        "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+        "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+        "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+        "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+      ]
+    },
     {
       "slug": "2026-12-19-1313-weekend-smb-cyber-brief-accounting-saas-disruption-exploited-phone-backups-and-b",
       "headline": "Weekend SMB Cyber Brief: Accounting SaaS disruption, exploited phone/backups, and breach-driven phishing",
@@ -6814,18 +6858,6 @@
         "https://thehackernews.com/2026/09/clickfix-lures-deploy-chainscript-rat.html",
         "https://www.bleepingcomputer.com/news/microsoft/microsoft-reminds-admins-to-migrate-entra-id-users-to-passkeys/",
         "https://www.bleepingcomputer.com/news/microsoft/microsoft-september-updates-break-file-history-backup-feature/"
-      ]
-    },
-    {
-      "slug": "2026-09-20-1946-today-s-sme-cyber-lookout-software-supply-chain-risk-malicious-npm-packages-and-",
-      "headline": "Today’s SME cyber lookout: software supply‑chain risk (malicious npm packages) and safer use of AI coding tools",
-      "risk_level": "Moderate",
-      "todays_lookout": "Supplier & SaaS supply-chain risk (code dependencies) and developer tool safety",
-      "published_at": "2026-09-20T19:46:30.068045+01:00",
-      "published_label": "Sunday 20 September 2026, 19:46 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/malicious-npm-packages-evade-install-script-defenses-at-runtime/",
-        "https://www.bleepingcomputer.com/news/security/researchers-escape-openai-codex-sandbox-to-run-commands-on-host/"
       ]
     }
   ]
