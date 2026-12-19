@@ -4633,9 +4633,59 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-18T20:31:19.853043+00:00",
       "brief_slug": "2026-12-18-2031-today-s-smb-cyber-lookout-supplier-breach-chatter-password-manager-leakage-risk-"
+    },
+    "a9d9c2845c9fdb0b": {
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-19T13:13:45.708440+00:00",
+      "brief_slug": "2026-12-19-1313-weekend-smb-cyber-brief-accounting-saas-disruption-exploited-phone-backups-and-b"
+    },
+    "74d895ac5f3515e8": {
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "seen_at": "2026-12-19T13:13:45.708440+00:00",
+      "brief_slug": "2026-12-19-1313-weekend-smb-cyber-brief-accounting-saas-disruption-exploited-phone-backups-and-b"
+    },
+    "712f9ddd456c9f3f": {
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-19T13:13:45.708440+00:00",
+      "brief_slug": "2026-12-19-1313-weekend-smb-cyber-brief-accounting-saas-disruption-exploited-phone-backups-and-b"
+    },
+    "6842dc17ec396b10": {
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-19T13:13:45.708440+00:00",
+      "brief_slug": "2026-12-19-1313-weekend-smb-cyber-brief-accounting-saas-disruption-exploited-phone-backups-and-b"
+    },
+    "d457d4f47937b0f7": {
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-19T13:13:45.708440+00:00",
+      "brief_slug": "2026-12-19-1313-weekend-smb-cyber-brief-accounting-saas-disruption-exploited-phone-backups-and-b"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-19-1313-weekend-smb-cyber-brief-accounting-saas-disruption-exploited-phone-backups-and-b",
+      "headline": "Weekend SMB Cyber Brief: Accounting SaaS disruption, exploited phone/backups, and breach-driven phishing",
+      "risk_level": "High",
+      "todays_lookout": "Supplier disruption + follow-on phishing (accounting, phones, backup/hosting)",
+      "published_at": "2026-12-19T13:13:45.708440+00:00",
+      "published_label": "Saturday 19 December 2026, 13:13 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+        "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+        "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+      ]
+    },
     {
       "slug": "2026-12-18-2031-today-s-smb-cyber-lookout-supplier-breach-chatter-password-manager-leakage-risk-",
       "headline": "Today’s SMB cyber lookout: supplier breach chatter, password manager leakage risk, and edge device targeting",
