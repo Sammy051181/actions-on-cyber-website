@@ -4696,9 +4696,35 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-19T19:49:42.177131+00:00",
       "brief_slug": "2026-12-19-1949-today-s-sme-cyber-lookout-helpful-code-fixes-that-install-malware-fake-apps-hija"
+    },
+    "6ef2aa8a40362a04": {
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-20T13:16:36.071531+00:00",
+      "brief_slug": "2026-12-20-1316-sunday-watch-out-breach-driven-phishing-login-abuse-plus-linux-server-exposure-r"
+    },
+    "237f9ceaedca1265": {
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-20T13:16:36.071531+00:00",
+      "brief_slug": "2026-12-20-1316-sunday-watch-out-breach-driven-phishing-login-abuse-plus-linux-server-exposure-r"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-20-1316-sunday-watch-out-breach-driven-phishing-login-abuse-plus-linux-server-exposure-r",
+      "headline": "Sunday watch-out: breach-driven phishing & login abuse, plus Linux server exposure reminder",
+      "risk_level": "Moderate",
+      "todays_lookout": "Breach ripple effects (phishing & credential-stuffing) and internet-facing server risk",
+      "published_at": "2026-12-20T13:16:36.071531+00:00",
+      "published_label": "Sunday 20 December 2026, 13:16 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+      ]
+    },
     {
       "slug": "2026-12-19-1949-today-s-sme-cyber-lookout-helpful-code-fixes-that-install-malware-fake-apps-hija",
       "headline": "Today’s SME cyber lookout: “helpful” code fixes that install malware, fake apps hijacking accounts, and disruption risk from supplier attacks",

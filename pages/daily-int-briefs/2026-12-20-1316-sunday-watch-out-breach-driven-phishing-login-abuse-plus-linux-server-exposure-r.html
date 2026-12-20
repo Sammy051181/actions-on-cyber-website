@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Sunday watch-out: breach-driven phishing &amp; login abuse, plus Linux server exposure reminder | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css?v=20261215-menu2" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" aria-label="Actions On Cyber home">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+      />
+    </a>
+
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Sunday watch-out: breach-driven phishing &amp; login abuse, plus Linux server exposure reminder</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">Moderate</span>
+        <span>Sunday 20 December 2026, 13:16 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Breach ripple effects (phishing &amp; credential-stuffing) and internet-facing server risk
+        </div>
+
+        <h2>What to look out for today</h2>
+<p><strong>1) Breach-driven scams and login attempts:</strong> A large consumer account breach at a well-known brand can quickly lead to phishing, fake “security alert” emails, and automated login attempts against other services using reused passwords.</p>
+<p><strong>2) Internet-facing Linux server exposure:</strong> Research highlights that a critical Linux kernel TCP issue can be triggered over a single ordinary TCP connection in testing, meaning “we don’t use that feature” assumptions may not reduce real-world exposure.</p>
+
+<h2>Why this matters to smaller businesses</h2>
+<ul>
+  <li><strong>Credential reuse is common:</strong> Staff may have used work email addresses on consumer sites over many years. If those credentials leak, attackers try the same details on Microsoft 365, Google, payroll, accounting, and line-of-business apps.</li>
+  <li><strong>Brand-name breaches fuel convincing lures:</strong> Even if your business has no relationship with the breached firm, attackers use the news cycle to make phishing feel “expected”.</li>
+  <li><strong>Linux is everywhere:</strong> Many SMEs rely on Linux indirectly (cloud hosts, firewalls, appliances, hosted platforms). If your IT supplier runs internet-facing Linux systems, risk can become your downtime.</li>
+</ul>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>Sudden increase in <strong>MFA prompts</strong> or “login attempt blocked” notifications reported by staff.</li>
+  <li><strong>Password reset emails</strong> (or requests) that staff didn’t initiate.</li>
+  <li>More <strong>helpdesk tickets</strong> about locked accounts, unusual sign-ins, or email accounts sending odd messages.</li>
+  <li>Unplanned <strong>server instability</strong>, unexplained reboots, or performance degradation on internet-facing services.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Credential-stuffing:</strong> Automated tools try breached usernames/passwords across common business services until something works.</li>
+  <li><strong>Phishing themed around breach notifications:</strong> “Your account was affected, click to secure it” leading to fake login pages or malware.</li>
+  <li><strong>Pressure tactics:</strong> Impersonation of IT support or suppliers urging urgent password resets or remote access.</li>
+  <li><strong>Opportunistic probing of exposed servers:</strong> Attackers scan for reachable services and target known high-impact weaknesses in underlying systems.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Tell staff what to expect:</strong> “Ignore breach-themed emails/texts; go to the service directly (bookmark) rather than clicking links.”</li>
+  <li><strong>Check your sign-in logs:</strong> Look for spikes in failed logins, unfamiliar countries, impossible travel, or repeated MFA prompts.</li>
+  <li><strong>Enforce strong MFA:</strong> Ensure admin accounts and email accounts have MFA enabled and recovery methods are up to date.</li>
+  <li><strong>Reduce password reuse risk:</strong> Encourage password manager use and unique passwords for business-critical accounts.</li>
+  <li><strong>Confirm your exposure:</strong> Ask whoever manages your servers (internal or outsourced) whether any internet-facing Linux systems need attention and what monitoring is in place for abnormal TCP/network behaviour.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Have you seen an increase in <strong>credential-stuffing</strong> or suspicious sign-ins for our tenant/accounts in the last 72 hours?</li>
+  <li>Do we have <strong>conditional access</strong> (or equivalent) to block risky sign-ins (new locations, legacy authentication, impossible travel)?</li>
+  <li>Which of our <strong>internet-facing services</strong> rely on Linux (including appliances and hosted platforms), and who is responsible for keeping the underlying systems updated?</li>
+  <li>What’s our process if a server becomes unstable—do we have a <strong>tested rollback</strong> or rapid rebuild plan?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>Linux kernel fixes for a critical TCP issue have been available since October, but the practical point for SMEs is governance: confirm your provider has a routine for updating internet-facing systems and can quickly verify whether exposed services are running a fixed build, especially where uptime is critical.</p>
+
+        <h2>One action today</h2>
+        <p>Send a short internal note today: “Expect breach-themed messages—don’t click; report suspicious emails; if you get unexpected MFA prompts, tell IT immediately.”</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>CTA: Use the Actions On Cyber ‘Phishing &amp; suspicious email triage checklist’ (reporting steps, safe link handling, and what screenshots to capture).</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/" rel="noopener noreferrer">Konami breach impacts up to 2.24 million accounts dating back to 2003</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" rel="noopener noreferrer">Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</a> <span class="muted">(The Hacker News)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+<script src="../../assets/script.js?v=20261215-menu2"></script>
+</body>
+</html>
