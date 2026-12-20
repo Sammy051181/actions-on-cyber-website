@@ -1,33 +1,5 @@
 {
   "seen_urls": {
-    "7de86307010bfa2d": {
-      "url": "https://thehackernews.com/2026/09/jade-sleet-linked-to-indian-it-provider.html",
-      "title": "Jade Sleet Linked to Indian IT Provider Breach With FLATROOF and ROOFDECK Backdoors",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-21T15:06:53.782913+01:00",
-      "brief_slug": "2026-09-21-1506-smb-cyber-brief-mon-21-sep-2026-supplier-risk-fake-app-lures-and-microsoft-sign-"
-    },
-    "5b62ce8df6dfa4f3": {
-      "url": "https://thehackernews.com/2026/09/clickfix-lures-deploy-chainscript-rat.html",
-      "title": "ClickFix Lures Deploy ChainScript RAT Using Polygon to Rotate C2 Infrastructure",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-21T15:06:53.782913+01:00",
-      "brief_slug": "2026-09-21-1506-smb-cyber-brief-mon-21-sep-2026-supplier-risk-fake-app-lures-and-microsoft-sign-"
-    },
-    "4eca08cb01364452": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-reminds-admins-to-migrate-entra-id-users-to-passkeys/",
-      "title": "Microsoft reminds admins to migrate Entra ID users to passkeys",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-21T15:06:53.782913+01:00",
-      "brief_slug": "2026-09-21-1506-smb-cyber-brief-mon-21-sep-2026-supplier-risk-fake-app-lures-and-microsoft-sign-"
-    },
-    "862b3547ddb5bd08": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-september-updates-break-file-history-backup-feature/",
-      "title": "Microsoft: September updates break File History backup feature",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-21T15:06:53.782913+01:00",
-      "brief_slug": "2026-09-21-1506-smb-cyber-brief-mon-21-sep-2026-supplier-risk-fake-app-lures-and-microsoft-sign-"
-    },
     "f2aa6f9693d4bf84": {
       "url": "https://thehackernews.com/2026/09/fake-lastpass-authenticator-installer.html",
       "title": "Fake LastPass Authenticator Installer Abuses Microsoft-Signed Driver to Kill Antivirus and EDR",
@@ -6870,20 +6842,6 @@
         "https://thehackernews.com/2026/09/contagious-interview-campaign.html",
         "https://www.bleepingcomputer.com/news/microsoft/microsoft-to-retire-microsoft-365-companion-apps-in-december/",
         "https://www.bleepingcomputer.com/news/security/cisa-alerts-of-active-exploitation-of-three-linux-kernel-flaws/"
-      ]
-    },
-    {
-      "slug": "2026-09-21-1506-smb-cyber-brief-mon-21-sep-2026-supplier-risk-fake-app-lures-and-microsoft-sign-",
-      "headline": "SMB Cyber Brief (Mon 21 Sep 2026): Supplier risk, fake app lures, and Microsoft sign-in/backup disruption",
-      "risk_level": "High",
-      "todays_lookout": "Supplier compromise + fake software update lures + Microsoft identity/backup disruption",
-      "published_at": "2026-09-21T15:06:53.782913+01:00",
-      "published_label": "Monday 21 September 2026, 15:06 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/jade-sleet-linked-to-indian-it-provider.html",
-        "https://thehackernews.com/2026/09/clickfix-lures-deploy-chainscript-rat.html",
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-reminds-admins-to-migrate-entra-id-users-to-passkeys/",
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-september-updates-break-file-history-backup-feature/"
       ]
     }
   ]
