@@ -1,75 +1,5 @@
 {
   "seen_urls": {
-    "f2aa6f9693d4bf84": {
-      "url": "https://thehackernews.com/2026/09/fake-lastpass-authenticator-installer.html",
-      "title": "Fake LastPass Authenticator Installer Abuses Microsoft-Signed Driver to Kill Antivirus and EDR",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-21T21:25:25.744711+01:00",
-      "brief_slug": "2026-09-21-2125-today-s-smb-cyber-lookout-fake-authenticator-installers-job-interview-malware-lu"
-    },
-    "c533abc4730ac955": {
-      "url": "https://thehackernews.com/2026/09/contagious-interview-campaign.html",
-      "title": "Contagious Interview Campaign Compromises 30,000 Devices, Steals $10.71M in Crypto",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-21T21:25:25.744711+01:00",
-      "brief_slug": "2026-09-21-2125-today-s-smb-cyber-lookout-fake-authenticator-installers-job-interview-malware-lu"
-    },
-    "142127a107741c12": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-to-retire-microsoft-365-companion-apps-in-december/",
-      "title": "Microsoft to retire Microsoft 365 Companion apps in December",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-21T21:25:25.744711+01:00",
-      "brief_slug": "2026-09-21-2125-today-s-smb-cyber-lookout-fake-authenticator-installers-job-interview-malware-lu"
-    },
-    "522af8b6ffea78c3": {
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-alerts-of-active-exploitation-of-three-linux-kernel-flaws/",
-      "title": "CISA alerts of active exploitation of three Linux kernel flaws",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-21T21:25:25.744711+01:00",
-      "brief_slug": "2026-09-21-2125-today-s-smb-cyber-lookout-fake-authenticator-installers-job-interview-malware-lu"
-    },
-    "7a6663942eb5f277": {
-      "url": "https://www.bleepingcomputer.com/news/security/bigcommerce-alerts-merchants-of-data-breach-linked-to-ribon-apps/",
-      "title": "BigCommerce alerts merchants of data breach linked to Ribon apps",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-22T13:36:27.923663+01:00",
-      "brief_slug": "2026-09-22-1336-smb-cyber-brief-uk-ecommerce-script-injection-risk-phishing-led-malware-and-supp"
-    },
-    "c8f864c65cb4096e": {
-      "url": "https://thehackernews.com/2026/09/sidecopy-broadens-india-targeting-to.html",
-      "title": "SideCopy Broadens India Targeting to Academia With ReverseRAT Spear-Phishing",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-22T13:36:27.923663+01:00",
-      "brief_slug": "2026-09-22-1336-smb-cyber-brief-uk-ecommerce-script-injection-risk-phishing-led-malware-and-supp"
-    },
-    "f38e756e9338c9fb": {
-      "url": "https://thehackernews.com/2026/09/taskstomp-powershell-backdoor-steals.html",
-      "title": "TASK#STOMP PowerShell Backdoor Steals Documents, Wi-Fi Passwords, and Clipboard Data",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-22T13:36:27.923663+01:00",
-      "brief_slug": "2026-09-22-1336-smb-cyber-brief-uk-ecommerce-script-injection-risk-phishing-led-malware-and-supp"
-    },
-    "9806c677170e776d": {
-      "url": "https://thehackernews.com/2026/09/malicious-npm-package-indexed-btree-hid.html",
-      "title": "Malicious npm Package indexed-btree Hid Its Loader in Runtime Code Before Removal",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-22T13:36:27.923663+01:00",
-      "brief_slug": "2026-09-22-1336-smb-cyber-brief-uk-ecommerce-script-injection-risk-phishing-led-malware-and-supp"
-    },
-    "1f3d832dd5539f77": {
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-actively-exploited-zyxel-flaw-by-thursday/",
-      "title": "CISA orders feds to patch Zyxel flaw exploited for data theft",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-22T13:36:27.923663+01:00",
-      "brief_slug": "2026-09-22-1336-smb-cyber-brief-uk-ecommerce-script-injection-risk-phishing-led-malware-and-supp"
-    },
-    "7c13e8164b6aa5d1": {
-      "url": "https://www.bleepingcomputer.com/news/security/wordpress-click2shell-flaw-lets-hackers-execute-php-on-the-server/",
-      "title": "WordPress Click2Shell flaw lets hackers execute PHP on the server",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-22T13:36:27.923663+01:00",
-      "brief_slug": "2026-09-22-1336-smb-cyber-brief-uk-ecommerce-script-injection-risk-phishing-led-malware-and-supp"
-    },
     "ac1280aee3db8b04": {
       "url": "https://thehackernews.com/2026/09/microsoft-takes-down-eviltokens-device.html",
       "title": "Microsoft Takes Down EvilTokens Device-Code Phishing Service Tied to 12,000 Inbox Compromises",
@@ -4682,9 +4612,51 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-20T13:16:36.071531+00:00",
       "brief_slug": "2026-12-20-1316-sunday-watch-out-breach-driven-phishing-login-abuse-plus-linux-server-exposure-r"
+    },
+    "70e7cc9552d3c1ac": {
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-21T16:51:50.069538+00:00",
+      "brief_slug": "2026-12-21-1651-today-s-smb-cyber-brief-password-manager-phishing-long-lived-stolen-logins-and-s"
+    },
+    "656b04257dac10fd": {
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-21T16:51:50.069538+00:00",
+      "brief_slug": "2026-12-21-1651-today-s-smb-cyber-brief-password-manager-phishing-long-lived-stolen-logins-and-s"
+    },
+    "5a3717a4d30f89e0": {
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-21T16:51:50.069538+00:00",
+      "brief_slug": "2026-12-21-1651-today-s-smb-cyber-brief-password-manager-phishing-long-lived-stolen-logins-and-s"
+    },
+    "3caf7667a0108ef4": {
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-21T16:51:50.069538+00:00",
+      "brief_slug": "2026-12-21-1651-today-s-smb-cyber-brief-password-manager-phishing-long-lived-stolen-logins-and-s"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-21-1651-today-s-smb-cyber-brief-password-manager-phishing-long-lived-stolen-logins-and-s",
+      "headline": "Today’s SMB Cyber Brief: Password manager phishing, long-lived stolen logins, and supplier breach ripple effects",
+      "risk_level": "High",
+      "todays_lookout": "Credential theft and login takeover (phishing + infostealers + identity/provider ripple effects)",
+      "published_at": "2026-12-21T16:51:50.069538+00:00",
+      "published_label": "Monday 21 December 2026, 16:51 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+        "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+        "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+        "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+      ]
+    },
     {
       "slug": "2026-12-20-1316-sunday-watch-out-breach-driven-phishing-login-abuse-plus-linux-server-exposure-r",
       "headline": "Sunday watch-out: breach-driven phishing & login abuse, plus Linux server exposure reminder",
@@ -6812,36 +6784,6 @@
         "https://thehackernews.com/2026/09/wordpress-issues-patch-for-critical.html",
         "https://thehackernews.com/2026/09/new-cvss-100-velocloud-orchestrator.html",
         "https://thehackernews.com/2026/09/check-point-warns-of-management-server.html"
-      ]
-    },
-    {
-      "slug": "2026-09-22-1336-smb-cyber-brief-uk-ecommerce-script-injection-risk-phishing-led-malware-and-supp",
-      "headline": "SMB Cyber Brief (UK) — eCommerce script injection risk, phishing-led malware, and supplier/app exposure",
-      "risk_level": "High",
-      "todays_lookout": "Supplier/SaaS app compromise leading to website skimming, plus phishing-led malware and disruption",
-      "published_at": "2026-09-22T13:36:27.923663+01:00",
-      "published_label": "Tuesday 22 September 2026, 13:36 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/bigcommerce-alerts-merchants-of-data-breach-linked-to-ribon-apps/",
-        "https://thehackernews.com/2026/09/sidecopy-broadens-india-targeting-to.html",
-        "https://thehackernews.com/2026/09/taskstomp-powershell-backdoor-steals.html",
-        "https://thehackernews.com/2026/09/malicious-npm-package-indexed-btree-hid.html",
-        "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-actively-exploited-zyxel-flaw-by-thursday/",
-        "https://www.bleepingcomputer.com/news/security/wordpress-click2shell-flaw-lets-hackers-execute-php-on-the-server/"
-      ]
-    },
-    {
-      "slug": "2026-09-21-2125-today-s-smb-cyber-lookout-fake-authenticator-installers-job-interview-malware-lu",
-      "headline": "Today’s SMB cyber lookout: fake authenticator installers, “job interview” malware lures, and Microsoft 365 app retirements",
-      "risk_level": "High",
-      "todays_lookout": "Malware via fake installers and recruitment scams, plus SaaS change confusion",
-      "published_at": "2026-09-21T21:25:25.744711+01:00",
-      "published_label": "Monday 21 September 2026, 21:25 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/fake-lastpass-authenticator-installer.html",
-        "https://thehackernews.com/2026/09/contagious-interview-campaign.html",
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-to-retire-microsoft-365-companion-apps-in-december/",
-        "https://www.bleepingcomputer.com/news/security/cisa-alerts-of-active-exploitation-of-three-linux-kernel-flaws/"
       ]
     }
   ]
