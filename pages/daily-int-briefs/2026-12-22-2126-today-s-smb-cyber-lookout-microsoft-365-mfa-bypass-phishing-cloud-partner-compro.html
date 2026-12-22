@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Today’s SMB cyber lookout: Microsoft 365 “MFA-bypass” phishing, cloud partner compromise risk, and supply-chain traps | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css?v=20261215-menu2" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" aria-label="Actions On Cyber home">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+      />
+    </a>
+
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Today’s SMB cyber lookout: Microsoft 365 “MFA-bypass” phishing, cloud partner compromise risk, and supply-chain traps</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Tuesday 22 December 2026, 21:26 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Microsoft 365 account takeover phishing + supplier/SaaS and developer supply-chain risk
+        </div>
+
+        <h2>What to look out for today</h2>
+<p>Three themes SMEs should be alert to today:</p>
+<ul>
+  <li><strong>Microsoft 365 phishing designed to work even when MFA is enabled</strong> (adversary-in-the-middle style). Reported lures include “Adobe Sign request” style emails.</li>
+  <li><strong>Supplier / cloud partner compromise risk</strong>: attackers accessing customer tenancies via a cloud partner’s management environment (Microsoft CSP-style tooling).</li>
+  <li><strong>Software supply-chain attacks</strong>: a compromised release pipeline for a Python package (PyMilvus) used by developers, aiming to steal cloud/AI developer credentials.</li>
+</ul>
+
+<h2>Why this matters to smaller businesses</h2>
+<ul>
+  <li><strong>Email account takeover is still the fastest route to invoice fraud</strong>, payroll diversion, and “reset-my-password” takeovers of other business services.</li>
+  <li><strong>Your security can be undermined by third parties</strong> you depend on (IT providers, cloud partners, distributors, SaaS admins), even if your own controls are decent.</li>
+  <li><strong>Developer and admin credentials are high-impact</strong>: one stolen cloud token/password can lead to data access, service disruption, or further phishing from trusted domains.</li>
+</ul>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>Unexpected email or Teams messages asking you to <strong>open a “document for signature”</strong>, review a file, or re-authenticate.</li>
+  <li>A sign-in prompt that appears after clicking a link, especially if it feels “normal” but arrives at an unusual time or context.</li>
+  <li>Staff reporting they were <strong>asked to approve an MFA prompt</strong> they weren’t expecting, or multiple prompts in a row.</li>
+  <li>In Microsoft 365: unusual mailbox rules (e.g., auto-forwarding, deleting inbound mail, moving messages to RSS/Archive), or sent items you don’t recognise.</li>
+  <li>Supplier/provider emails about “security incidents” followed quickly by requests to change bank details, set up new payment routes, or share admin access.</li>
+  <li>For technical teams: unexpected dependency updates, unusual CI/CD release activity, or developer workstations asking for credentials again.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>AitM phishing against Microsoft 365</strong>: attackers trick users into signing in via a fake sign-in flow and capture session data, allowing account access even if MFA is enabled.</li>
+  <li><strong>Partner pathway to tenants</strong>: if a cloud partner/distributor’s management environment is breached, attackers may gain access to multiple customer tenancies, then create accounts, consent to apps, or change settings.</li>
+  <li><strong>Supply-chain credential theft</strong>: compromised packages or “AI tools/skills” repositories can plant credential stealers on developer/admin machines, leading to cloud account compromise.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Send a 2-minute staff warning</strong>: be cautious of “Adobe Sign / document share / view file” emails and never approve unexpected MFA prompts.</li>
+  <li><strong>Check your Microsoft 365 basics</strong> (or ask your IT provider to do it today): review recent sign-ins for key accounts, look for new inbox rules/forwarding, and confirm MFA status for finance and admin roles.</li>
+  <li><strong>Tighten who can approve payments</strong>: ensure any bank detail change needs a call-back to a known number (not one in the email).</li>
+  <li><strong>Supplier sanity-check</strong>: if any supplier mentions an incident, treat any follow-on payment or login requests as high risk until verified independently.</li>
+  <li><strong>Developers/IT</strong>: pause and review any newly-updated dependencies and build/release credentials if your team uses affected ecosystems (Python packages, AI tooling marketplaces).</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Do we have <strong>conditional access</strong> or equivalent controls to reduce session-token phishing impact (e.g., device compliance or stronger sign-in checks) for Microsoft 365?</li>
+  <li>Are we monitoring for <strong>new mailbox forwarding rules</strong>, unusual OAuth/app consents, and admin role changes?</li>
+  <li>Which third parties have <strong>partner/admin access</strong> into our Microsoft 365 tenant (CSP, MSP tools), and how is that access protected and audited?</li>
+  <li>What is our process if a supplier/distributor is breached: how quickly can we <strong>review tenant changes</strong> and rotate credentials?</li>
+  <li>For any in-house dev: how do we control and monitor <strong>dependency updates</strong> and protect build/release credentials?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>No specific SME patch action is the main story today. The bigger takeaway is reducing account takeover risk (especially Microsoft 365) and reviewing supplier/partner access paths, because phishing kits and partner compromises can bypass “we’re patched” confidence.</p>
+
+        <h2>One action today</h2>
+        <p>Email all staff today: “Do not approve unexpected MFA prompts; treat Adobe Sign/document-share emails as suspicious; report immediately if you entered your Microsoft 365 password after clicking a link.”</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>CTA: Actions On Cyber checklist — “Invoice &amp; bank detail change verification (call-back procedure) + Microsoft 365 account takeover quick-response steps”</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html" rel="noopener noreferrer">New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/" rel="noopener noreferrer">Hackers breach Microsoft Cloud Partner environments at Dicker Data</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html" rel="noopener noreferrer">Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/" rel="noopener noreferrer">Vercel removes 9,100 malicious AI skills stealing Windows credentials</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+<script src="../../assets/script.js?v=20261215-menu2"></script>
+</body>
+</html>
