@@ -1,68 +1,5 @@
 {
   "seen_urls": {
-    "ac1280aee3db8b04": {
-      "url": "https://thehackernews.com/2026/09/microsoft-takes-down-eviltokens-device.html",
-      "title": "Microsoft Takes Down EvilTokens Device-Code Phishing Service Tied to 12,000 Inbox Compromises",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-22T20:44:24.723820+01:00",
-      "brief_slug": "2026-09-22-2044-today-s-sme-cyber-lookout-device-code-phishing-wordpress-risk-and-msp-tool-explo"
-    },
-    "a94b0a5ed1ae3c20": {
-      "url": "https://thehackernews.com/2026/09/wordpress-issues-patch-for-critical.html",
-      "title": "WordPress Issues Patch for Critical Flaw That Can Enable Code Execution on Some Servers",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-22T20:44:24.723820+01:00",
-      "brief_slug": "2026-09-22-2044-today-s-sme-cyber-lookout-device-code-phishing-wordpress-risk-and-msp-tool-explo"
-    },
-    "f619ad1c6009e922": {
-      "url": "https://thehackernews.com/2026/09/new-cvss-100-velocloud-orchestrator.html",
-      "title": "New CVSS 10.0 VeloCloud Orchestrator Flaw Actively Exploited in Certificate-Based Setups",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-22T20:44:24.723820+01:00",
-      "brief_slug": "2026-09-22-2044-today-s-sme-cyber-lookout-device-code-phishing-wordpress-risk-and-msp-tool-explo"
-    },
-    "5871a8a80040f207": {
-      "url": "https://thehackernews.com/2026/09/check-point-warns-of-management-server.html",
-      "title": "Check Point Warns of Management Server Zero-Day Exploited in Targeted Attacks",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-22T20:44:24.723820+01:00",
-      "brief_slug": "2026-09-22-2044-today-s-sme-cyber-lookout-device-code-phishing-wordpress-risk-and-msp-tool-explo"
-    },
-    "879d2dbbe17ddaa7": {
-      "url": "https://thehackernews.com/2026/09/new-cpanel-flaw-lets-hosting-account_0272795595.html",
-      "title": "New cPanel Flaw Lets a Hosting Account Run Code as Root, Take Full Server Control",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-23T13:45:09.178524+01:00",
-      "brief_slug": "2026-09-23-1345-smb-cyber-intelligence-brief-hosting-and-cloud-account-takeover-risks-to-watch-t"
-    },
-    "178864dedd5d0fdb": {
-      "url": "https://www.bleepingcomputer.com/news/security/chinese-hackers-exploit-multiple-technologies-to-steal-govt-data/",
-      "title": "Chinese hackers exploit WordPress, Zyxel flaws to steal govt data",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-23T13:45:09.178524+01:00",
-      "brief_slug": "2026-09-23-1345-smb-cyber-intelligence-brief-hosting-and-cloud-account-takeover-risks-to-watch-t"
-    },
-    "eac3948f2b433c24": {
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-tomorrow-inside-real-world-google-workspace-breaches/",
-      "title": "Webinar tomorrow: Inside real-world Google Workspace breaches",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-23T13:45:09.178524+01:00",
-      "brief_slug": "2026-09-23-1345-smb-cyber-intelligence-brief-hosting-and-cloud-account-takeover-risks-to-watch-t"
-    },
-    "907c082edb0842ae": {
-      "url": "https://www.bleepingcomputer.com/news/security/rogue-external-mfa-providers-can-steal-passwords-during-logins/",
-      "title": "Rogue external MFA providers can steal passwords during logins",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-23T13:45:09.178524+01:00",
-      "brief_slug": "2026-09-23-1345-smb-cyber-intelligence-brief-hosting-and-cloud-account-takeover-risks-to-watch-t"
-    },
-    "a0cbe8a44ac42e90": {
-      "url": "https://www.bleepingcomputer.com/news/security/arista-patches-actively-exploited-velocloud-orchestrator-zero-day/",
-      "title": "Arista patches actively exploited VeloCloud Orchestrator zero-day",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-23T13:45:09.178524+01:00",
-      "brief_slug": "2026-09-23-1345-smb-cyber-intelligence-brief-hosting-and-cloud-account-takeover-risks-to-watch-t"
-    },
     "368846adf0a4a338": {
       "url": "https://www.bleepingcomputer.com/news/security/hackers-start-exploiting-critical-wordpress-flaw-for-code-execution/",
       "title": "Hackers start exploiting critical WordPress flaw for code execution",
@@ -4640,9 +4577,59 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-21T16:51:50.069538+00:00",
       "brief_slug": "2026-12-21-1651-today-s-smb-cyber-brief-password-manager-phishing-long-lived-stolen-logins-and-s"
+    },
+    "7bc89b3673151243": {
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-22T14:59:12.762498+00:00",
+      "brief_slug": "2026-12-22-1459-ivanti-cloud-itsm-taken-offline-after-credential-exposure-expect-disruption-and-"
+    },
+    "a975261c6ae60f38": {
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-22T14:59:12.762498+00:00",
+      "brief_slug": "2026-12-22-1459-ivanti-cloud-itsm-taken-offline-after-credential-exposure-expect-disruption-and-"
+    },
+    "2d8286c6ac5c37eb": {
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-22T14:59:12.762498+00:00",
+      "brief_slug": "2026-12-22-1459-ivanti-cloud-itsm-taken-offline-after-credential-exposure-expect-disruption-and-"
+    },
+    "295a25a62ac8a259": {
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-22T14:59:12.762498+00:00",
+      "brief_slug": "2026-12-22-1459-ivanti-cloud-itsm-taken-offline-after-credential-exposure-expect-disruption-and-"
+    },
+    "5afb29413c9a6b4e": {
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-22T14:59:12.762498+00:00",
+      "brief_slug": "2026-12-22-1459-ivanti-cloud-itsm-taken-offline-after-credential-exposure-expect-disruption-and-"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-22-1459-ivanti-cloud-itsm-taken-offline-after-credential-exposure-expect-disruption-and-",
+      "headline": "Ivanti Cloud ITSM taken offline after credential exposure: expect disruption and follow-on Microsoft 365 risk",
+      "risk_level": "High",
+      "todays_lookout": "Supplier/SaaS disruption + stolen credentials, plus holiday-themed scams (AI tools and investment lures)",
+      "published_at": "2026-12-22T14:59:12.762498+00:00",
+      "published_label": "Tuesday 22 December 2026, 14:59 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+        "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+        "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+      ]
+    },
     {
       "slug": "2026-12-21-1651-today-s-smb-cyber-brief-password-manager-phishing-long-lived-stolen-logins-and-s",
       "headline": "Today’s SMB Cyber Brief: Password manager phishing, long-lived stolen logins, and supplier breach ripple effects",
@@ -6755,35 +6742,6 @@
         "https://www.bleepingcomputer.com/news/security/hackers-start-exploiting-critical-wordpress-flaw-for-code-execution/",
         "https://www.bleepingcomputer.com/news/security/malicious-ai-agents-steal-600k-credit-cards-infect-100-plus-sites-with-skimmers/",
         "https://thehackernews.com/2026/09/compromised-memtensor-packages-deliver.html"
-      ]
-    },
-    {
-      "slug": "2026-09-23-1345-smb-cyber-intelligence-brief-hosting-and-cloud-account-takeover-risks-to-watch-t",
-      "headline": "SMB Cyber Intelligence Brief: Hosting and cloud account takeover risks to watch today",
-      "risk_level": "High",
-      "todays_lookout": "Account takeover via hosting panels, cloud logins and third‑party MFA/OAuth tricks",
-      "published_at": "2026-09-23T13:45:09.178524+01:00",
-      "published_label": "Wednesday 23 September 2026, 13:45 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/new-cpanel-flaw-lets-hosting-account_0272795595.html",
-        "https://www.bleepingcomputer.com/news/security/chinese-hackers-exploit-multiple-technologies-to-steal-govt-data/",
-        "https://www.bleepingcomputer.com/news/security/webinar-tomorrow-inside-real-world-google-workspace-breaches/",
-        "https://www.bleepingcomputer.com/news/security/rogue-external-mfa-providers-can-steal-passwords-during-logins/",
-        "https://www.bleepingcomputer.com/news/security/arista-patches-actively-exploited-velocloud-orchestrator-zero-day/"
-      ]
-    },
-    {
-      "slug": "2026-09-22-2044-today-s-sme-cyber-lookout-device-code-phishing-wordpress-risk-and-msp-tool-explo",
-      "headline": "Today’s SME cyber lookout: device‑code phishing, WordPress risk, and MSP tool exploitation",
-      "risk_level": "High",
-      "todays_lookout": "Cloud account takeover & supplier/MSP tooling risk",
-      "published_at": "2026-09-22T20:44:24.723820+01:00",
-      "published_label": "Tuesday 22 September 2026, 20:44 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/microsoft-takes-down-eviltokens-device.html",
-        "https://thehackernews.com/2026/09/wordpress-issues-patch-for-critical.html",
-        "https://thehackernews.com/2026/09/new-cvss-100-velocloud-orchestrator.html",
-        "https://thehackernews.com/2026/09/check-point-warns-of-management-server.html"
       ]
     }
   ]
