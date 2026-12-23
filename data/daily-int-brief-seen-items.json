@@ -1,33 +1,5 @@
 {
   "seen_urls": {
-    "5408002adacbee0d": {
-      "url": "https://thehackernews.com/2026/09/17000-urls-reveal-how-clickfix-turns.html",
-      "title": "17,000 URLs Reveal How ClickFix Turns Trusted Websites Into Malware Traps: Report by CTM360",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-24T13:43:25.683591+01:00",
-      "brief_slug": "2026-09-24-1343-today-s-smb-cyber-lookout-clickfix-web-lures-microsoft-365-weak-passwords-and-fa"
-    },
-    "b54ca687b5ebe9a5": {
-      "url": "https://thehackernews.com/2026/09/teamfiltration-compromises-seven.html",
-      "title": "TeamFiltration Campaign Compromises Seven Microsoft 365 Accounts Using Default Passwords",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-24T13:43:25.683591+01:00",
-      "brief_slug": "2026-09-24-1343-today-s-smb-cyber-lookout-clickfix-web-lures-microsoft-365-weak-passwords-and-fa"
-    },
-    "baff1d5496fd8ebf": {
-      "url": "https://thehackernews.com/2026/09/attackers-exploit-wordpress-cve-2026.html",
-      "title": "Attackers Exploit WordPress CVE-2026-87902 Within Hours of Disclosure",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-24T13:43:25.683591+01:00",
-      "brief_slug": "2026-09-24-1343-today-s-smb-cyber-lookout-clickfix-web-lures-microsoft-365-weak-passwords-and-fa"
-    },
-    "f5dd20ff54d8912d": {
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-ransomware-gangs-now-exploiting-critical-teamcity-flaw/",
-      "title": "CISA: Ransomware gangs now exploiting critical TeamCity flaw",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-24T13:43:25.683591+01:00",
-      "brief_slug": "2026-09-24-1343-today-s-smb-cyber-lookout-clickfix-web-lures-microsoft-365-weak-passwords-and-fa"
-    },
     "f6922c0e9c4bde56": {
       "url": "https://thehackernews.com/2026/09/hacked-ukrainian-sites-serve-fake.html",
       "title": "Hacked Ukrainian Sites Serve Fake Cloudflare ClickFix Lures for Psychedelic Stealer",
@@ -4619,9 +4591,75 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-22T21:26:54.267884+00:00",
       "brief_slug": "2026-12-22-2126-today-s-smb-cyber-lookout-microsoft-365-mfa-bypass-phishing-cloud-partner-compro"
+    },
+    "06bbdc7dd2993926": {
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-23T14:52:28.775520+00:00",
+      "brief_slug": "2026-12-23-1452-supplier-saas-incidents-watch-for-password-reset-scams-and-persistent-cloud-acce"
+    },
+    "6ecc14606646cf05": {
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-23T14:52:28.775520+00:00",
+      "brief_slug": "2026-12-23-1452-supplier-saas-incidents-watch-for-password-reset-scams-and-persistent-cloud-acce"
+    },
+    "3380de9b3fc1eca4": {
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-23T14:52:28.775520+00:00",
+      "brief_slug": "2026-12-23-1452-supplier-saas-incidents-watch-for-password-reset-scams-and-persistent-cloud-acce"
+    },
+    "103d800d193f97bd": {
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-23T14:52:28.775520+00:00",
+      "brief_slug": "2026-12-23-1452-supplier-saas-incidents-watch-for-password-reset-scams-and-persistent-cloud-acce"
+    },
+    "2b58a55869d5c2f8": {
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-23T14:52:28.775520+00:00",
+      "brief_slug": "2026-12-23-1452-supplier-saas-incidents-watch-for-password-reset-scams-and-persistent-cloud-acce"
+    },
+    "a47d002bb0a2e760": {
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-23T14:52:28.775520+00:00",
+      "brief_slug": "2026-12-23-1452-supplier-saas-incidents-watch-for-password-reset-scams-and-persistent-cloud-acce"
+    },
+    "0abda17ccc7f5005": {
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-23T14:52:28.775520+00:00",
+      "brief_slug": "2026-12-23-1452-supplier-saas-incidents-watch-for-password-reset-scams-and-persistent-cloud-acce"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-23-1452-supplier-saas-incidents-watch-for-password-reset-scams-and-persistent-cloud-acce",
+      "headline": "Supplier & SaaS incidents: watch for ‘password reset’ scams and persistent cloud access",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams, cloud identity persistence, and SaaS/platform disruption risk",
+      "published_at": "2026-12-23T14:52:28.775520+00:00",
+      "published_label": "Wednesday 23 December 2026, 14:52 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+        "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+        "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+        "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+        "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+      ]
+    },
     {
       "slug": "2026-12-22-2126-today-s-smb-cyber-lookout-microsoft-365-mfa-bypass-phishing-cloud-partner-compro",
       "headline": "Today’s SMB cyber lookout: Microsoft 365 “MFA-bypass” phishing, cloud partner compromise risk, and supply-chain traps",
@@ -6736,20 +6774,6 @@
         "https://cloud.google.com/blog/topics/threat-intelligence/hardening-code-pipelines-and-ci-cd-infrastructure/",
         "https://thehackernews.com/2026/09/secrets-sprawl-is-identity-problem-that.html",
         "https://thehackernews.com/2026/09/a-leaked-gitlab-issue-email-address.html"
-      ]
-    },
-    {
-      "slug": "2026-09-24-1343-today-s-smb-cyber-lookout-clickfix-web-lures-microsoft-365-weak-passwords-and-fa",
-      "headline": "Today’s SMB cyber lookout: “ClickFix” web lures, Microsoft 365 weak passwords, and fast-moving WordPress attacks",
-      "risk_level": "High",
-      "todays_lookout": "Web-based social engineering and SaaS account takeovers leading to ransomware and fraud",
-      "published_at": "2026-09-24T13:43:25.683591+01:00",
-      "published_label": "Thursday 24 September 2026, 13:43 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/17000-urls-reveal-how-clickfix-turns.html",
-        "https://thehackernews.com/2026/09/teamfiltration-compromises-seven.html",
-        "https://thehackernews.com/2026/09/attackers-exploit-wordpress-cve-2026.html",
-        "https://www.bleepingcomputer.com/news/security/cisa-ransomware-gangs-now-exploiting-critical-teamcity-flaw/"
       ]
     }
   ]
