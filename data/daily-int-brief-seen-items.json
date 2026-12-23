@@ -1,61 +1,5 @@
 {
   "seen_urls": {
-    "f6922c0e9c4bde56": {
-      "url": "https://thehackernews.com/2026/09/hacked-ukrainian-sites-serve-fake.html",
-      "title": "Hacked Ukrainian Sites Serve Fake Cloudflare ClickFix Lures for Psychedelic Stealer",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-24T20:59:25.092287+01:00",
-      "brief_slug": "2026-09-24-2059-today-s-smb-cyber-intelligence-brief-fake-cloudflare-verification-clickfix-lures"
-    },
-    "3c5d9756b70db29c": {
-      "url": "https://www.bleepingcomputer.com/news/security/placeholder-domain-used-in-dev-docs-now-serves-clickfix-attacks/",
-      "title": "Placeholder domain used in dev docs now serves ClickFix attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-24T20:59:25.092287+01:00",
-      "brief_slug": "2026-09-24-2059-today-s-smb-cyber-intelligence-brief-fake-cloudflare-verification-clickfix-lures"
-    },
-    "ab9e6d2169bc6936": {
-      "url": "https://www.bleepingcomputer.com/news/security/new-remcontrol-android-banking-malware-targets-users-in-europe-and-canada/",
-      "title": "New RemControl Android banking malware targets users in Europe and Canada",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-24T20:59:25.092287+01:00",
-      "brief_slug": "2026-09-24-2059-today-s-smb-cyber-intelligence-brief-fake-cloudflare-verification-clickfix-lures"
-    },
-    "00d7c4958ac55b4f": {
-      "url": "https://thehackernews.com/2026/09/corp-mdm-spyware-targets-logistics.html",
-      "title": "Corp MDM Spyware Targets Logistics Firms, Steals New SMS and Redirects Calls",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-24T20:59:25.092287+01:00",
-      "brief_slug": "2026-09-24-2059-today-s-smb-cyber-intelligence-brief-fake-cloudflare-verification-clickfix-lures"
-    },
-    "d1ccb5f32ae97e15": {
-      "url": "https://thehackernews.com/2026/09/attackers-use-malicious-terraform.html",
-      "title": "Attackers Use Malicious Terraform Providers to Deliver Go Malware via HashiCorp Registry",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-24T20:59:25.092287+01:00",
-      "brief_slug": "2026-09-24-2059-today-s-smb-cyber-intelligence-brief-fake-cloudflare-verification-clickfix-lures"
-    },
-    "00b0cb7d2267d26c": {
-      "url": "https://cloud.google.com/blog/topics/threat-intelligence/hardening-code-pipelines-and-ci-cd-infrastructure/",
-      "title": "Proactive Defense: Hardening Code Pipelines and CI/CD Infrastructure",
-      "source": "Google Threat Intelligence",
-      "seen_at": "2026-09-24T20:59:25.092287+01:00",
-      "brief_slug": "2026-09-24-2059-today-s-smb-cyber-intelligence-brief-fake-cloudflare-verification-clickfix-lures"
-    },
-    "eeeda4f678fad531": {
-      "url": "https://thehackernews.com/2026/09/secrets-sprawl-is-identity-problem-that.html",
-      "title": "Secrets Sprawl Is an Identity Problem That AI Just Made Impossible to Ignore",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-24T20:59:25.092287+01:00",
-      "brief_slug": "2026-09-24-2059-today-s-smb-cyber-intelligence-brief-fake-cloudflare-verification-clickfix-lures"
-    },
-    "88652842189aea57": {
-      "url": "https://thehackernews.com/2026/09/a-leaked-gitlab-issue-email-address.html",
-      "title": "A Leaked GitLab Issue Email Address Lets Anyone Push Code and Run CI Jobs as You",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-24T20:59:25.092287+01:00",
-      "brief_slug": "2026-09-24-2059-today-s-smb-cyber-intelligence-brief-fake-cloudflare-verification-clickfix-lures"
-    },
     "d7761a75ee2f4596": {
       "url": "https://www.bleepingcomputer.com/news/security/critical-roundcube-flaw-now-actively-exploited-in-code-injection-attacks/",
       "title": "Hackers now exploit critical Roundcube flaw in code injection attacks",
@@ -4640,9 +4584,67 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-23T14:52:28.775520+00:00",
       "brief_slug": "2026-12-23-1452-supplier-saas-incidents-watch-for-password-reset-scams-and-persistent-cloud-acce"
+    },
+    "b3c8df720cee7c15": {
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-23T21:18:53.921797+00:00",
+      "brief_slug": "2026-12-23-2118-smb-cyber-brief-wed-23-dec-2026-whatsapp-hijacks-checkout-card-skimming-and-supp"
+    },
+    "789d5377403fddd6": {
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-23T21:18:53.921797+00:00",
+      "brief_slug": "2026-12-23-2118-smb-cyber-brief-wed-23-dec-2026-whatsapp-hijacks-checkout-card-skimming-and-supp"
+    },
+    "d8c3119d64c6f2b4": {
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-23T21:18:53.921797+00:00",
+      "brief_slug": "2026-12-23-2118-smb-cyber-brief-wed-23-dec-2026-whatsapp-hijacks-checkout-card-skimming-and-supp"
+    },
+    "0d3d09ed0caa8ff1": {
+      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-23T21:18:53.921797+00:00",
+      "brief_slug": "2026-12-23-2118-smb-cyber-brief-wed-23-dec-2026-whatsapp-hijacks-checkout-card-skimming-and-supp"
+    },
+    "8d6fb431b6771e50": {
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-23T21:18:53.921797+00:00",
+      "brief_slug": "2026-12-23-2118-smb-cyber-brief-wed-23-dec-2026-whatsapp-hijacks-checkout-card-skimming-and-supp"
+    },
+    "fd56b5cbea44658e": {
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-23T21:18:53.921797+00:00",
+      "brief_slug": "2026-12-23-2118-smb-cyber-brief-wed-23-dec-2026-whatsapp-hijacks-checkout-card-skimming-and-supp"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-23-2118-smb-cyber-brief-wed-23-dec-2026-whatsapp-hijacks-checkout-card-skimming-and-supp",
+      "headline": "SMB Cyber Brief (Wed 23 Dec 2026): WhatsApp hijacks, checkout card-skimming, and supplier-breach follow-on scams",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams, account takeovers and payment redirection",
+      "published_at": "2026-12-23T21:18:53.921797+00:00",
+      "published_label": "Wednesday 23 December 2026, 21:18 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+        "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+        "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+        "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+        "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+        "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+      ]
+    },
     {
       "slug": "2026-12-23-1452-supplier-saas-incidents-watch-for-password-reset-scams-and-persistent-cloud-acce",
       "headline": "Supplier & SaaS incidents: watch for ‘password reset’ scams and persistent cloud access",
@@ -6756,24 +6758,6 @@
         "https://www.bleepingcomputer.com/news/security/new-carbonato-malware-uses-ai-agents-to-hijack-exposed-docker-hosts/",
         "https://thehackernews.com/2026/09/bitget-says-suspected-north-korean.html",
         "https://thehackernews.com/2026/09/cloudflare-fixes-flaw-that-let-one.html"
-      ]
-    },
-    {
-      "slug": "2026-09-24-2059-today-s-smb-cyber-intelligence-brief-fake-cloudflare-verification-clickfix-lures",
-      "headline": "Today’s SMB Cyber Intelligence Brief: Fake “Cloudflare verification” (ClickFix) lures, Android banking/logistics spyware, and supply‑chain credential risks",
-      "risk_level": "High",
-      "todays_lookout": "Fake verification prompts and credential theft (ClickFix, Android malware) plus supplier/dev tool credential leakage",
-      "published_at": "2026-09-24T20:59:25.092287+01:00",
-      "published_label": "Thursday 24 September 2026, 20:59 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/hacked-ukrainian-sites-serve-fake.html",
-        "https://www.bleepingcomputer.com/news/security/placeholder-domain-used-in-dev-docs-now-serves-clickfix-attacks/",
-        "https://www.bleepingcomputer.com/news/security/new-remcontrol-android-banking-malware-targets-users-in-europe-and-canada/",
-        "https://thehackernews.com/2026/09/corp-mdm-spyware-targets-logistics.html",
-        "https://thehackernews.com/2026/09/attackers-use-malicious-terraform.html",
-        "https://cloud.google.com/blog/topics/threat-intelligence/hardening-code-pipelines-and-ci-cd-infrastructure/",
-        "https://thehackernews.com/2026/09/secrets-sprawl-is-identity-problem-that.html",
-        "https://thehackernews.com/2026/09/a-leaked-gitlab-issue-email-address.html"
       ]
     }
   ]
