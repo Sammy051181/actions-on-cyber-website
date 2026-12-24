@@ -1,40 +1,5 @@
 {
   "seen_urls": {
-    "d7761a75ee2f4596": {
-      "url": "https://www.bleepingcomputer.com/news/security/critical-roundcube-flaw-now-actively-exploited-in-code-injection-attacks/",
-      "title": "Hackers now exploit critical Roundcube flaw in code injection attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-25T13:45:40.150647+01:00",
-      "brief_slug": "2026-09-25-1345-smb-cyber-brief-webmail-exploitation-router-docker-takeovers-and-supplier-incide"
-    },
-    "20d13eec11e10062": {
-      "url": "https://thehackernews.com/2026/09/mikrotrick-chain-let-attackers-take.html",
-      "title": "MikroTrick Chain Let Attackers Take Over MikroTik Routers Without a Password or SSH Key",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-25T13:45:40.150647+01:00",
-      "brief_slug": "2026-09-25-1345-smb-cyber-brief-webmail-exploitation-router-docker-takeovers-and-supplier-incide"
-    },
-    "8692e38436e8a580": {
-      "url": "https://www.bleepingcomputer.com/news/security/new-carbonato-malware-uses-ai-agents-to-hijack-exposed-docker-hosts/",
-      "title": "New Carbonato malware uses AI agents to hijack exposed Docker hosts",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-25T13:45:40.150647+01:00",
-      "brief_slug": "2026-09-25-1345-smb-cyber-brief-webmail-exploitation-router-docker-takeovers-and-supplier-incide"
-    },
-    "0fba6d21f98399f0": {
-      "url": "https://thehackernews.com/2026/09/bitget-says-suspected-north-korean.html",
-      "title": "Bitget Says Suspected North Korean Hackers Stole $351.6M After Backend Compromise",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-25T13:45:40.150647+01:00",
-      "brief_slug": "2026-09-25-1345-smb-cyber-brief-webmail-exploitation-router-docker-takeovers-and-supplier-incide"
-    },
-    "b6378b315cd4f7db": {
-      "url": "https://thehackernews.com/2026/09/cloudflare-fixes-flaw-that-let-one.html",
-      "title": "Cloudflare Fixes Flaw That Let One Container Read Another Customer's Leftover Disk Data",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-25T13:45:40.150647+01:00",
-      "brief_slug": "2026-09-25-1345-smb-cyber-brief-webmail-exploitation-router-docker-takeovers-and-supplier-incide"
-    },
     "4731c385479bc82a": {
       "url": "https://thehackernews.com/2026/09/pamstealer-macos-malware-adds-live-c2.html",
       "title": "PamStealer macOS Malware Adds Live C2 Payload Decryption and Multi-Layer Persistence",
@@ -4626,9 +4591,59 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-23T21:18:53.921797+00:00",
       "brief_slug": "2026-12-23-2118-smb-cyber-brief-wed-23-dec-2026-whatsapp-hijacks-checkout-card-skimming-and-supp"
+    },
+    "355e25057fd518ae": {
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-24T14:49:54.704033+00:00",
+      "brief_slug": "2026-12-24-1449-smb-cyber-brief-payment-page-card-skimmers-booby-trapped-downloads-and-breach-dr"
+    },
+    "793a4f6dfdb458c1": {
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-24T14:49:54.704033+00:00",
+      "brief_slug": "2026-12-24-1449-smb-cyber-brief-payment-page-card-skimmers-booby-trapped-downloads-and-breach-dr"
+    },
+    "a71864a518900ff6": {
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-24T14:49:54.704033+00:00",
+      "brief_slug": "2026-12-24-1449-smb-cyber-brief-payment-page-card-skimmers-booby-trapped-downloads-and-breach-dr"
+    },
+    "149133e2d413c7a4": {
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-24T14:49:54.704033+00:00",
+      "brief_slug": "2026-12-24-1449-smb-cyber-brief-payment-page-card-skimmers-booby-trapped-downloads-and-breach-dr"
+    },
+    "1d81e82624abee63": {
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-24T14:49:54.704033+00:00",
+      "brief_slug": "2026-12-24-1449-smb-cyber-brief-payment-page-card-skimmers-booby-trapped-downloads-and-breach-dr"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-24-1449-smb-cyber-brief-payment-page-card-skimmers-booby-trapped-downloads-and-breach-dr",
+      "headline": "SMB Cyber Brief: payment-page card skimmers, booby-trapped downloads, and breach-driven scams",
+      "risk_level": "High",
+      "todays_lookout": "Supplier & web-payment compromise + breach-themed phishing/refund scams",
+      "published_at": "2026-12-24T14:49:54.704033+00:00",
+      "published_label": "Thursday 24 December 2026, 14:49 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+        "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+        "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      ]
+    },
     {
       "slug": "2026-12-23-2118-smb-cyber-brief-wed-23-dec-2026-whatsapp-hijacks-checkout-card-skimming-and-supp",
       "headline": "SMB Cyber Brief (Wed 23 Dec 2026): WhatsApp hijacks, checkout card-skimming, and supplier-breach follow-on scams",
@@ -6743,21 +6758,6 @@
         "https://www.cisa.gov/news-events/alerts/2026/09/25/cisa-adds-two-known-exploited-vulnerabilities-catalog",
         "https://www.cisa.gov/news-events/alerts/2026/09/25/cisa-adds-one-known-exploited-vulnerability-catalog",
         "https://www.bleepingcomputer.com/news/security/elementor-wordpress-flaw-lets-attackers-create-admin-accounts/"
-      ]
-    },
-    {
-      "slug": "2026-09-25-1345-smb-cyber-brief-webmail-exploitation-router-docker-takeovers-and-supplier-incide",
-      "headline": "SMB Cyber Brief: Webmail exploitation, router/Docker takeovers, and supplier-incident scam risk",
-      "risk_level": "High",
-      "todays_lookout": "Account takeover and service compromise via exposed systems, plus scam waves after big supplier incidents",
-      "published_at": "2026-09-25T13:45:40.150647+01:00",
-      "published_label": "Friday 25 September 2026, 13:45 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/critical-roundcube-flaw-now-actively-exploited-in-code-injection-attacks/",
-        "https://thehackernews.com/2026/09/mikrotrick-chain-let-attackers-take.html",
-        "https://www.bleepingcomputer.com/news/security/new-carbonato-malware-uses-ai-agents-to-hijack-exposed-docker-hosts/",
-        "https://thehackernews.com/2026/09/bitget-says-suspected-north-korean.html",
-        "https://thehackernews.com/2026/09/cloudflare-fixes-flaw-that-let-one.html"
       ]
     }
   ]
