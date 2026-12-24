@@ -1,47 +1,5 @@
 {
   "seen_urls": {
-    "4731c385479bc82a": {
-      "url": "https://thehackernews.com/2026/09/pamstealer-macos-malware-adds-live-c2.html",
-      "title": "PamStealer macOS Malware Adds Live C2 Payload Decryption and Multi-Layer Persistence",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-25T21:01:14.230033+01:00",
-      "brief_slug": "2026-09-25-2101-today-s-sme-cyber-lookout-macos-stealers-github-actions-supply-chain-risk-and-hi"
-    },
-    "7265697f416b0e92": {
-      "url": "https://www.bleepingcomputer.com/news/security/macsync-malware-uses-public-icloud-calendars-to-deliver-new-payloads/",
-      "title": "MacSync malware uses public iCloud calendars to deliver new payloads",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-25T21:01:14.230033+01:00",
-      "brief_slug": "2026-09-25-2101-today-s-sme-cyber-lookout-macos-stealers-github-actions-supply-chain-risk-and-hi"
-    },
-    "6c0fd01aad01baff": {
-      "url": "https://thehackernews.com/2026/09/compromised-github-actions-came-back.html",
-      "title": "Compromised GitHub Actions Came Back Online and Resumed Executing Mini Shai-Hulud Malware",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-25T21:01:14.230033+01:00",
-      "brief_slug": "2026-09-25-2101-today-s-sme-cyber-lookout-macos-stealers-github-actions-supply-chain-risk-and-hi"
-    },
-    "2432248e2b723547": {
-      "url": "https://www.cisa.gov/news-events/alerts/2026/09/25/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "seen_at": "2026-09-25T21:01:14.230033+01:00",
-      "brief_slug": "2026-09-25-2101-today-s-sme-cyber-lookout-macos-stealers-github-actions-supply-chain-risk-and-hi"
-    },
-    "a5a9e1cc2eb446d1": {
-      "url": "https://www.cisa.gov/news-events/alerts/2026/09/25/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "seen_at": "2026-09-25T21:01:14.230033+01:00",
-      "brief_slug": "2026-09-25-2101-today-s-sme-cyber-lookout-macos-stealers-github-actions-supply-chain-risk-and-hi"
-    },
-    "53c3f861257c2745": {
-      "url": "https://www.bleepingcomputer.com/news/security/elementor-wordpress-flaw-lets-attackers-create-admin-accounts/",
-      "title": "Elementor WordPress flaw lets attackers create admin accounts",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-25T21:01:14.230033+01:00",
-      "brief_slug": "2026-09-25-2101-today-s-sme-cyber-lookout-macos-stealers-github-actions-supply-chain-risk-and-hi"
-    },
     "3e6437721d938a62": {
       "url": "https://www.bleepingcomputer.com/news/security/kiteworks-urges-6-hour-server-shutdown-over-potential-zero-day-attacks/",
       "title": "Kiteworks urges 6-hour server shutdown over potential zero-day attacks",
@@ -4626,9 +4584,75 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-24T14:49:54.704033+00:00",
       "brief_slug": "2026-12-24-1449-smb-cyber-brief-payment-page-card-skimmers-booby-trapped-downloads-and-breach-dr"
+    },
+    "d99f24c7d7d13030": {
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-24T21:17:44.045783+00:00",
+      "brief_slug": "2026-12-24-2117-christmas-eve-look-out-internet-facing-papercut-attacks-admin-console-takeovers-"
+    },
+    "af18d1c017e4f059": {
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-24T21:17:44.045783+00:00",
+      "brief_slug": "2026-12-24-2117-christmas-eve-look-out-internet-facing-papercut-attacks-admin-console-takeovers-"
+    },
+    "1b7ae7f779631e12": {
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-24T21:17:44.045783+00:00",
+      "brief_slug": "2026-12-24-2117-christmas-eve-look-out-internet-facing-papercut-attacks-admin-console-takeovers-"
+    },
+    "a4d4fba3af4d839c": {
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-24T21:17:44.045783+00:00",
+      "brief_slug": "2026-12-24-2117-christmas-eve-look-out-internet-facing-papercut-attacks-admin-console-takeovers-"
+    },
+    "58f4d3493225aaf3": {
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-24T21:17:44.045783+00:00",
+      "brief_slug": "2026-12-24-2117-christmas-eve-look-out-internet-facing-papercut-attacks-admin-console-takeovers-"
+    },
+    "f3449fcf073e300b": {
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-24T21:17:44.045783+00:00",
+      "brief_slug": "2026-12-24-2117-christmas-eve-look-out-internet-facing-papercut-attacks-admin-console-takeovers-"
+    },
+    "fbf40d3e5166d55d": {
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-24T21:17:44.045783+00:00",
+      "brief_slug": "2026-12-24-2117-christmas-eve-look-out-internet-facing-papercut-attacks-admin-console-takeovers-"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-24-2117-christmas-eve-look-out-internet-facing-papercut-attacks-admin-console-takeovers-",
+      "headline": "Christmas-eve look-out: internet-facing PaperCut attacks, admin console takeovers, and breach-driven scams",
+      "risk_level": "High",
+      "todays_lookout": "Holiday-period targeting + internet-facing systems (print servers/admin consoles) and breach follow-on scams",
+      "published_at": "2026-12-24T21:17:44.045783+00:00",
+      "published_label": "Thursday 24 December 2026, 21:17 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+        "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+        "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+      ]
+    },
     {
       "slug": "2026-12-24-1449-smb-cyber-brief-payment-page-card-skimmers-booby-trapped-downloads-and-breach-dr",
       "headline": "SMB Cyber Brief: payment-page card skimmers, booby-trapped downloads, and breach-driven scams",
@@ -6742,22 +6766,6 @@
         "https://thehackernews.com/2026/09/kiteworks-urges-customers-to-shut-down.html",
         "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft/",
         "https://thehackernews.com/2026/09/elementor-csrf-flaw-lets-attackers-take.html"
-      ]
-    },
-    {
-      "slug": "2026-09-25-2101-today-s-sme-cyber-lookout-macos-stealers-github-actions-supply-chain-risk-and-hi",
-      "headline": "Today’s SME cyber lookout: macOS stealers, GitHub Actions supply-chain risk, and high-noise website attacks",
-      "risk_level": "High",
-      "todays_lookout": "Software supply-chain and endpoint credential-stealing risks (plus noisy website compromise attempts)",
-      "published_at": "2026-09-25T21:01:14.230033+01:00",
-      "published_label": "Friday 25 September 2026, 21:01 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/pamstealer-macos-malware-adds-live-c2.html",
-        "https://www.bleepingcomputer.com/news/security/macsync-malware-uses-public-icloud-calendars-to-deliver-new-payloads/",
-        "https://thehackernews.com/2026/09/compromised-github-actions-came-back.html",
-        "https://www.cisa.gov/news-events/alerts/2026/09/25/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-        "https://www.cisa.gov/news-events/alerts/2026/09/25/cisa-adds-one-known-exploited-vulnerability-catalog",
-        "https://www.bleepingcomputer.com/news/security/elementor-wordpress-flaw-lets-attackers-create-admin-accounts/"
       ]
     }
   ]

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Christmas-eve look-out: internet-facing PaperCut attacks, admin console takeovers, and breach-driven scams | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css?v=20261215-menu2" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" aria-label="Actions On Cyber home">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+      />
+    </a>
+
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Christmas-eve look-out: internet-facing PaperCut attacks, admin console takeovers, and breach-driven scams</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Thursday 24 December 2026, 21:17 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Holiday-period targeting + internet-facing systems (print servers/admin consoles) and breach follow-on scams
+        </div>
+
+        <h2>What to look out for today</h2>
+<p>Today’s themes are: (1) active attacks against <strong>internet-facing PaperCut NG/MF print management servers</strong>, (2) <strong>admin password-reset / admin takeover risk</strong> in management consoles (e.g. MongoDB Ops Manager), and (3) <strong>breach-driven scam activity</strong> following large healthcare/insurance data incidents.</p>
+
+<h2>Why this matters to smaller businesses</h2>
+<ul>
+  <li><strong>PaperCut is common in schools, charities, and SMEs</strong> with shared printers. If it’s exposed to the internet, it can become a quick route into your network.</li>
+  <li><strong>Management consoles are “keys to the kingdom”</strong>. If attackers take over an admin account, they can change settings, create new users, and potentially gain wider access.</li>
+  <li><strong>Big breach news increases phishing volume</strong>. Even if your organisation wasn’t breached, criminals reuse headlines to make emails/phone calls feel urgent and believable.</li>
+  <li><strong>It’s the holidays</strong>: fewer staff on duty, slower response, and more reliance on outsourced IT increases the chance small issues become big outages.</li>
+</ul>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>Print services behaving oddly: queues stuck, printer reconfiguration, unexpected downtime, or new printer “rules”/policies you didn’t set.</li>
+  <li>Unexpected admin account changes: password reset emails, new admin users, or login alerts for systems your team rarely touches.</li>
+  <li>Unusual outbound network traffic from print servers or management servers, especially outside office hours.</li>
+  <li>Emails/calls claiming: “We’re your supplier / IT support / printer provider / insurer” asking you to confirm accounts, reset passwords, or pay an urgent invoice.</li>
+  <li>Staff reporting links to “secure documents”, “missed parcels”, “HR updates”, or “holiday rota changes” that lead to sign-in pages.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Internet-exposed servers</strong>: attackers scan for systems reachable from the internet (print management and appliances are common targets).</li>
+  <li><strong>Multi-step attack chains</strong>: vendors are warning that some attacks combine several steps to gain access, rather than a single simple trick.</li>
+  <li><strong>Admin takeover</strong>: password reset or account manipulation in an admin console can provide privileged access quickly.</li>
+  <li><strong>Social engineering</strong>: breach headlines (healthcare/insurance) are used as cover stories for identity checks, payment diversion, or credential harvesting.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Find out what is internet-facing</strong> right now (especially print management, remote admin portals, and any appliances). If you’re not sure, ask your IT provider for a simple list.</li>
+  <li><strong>Confirm PaperCut exposure</strong>: if you use PaperCut NG/MF, ensure it is not directly reachable from the internet unless there is a documented business reason and extra protections are in place.</li>
+  <li><strong>Lock down admin access</strong>: require MFA for admin portals where possible, reduce the number of admin accounts, and remove/disable old accounts.</li>
+  <li><strong>Holiday cover plan</strong>: confirm who is on-call, how to report suspicious activity, and what the “pull the plug” decision process is if a core server looks compromised.</li>
+  <li><strong>Refresh staff messaging</strong> (2-minute note): no password resets from email links, no payment detail changes without a call-back to a known number, and report anything that references recent breach headlines.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Do we run <strong>PaperCut NG/MF</strong> anywhere? If yes, is it <strong>internet-facing</strong> or accessible only via VPN/zero-trust access?</li>
+  <li>What monitoring is in place for <strong>unexpected admin account changes</strong> on key consoles (print management, database management, security appliances)?</li>
+  <li>Can you provide a <strong>today-only snapshot</strong> of our internet-exposed services and who approved them?</li>
+  <li>What’s our <strong>holiday incident response</strong>: who is primary/backup, and what are the first containment steps if a server is suspected compromised?</li>
+  <li>Are our <strong>backups</strong> recent and recoverable, and do we have a tested path to restore printing/identity services if ransomware hits?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>Vendors are flagging actively exploited issues affecting <strong>internet-facing PaperCut NG/MF</strong> servers and a <strong>critical MongoDB Ops Manager</strong> weakness that could enable admin password resets in some setups. If you use either product, treat this as an urgent supplier/IT-provider check today (focus on exposure and compensating controls as well as vendor guidance), rather than a routine patch cycle item.</p>
+
+        <h2>One action today</h2>
+        <p>Ask your IT provider today for a written confirmation of whether PaperCut NG/MF or MongoDB Ops Manager is in use and whether any part of it is internet-facing, plus what immediate protections are in place over the holiday period.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber: Holiday cyber readiness checklist (on-call, backups, supplier access, and payment-change verification)</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html" rel="noopener noreferrer">PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/" rel="noopener noreferrer">PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/" rel="noopener noreferrer">MongoDB warns of critical flaw enabling admin password resets</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html" rel="noopener noreferrer">Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/" rel="noopener noreferrer">Singapore healthcare data breach impacts 1.1 million people</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/" rel="noopener noreferrer">Insurance giant Sompo warns of breach exposing 27.6 million records</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/" rel="noopener noreferrer">Australian agencies pause online services over holidays to thwart hackers</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+<script src="../../assets/script.js?v=20261215-menu2"></script>
+</body>
+</html>
