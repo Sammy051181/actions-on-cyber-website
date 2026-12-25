@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Christmas Day lookout: WordPress scanning, ‘urgent update’ scams, and risky Docker defaults | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css?v=20261215-menu2" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" aria-label="Actions On Cyber home">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+      />
+    </a>
+
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Christmas Day lookout: WordPress scanning, ‘urgent update’ scams, and risky Docker defaults</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Friday 25 December 2026, 21:18 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Website compromise and supplier/SaaS dependency risk (WordPress + containers) plus ‘urgent update’ social engineering
+        </div>
+
+        <h2>What to look out for today</h2>
+<p>Today’s most actionable themes for SMEs are:</p>
+<ul>
+  <li><strong>WordPress sites being heavily scanned/targeted</strong> (including at scale).</li>
+  <li><strong>Hosted/admin tools in containers</strong> where “official images” may lag behind security fixes (risk of accidental exposure).</li>
+  <li><strong>‘Urgent patch / security update’ messages</strong> (especially over the holiday period) leveraging news about Linux backdoors and iOS fixes to push staff into clicking links or granting access.</li>
+</ul>
+
+<h2>Why this matters to smaller businesses</h2>
+<ul>
+  <li><strong>Your website is a business system.</strong> A compromised WordPress site can be used to redirect customers, steal enquiries, or distribute malware.</li>
+  <li><strong>SMEs often rely on third parties.</strong> If your web agency, MSP, or hosting provider runs management tools via Docker images, a lagging image can create an avoidable window of risk.</li>
+  <li><strong>Holiday timing increases success rates.</strong> Attackers know approval processes are slower and staff may be covering unfamiliar systems.</li>
+</ul>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>Sudden <strong>spikes in website traffic</strong>, or many requests to unusual URLs (often seen as 404s) in hosting logs.</li>
+  <li><strong>New admin users</strong> or unexpected password reset emails for your CMS, hosting, or domain registrar.</li>
+  <li><strong>Website changes you didn’t request</strong>: new pages, strange pop-ups, redirects, or SEO spam content.</li>
+  <li><strong>Emails/Teams messages claiming</strong> “security emergency”, “critical update required today”, “Apple/iOS certificate issue”, “Linux backdoor found”, asking you to click a link or share MFA codes.</li>
+  <li>From IT suppliers: requests for <strong>rapid access</strong> outside normal process (“send us your one-time code”, “disable MFA briefly”, “we need your admin login”).</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>WordPress targeting at scale:</strong> automated scanning looks for weak points (exposed admin pages, vulnerable plugins/themes, weak passwords) and then attempts follow-on compromise.</li>
+  <li><strong>‘Official image’ trust trap:</strong> teams may assume an “official” Docker image is up-to-date, but it may still ship an older vulnerable build of an admin tool—especially if it’s internet-exposed.</li>
+  <li><strong>News-driven social engineering:</strong> attackers reference real headlines (Linux backdoor, iOS fixes, crypto exchange incidents) to make a fake “support” or “security” request sound credible.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Website owners:</strong> confirm who is on-call for the website/CMS today and how to reach them. If nobody is, reduce changes and monitor.</li>
+  <li><strong>WordPress quick checks:</strong> review admin user list for anything unfamiliar; ensure MFA is enabled for admins; confirm you still control domain registrar and hosting logins.</li>
+  <li><strong>Reduce exposure:</strong> ensure admin interfaces (CMS admin, database/admin tools) are not publicly accessible unless truly needed; use IP allow-lists/VPN where possible.</li>
+  <li><strong>Staff message (2 lines is enough):</strong> “Expect ‘urgent patch’ scams today. Don’t click ‘update now’ links or share MFA codes—forward anything suspicious to IT/your MSP.”</li>
+  <li><strong>Backups:</strong> confirm you have a recent, restorable backup of the website and key business files (and that someone knows how to restore).</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>“Do any of our systems use <strong>Adminer</strong> or similar web-based database/admin tools? If yes, is it <strong>internet-exposed</strong> anywhere?”</li>
+  <li>“Do you run any ‘official’ <strong>Docker images</strong> for admin tools? What’s your process for ensuring images are rebuilt/updated promptly after upstream fixes?”</li>
+  <li>“What monitoring do we have for <strong>new WordPress admin users</strong>, suspicious logins, and unexpected file changes on the website?”</li>
+  <li>“If our website is compromised, what is the <strong>containment plan</strong> (take offline, restore, password resets, customer messaging) and who approves it?”</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>Two patch-related angles to track operationally (without getting lost in technical detail): Apple has issued an iOS fix for an AirDrop-related certificate issue, so remind staff to update iPhones/iPads via normal device update settings; and if your IT team uses Adminer via Docker, they should verify they are not relying on an “official image” that may still ship an older vulnerable build.</p>
+
+        <h2>One action today</h2>
+        <p>Send a short staff note today: no clicking ‘urgent update’ links and never share MFA codes—route anything security-related to your IT/MSP via known contact details.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber: “Phishing &amp; Payment Change Scam Checklist (quick staff reminder template)”</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html" rel="noopener noreferrer">Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html" rel="noopener noreferrer">Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/" rel="noopener noreferrer">Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html" rel="noopener noreferrer">iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</a> <span class="muted">(The Hacker News)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+<script src="../../assets/script.js?v=20261215-menu2"></script>
+</body>
+</html>

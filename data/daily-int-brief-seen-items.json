@@ -1,33 +1,5 @@
 {
   "seen_urls": {
-    "b597d5341c3fff2c": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-365-kb5002907-update-paused-after-office-license-deactivations/",
-      "title": "Microsoft pauses KB5002907 update after Office license deactivations",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-26T17:25:54.614739+01:00",
-      "brief_slug": "2026-09-26-1725-smb-cyber-intelligence-brief-microsoft-365-update-disruption-github-actions-supp"
-    },
-    "fa5c037c6dc25b42": {
-      "url": "https://www.bleepingcomputer.com/news/security/github-actions-re-enabled-with-mini-shai-hulud-payload-still-active/",
-      "title": "GitHub Actions re-enabled with Mini Shai-Hulud payload still active",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-26T17:25:54.614739+01:00",
-      "brief_slug": "2026-09-26-1725-smb-cyber-intelligence-brief-microsoft-365-update-disruption-github-actions-supp"
-    },
-    "17579509bdfc5756": {
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openais-ai-agents-accidentally-uploaded-user-provided-images-to-third-party-sites/",
-      "title": "OpenAI's AI agents accidentally uploaded user-provided images to third-party sites",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-26T17:25:54.614739+01:00",
-      "brief_slug": "2026-09-26-1725-smb-cyber-intelligence-brief-microsoft-365-update-disruption-github-actions-supp"
-    },
-    "049c4c6d156c4523": {
-      "url": "https://thehackernews.com/2026/09/sharepoint-rce-and-mikrotik-routeros.html",
-      "title": "SharePoint RCE and MikroTik RouterOS Flaws Actively Exploited in the Wild",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-26T17:25:54.614739+01:00",
-      "brief_slug": "2026-09-26-1725-smb-cyber-intelligence-brief-microsoft-365-update-disruption-github-actions-supp"
-    },
     "9f09894f2cc84b8d": {
       "url": "https://thehackernews.com/2026/09/lunex-stealer-abuses-amd-driver-to.html",
       "title": "Lunex Stealer Abuses AMD Driver to Disable Security Monitoring and Steal Browser Credentials",
@@ -4626,9 +4598,51 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-25T14:46:00.150377+00:00",
       "brief_slug": "2026-12-25-1446-smb-cyber-brief-uk-supply-chain-trust-hiccups-and-appliance-targeting-to-watch-t"
+    },
+    "b06e0d0936265cd6": {
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-25T21:18:36.364413+00:00",
+      "brief_slug": "2026-12-25-2118-christmas-day-lookout-wordpress-scanning-urgent-update-scams-and-risky-docker-de"
+    },
+    "6db379bbc81eb79d": {
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-25T21:18:36.364413+00:00",
+      "brief_slug": "2026-12-25-2118-christmas-day-lookout-wordpress-scanning-urgent-update-scams-and-risky-docker-de"
+    },
+    "e20a35b45bf7aaf4": {
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-25T21:18:36.364413+00:00",
+      "brief_slug": "2026-12-25-2118-christmas-day-lookout-wordpress-scanning-urgent-update-scams-and-risky-docker-de"
+    },
+    "959925edd58a1037": {
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-25T21:18:36.364413+00:00",
+      "brief_slug": "2026-12-25-2118-christmas-day-lookout-wordpress-scanning-urgent-update-scams-and-risky-docker-de"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-25-2118-christmas-day-lookout-wordpress-scanning-urgent-update-scams-and-risky-docker-de",
+      "headline": "Christmas Day lookout: WordPress scanning, ‘urgent update’ scams, and risky Docker defaults",
+      "risk_level": "High",
+      "todays_lookout": "Website compromise and supplier/SaaS dependency risk (WordPress + containers) plus ‘urgent update’ social engineering",
+      "published_at": "2026-12-25T21:18:36.364413+00:00",
+      "published_label": "Friday 25 December 2026, 21:18 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+        "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+      ]
+    },
     {
       "slug": "2026-12-25-1446-smb-cyber-brief-uk-supply-chain-trust-hiccups-and-appliance-targeting-to-watch-t",
       "headline": "SMB Cyber Brief (UK) — Supply-chain trust hiccups and appliance targeting to watch today",
@@ -6744,20 +6758,6 @@
         "https://thehackernews.com/2026/09/attackers-bypass-wafs-to-exploit-oracle.html",
         "https://www.bleepingcomputer.com/news/security/cisa-warns-of-sharepoint-wso2-adobe-commerce-flaws-exploited-in-attacks/",
         "https://thehackernews.com/2026/09/warning-two-unpatched-citrix-netscaler.html"
-      ]
-    },
-    {
-      "slug": "2026-09-26-1725-smb-cyber-intelligence-brief-microsoft-365-update-disruption-github-actions-supp",
-      "headline": "SMB Cyber Intelligence Brief: Microsoft 365 update disruption, GitHub Actions supply-chain risk, and AI agent data leakage",
-      "risk_level": "High",
-      "todays_lookout": "Supplier/SaaS disruption and software supply-chain risk (plus AI tool data leakage)",
-      "published_at": "2026-09-26T17:25:54.614739+01:00",
-      "published_label": "Saturday 26 September 2026, 17:25 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-365-kb5002907-update-paused-after-office-license-deactivations/",
-        "https://www.bleepingcomputer.com/news/security/github-actions-re-enabled-with-mini-shai-hulud-payload-still-active/",
-        "https://www.bleepingcomputer.com/news/artificial-intelligence/openais-ai-agents-accidentally-uploaded-user-provided-images-to-third-party-sites/",
-        "https://thehackernews.com/2026/09/sharepoint-rce-and-mikrotik-routeros.html"
       ]
     }
   ]
