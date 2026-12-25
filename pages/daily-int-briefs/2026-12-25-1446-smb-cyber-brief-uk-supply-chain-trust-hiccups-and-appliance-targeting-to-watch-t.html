@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>SMB Cyber Brief (UK) — Supply-chain trust hiccups and appliance targeting to watch today | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css?v=20261215-menu2" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" aria-label="Actions On Cyber home">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+      />
+    </a>
+
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>SMB Cyber Brief (UK) — Supply-chain trust hiccups and appliance targeting to watch today</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Friday 25 December 2026, 14:46 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Supplier and software supply-chain trust (signed downloads), plus increased targeting of network/security appliances
+        </div>
+
+        <h2>What to look out for today</h2>
+<ul>
+  <li><strong>Software supply-chain trust issues:</strong> a marketplace listing for a widely used Java distribution (Eclipse Temurin 17) was briefly altered to point downloads to an external host, and the listing was signed with a trusted key.</li>
+  <li><strong>Linux package integrity concerns:</strong> reporting of a backdoor hidden in the Debian <em>anacron</em> package affecting certain versions, with impact for Debian/Ubuntu-based servers and appliances.</li>
+  <li><strong>Network/security appliance targeting:</strong> industry reporting continues to warn that attackers are focusing on edge devices (firewalls/load balancers/VPN-type kit) and moving fast when issues are discovered.</li>
+</ul>
+
+<h2>Why this matters to smaller businesses</h2>
+<p>SMEs often rely on third parties and “trusted” update channels (marketplaces, package managers, MSP tooling, appliance portals). When those trust paths wobble—especially around holidays—attackers can aim for quick wins: remote access, credential theft, and ransomware entry points. Even a short-lived change to a download link or a compromised package can ripple into many organisations via routine installs and rebuilds.</p>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>IT or developers report having downloaded installers/archives from an unusual domain or mirror, even if the listing looked legitimate.</li>
+  <li>Unexpected server tasks/cron-like jobs running as root, or new scheduled jobs appearing without a change ticket.</li>
+  <li>Network appliances showing unusual admin logins, configuration changes, or new local accounts.</li>
+  <li>Security tools alerting on outbound connections from servers that normally have stable, predictable traffic patterns.</li>
+  <li>Staff receive “urgent update” messages that push them to download developer tools, remote support tools, or “hotfixes” from links.</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Supply-chain pivot:</strong> attackers try to get malware onto endpoints by changing where “trusted” software is fetched from (marketplace listings, build pipelines, mirrors).</li>
+  <li><strong>Silent persistence:</strong> a backdoored system component can run with high privileges and quietly pull in a second-stage payload later.</li>
+  <li><strong>Edge-to-internal spread:</strong> compromised network/security appliances can be used as a foothold to access internal systems and identity services, often without triggering endpoint protections.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Check recent downloads and builds:</strong> if you use Eclipse Temurin/Adoptium (especially Temurin 17), ask your IT/dev team what was downloaded in the last 48 hours and from where. Re-download from the official channel if there’s any doubt.</li>
+  <li><strong>Review “who changed what” on edge devices:</strong> confirm admin accounts, MFA, and recent configuration changes on firewalls, VPNs, WAF/load balancers, and security appliances.</li>
+  <li><strong>Linux estate sanity check:</strong> if you run Debian/Ubuntu servers (including hosted appliances built on them), have your provider confirm whether affected <em>anacron</em> versions are present and what verification steps were taken.</li>
+  <li><strong>Reinforce comms to staff:</strong> no “emergency updates” via email/DM links—route to IT or your MSP. This reduces opportunistic holiday phishing.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Do we have an inventory of <strong>internet-facing appliances</strong> (firewall/VPN/WAF/load balancer) and are admin portals locked down (MFA, IP allow-lists, audited accounts)?</li>
+  <li>What logs are we reviewing for appliances and key SaaS admin consoles over the holiday period, and who is on call to act?</li>
+  <li>Do we verify <strong>software provenance</strong> (approved download sources, checksums/signatures, build pipeline controls) for developer tools and server components?</li>
+  <li>For Debian/Ubuntu systems, how do we detect unexpected privileged scheduled tasks and package integrity anomalies?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>There are reports of attackers actively exploiting some security appliance flaws in the wild; SMEs should prioritise updates for internet-facing network/security devices via their MSP or vendor support channel, focusing on reducing exposure (MFA, restricted admin access, monitoring) alongside timely updates.</p>
+
+        <h2>One action today</h2>
+        <p>Today, ask your MSP/IT to confirm (in writing) the approved download sources for key software (including Java/Temurin if used) and to review the last 48 hours of downloads/builds for any unexpected hosting domains.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>Actions On Cyber checklist: Supplier &amp; software supply-chain quick checks (downloads, marketplaces, MSP tools, and verification steps)</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html" rel="noopener noreferrer">Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html" rel="noopener noreferrer">Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/" rel="noopener noreferrer">InfraTrust warns of exploited network device flaws, AI-powered attacks</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+<script src="../../assets/script.js?v=20261215-menu2"></script>
+</body>
+</html>
