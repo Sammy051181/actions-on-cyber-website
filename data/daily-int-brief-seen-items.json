@@ -4619,9 +4619,43 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-26T14:09:02.125751+00:00",
       "brief_slug": "2026-12-26-1409-payment-card-risk-watch-checkout-skimmers-payment-processor-breach-and-fraud-the"
+    },
+    "d83bcec0872da022": {
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-26T20:07:02.019437+00:00",
+      "brief_slug": "2026-12-26-2007-holiday-period-supplier-incidents-expect-urgent-scam-messages-and-payment-fraud-"
+    },
+    "a5074d175fa4fdbc": {
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-26T20:07:02.019437+00:00",
+      "brief_slug": "2026-12-26-2007-holiday-period-supplier-incidents-expect-urgent-scam-messages-and-payment-fraud-"
+    },
+    "29356c40f4d45a35": {
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-26T20:07:02.019437+00:00",
+      "brief_slug": "2026-12-26-2007-holiday-period-supplier-incidents-expect-urgent-scam-messages-and-payment-fraud-"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-26-2007-holiday-period-supplier-incidents-expect-urgent-scam-messages-and-payment-fraud-",
+      "headline": "Holiday-period supplier incidents: expect ‘urgent’ scam messages and payment fraud attempts",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams, fake payment changes, and service disruption ripple effects",
+      "published_at": "2026-12-26T20:07:02.019437+00:00",
+      "published_label": "Saturday 26 December 2026, 20:07 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+      ]
+    },
     {
       "slug": "2026-12-26-1409-payment-card-risk-watch-checkout-skimmers-payment-processor-breach-and-fraud-the",
       "headline": "Payment-card risk watch: checkout skimmers, payment processor breach, and fraud themes",
