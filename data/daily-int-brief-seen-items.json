@@ -1,33 +1,5 @@
 {
   "seen_urls": {
-    "7b1e1e501b33f733": {
-      "url": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
-      "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
-      "source": "NCSC All Updates",
-      "seen_at": "2026-09-28T16:26:03.691403+01:00",
-      "brief_slug": "2026-09-28-1626-smb-cyber-brief-citrix-gateway-attacks-stolen-corporate-ai-logins"
-    },
-    "ef6b1694e1397f08": {
-      "url": "https://www.cisa.gov/news-events/alerts/2026/09/27/critical-zero-day-vulnerabilities-exploited-citrix-netscaler-adc-gateway",
-      "title": "Critical Zero-Day Vulnerabilities Exploited in Citrix NetScaler ADC, Gateway",
-      "source": "CISA Cybersecurity Advisories",
-      "seen_at": "2026-09-28T16:26:03.691403+01:00",
-      "brief_slug": "2026-09-28-1626-smb-cyber-brief-citrix-gateway-attacks-stolen-corporate-ai-logins"
-    },
-    "2e6e934ea7b88452": {
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-exploited-citrix-flaws-by-wednesday/",
-      "title": "CISA orders feds to patch exploited Citrix flaws by Wednesday",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-28T16:26:03.691403+01:00",
-      "brief_slug": "2026-09-28-1626-smb-cyber-brief-citrix-gateway-attacks-stolen-corporate-ai-logins"
-    },
-    "cdfc9fd9c0967ef8": {
-      "url": "https://www.bleepingcomputer.com/news/security/80-000-plus-organizations-had-ai-logins-stolen-from-shadow-ai-to-llmjacking/",
-      "title": "80,000+ Organizations Had AI Logins Stolen: From Shadow AI to LLMjacking",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-28T16:26:03.691403+01:00",
-      "brief_slug": "2026-09-28-1626-smb-cyber-brief-citrix-gateway-attacks-stolen-corporate-ai-logins"
-    },
     "178f19609d472e57": {
       "url": "https://www.bleepingcomputer.com/news/security/jadepuffer-agentic-ai-attacks-target-azure-destroy-cloud-resources/",
       "title": "JadePuffer agentic AI attacks target Azure, destroy cloud resources",
@@ -4612,9 +4584,27 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-26T20:07:02.019437+00:00",
       "brief_slug": "2026-12-26-2007-holiday-period-supplier-incidents-expect-urgent-scam-messages-and-payment-fraud-"
+    },
+    "38569d1f2dc8e07e": {
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-27T20:39:25.149515+00:00",
+      "brief_slug": "2026-12-27-2039-vodafone-breach-watch-for-follow-on-payment-scams-and-account-takeover-attempts"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-27-2039-vodafone-breach-watch-for-follow-on-payment-scams-and-account-takeover-attempts",
+      "headline": "Vodafone breach: watch for follow‑on payment scams and account takeover attempts",
+      "risk_level": "Moderate",
+      "todays_lookout": "Supplier incident scams, fake payment changes, telecom account takeover",
+      "published_at": "2026-12-27T20:39:25.149515+00:00",
+      "published_label": "Sunday 27 December 2026, 20:39 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+      ]
+    },
     {
       "slug": "2026-12-26-2007-holiday-period-supplier-incidents-expect-urgent-scam-messages-and-payment-fraud-",
       "headline": "Holiday-period supplier incidents: expect ‘urgent’ scam messages and payment fraud attempts",
@@ -6728,20 +6718,6 @@
         "https://www.bleepingcomputer.com/news/security/times-car-confirms-data-breach-affecting-66-million-user-accounts/",
         "https://www.bleepingcomputer.com/news/security/japans-keio-confirms-ransomware-attack-disrupted-business-systems/",
         "https://thehackernews.com/2026/09/bitget-says-attacker-exploited-third.html"
-      ]
-    },
-    {
-      "slug": "2026-09-28-1626-smb-cyber-brief-citrix-gateway-attacks-stolen-corporate-ai-logins",
-      "headline": "SMB Cyber Brief: Citrix gateway attacks + stolen corporate AI logins",
-      "risk_level": "High",
-      "todays_lookout": "Remote access / supplier gateway risk and AI account takeover",
-      "published_at": "2026-09-28T16:26:03.691403+01:00",
-      "published_label": "Monday 28 September 2026, 16:26 UK time",
-      "source_urls": [
-        "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
-        "https://www.cisa.gov/news-events/alerts/2026/09/27/critical-zero-day-vulnerabilities-exploited-citrix-netscaler-adc-gateway",
-        "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-exploited-citrix-flaws-by-wednesday/",
-        "https://www.bleepingcomputer.com/news/security/80-000-plus-organizations-had-ai-logins-stolen-from-shadow-ai-to-llmjacking/"
       ]
     }
   ]
