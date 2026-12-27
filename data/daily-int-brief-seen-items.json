@@ -1,33 +1,5 @@
 {
   "seen_urls": {
-    "0954e8dba9d8d673": {
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-admins-warned-to-shut-down-netscalers-over-2-exploited-zero-days/",
-      "title": "Citrix confirms two NetScaler RCE zero-days exploited in attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-27T20:45:54.075555+01:00",
-      "brief_slug": "2026-09-27-2045-smb-cyber-intelligence-brief-supplier-access-risk-citrix-netscaler-cloud-data-ex"
-    },
-    "4aac976e74b6f04f": {
-      "url": "https://www.cisa.gov/news-events/alerts/2026/09/27/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "seen_at": "2026-09-27T20:45:54.075555+01:00",
-      "brief_slug": "2026-09-27-2045-smb-cyber-intelligence-brief-supplier-access-risk-citrix-netscaler-cloud-data-ex"
-    },
-    "cf659e9658b9aff5": {
-      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-fixes-containers-cross-tenant-flaw-exposing-customer-data/",
-      "title": "Cloudflare fixes Containers cross-tenant flaw exposing customer data",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-27T20:45:54.075555+01:00",
-      "brief_slug": "2026-09-27-2045-smb-cyber-intelligence-brief-supplier-access-risk-citrix-netscaler-cloud-data-ex"
-    },
-    "5569bca5352ec422": {
-      "url": "https://krebsonsecurity.com/2026/09/u-s-soldier-gets-70-months-in-prison-for-att-verizon-extortions/",
-      "title": "U.S. Soldier Gets 70 Months in Prison for AT&T, Verizon Extortions",
-      "source": "Krebs on Security",
-      "seen_at": "2026-09-27T20:45:54.075555+01:00",
-      "brief_slug": "2026-09-27-2045-smb-cyber-intelligence-brief-supplier-access-risk-citrix-netscaler-cloud-data-ex"
-    },
     "7b1e1e501b33f733": {
       "url": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
       "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
@@ -6770,20 +6742,6 @@
         "https://www.cisa.gov/news-events/alerts/2026/09/27/critical-zero-day-vulnerabilities-exploited-citrix-netscaler-adc-gateway",
         "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-exploited-citrix-flaws-by-wednesday/",
         "https://www.bleepingcomputer.com/news/security/80-000-plus-organizations-had-ai-logins-stolen-from-shadow-ai-to-llmjacking/"
-      ]
-    },
-    {
-      "slug": "2026-09-27-2045-smb-cyber-intelligence-brief-supplier-access-risk-citrix-netscaler-cloud-data-ex",
-      "headline": "SMB Cyber Intelligence Brief: Supplier access risk (Citrix NetScaler), cloud data exposure, and telecom impersonation scams",
-      "risk_level": "High",
-      "todays_lookout": "Supplier incident scams and remote access perimeter risk (Citrix/hosted services), plus cloud data exposure",
-      "published_at": "2026-09-27T20:45:54.075555+01:00",
-      "published_label": "Sunday 27 September 2026, 20:45 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/citrix-admins-warned-to-shut-down-netscalers-over-2-exploited-zero-days/",
-        "https://www.cisa.gov/news-events/alerts/2026/09/27/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-        "https://www.bleepingcomputer.com/news/security/cloudflare-fixes-containers-cross-tenant-flaw-exposing-customer-data/",
-        "https://krebsonsecurity.com/2026/09/u-s-soldier-gets-70-months-in-prison-for-att-verizon-extortions/"
       ]
     }
   ]
