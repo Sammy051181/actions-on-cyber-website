@@ -1,75 +1,5 @@
 {
   "seen_urls": {
-    "178f19609d472e57": {
-      "url": "https://www.bleepingcomputer.com/news/security/jadepuffer-agentic-ai-attacks-target-azure-destroy-cloud-resources/",
-      "title": "JadePuffer agentic AI attacks target Azure, destroy cloud resources",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-28T22:59:27.338902+01:00",
-      "brief_slug": "2026-09-28-2259-smb-cyber-intelligence-brief-azure-tenant-attacks-exposed-cloud-databases-and-br"
-    },
-    "6606207dd9b5b62d": {
-      "url": "https://www.bleepingcomputer.com/news/security/misconfigured-supabase-apps-expose-data-in-over-16-000-databases/",
-      "title": "Over 16,000 Supabase databases expose PII, passwords, auth tokens",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-28T22:59:27.338902+01:00",
-      "brief_slug": "2026-09-28-2259-smb-cyber-intelligence-brief-azure-tenant-attacks-exposed-cloud-databases-and-br"
-    },
-    "12100c22384661b5": {
-      "url": "https://www.bleepingcomputer.com/news/security/times-car-confirms-data-breach-affecting-66-million-user-accounts/",
-      "title": "Times Car confirms data breach affecting 6.6 million user accounts",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-28T22:59:27.338902+01:00",
-      "brief_slug": "2026-09-28-2259-smb-cyber-intelligence-brief-azure-tenant-attacks-exposed-cloud-databases-and-br"
-    },
-    "ccc11f98d4a8d3b3": {
-      "url": "https://www.bleepingcomputer.com/news/security/japans-keio-confirms-ransomware-attack-disrupted-business-systems/",
-      "title": "Japan's Keio confirms ransomware attack disrupted business systems",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-28T22:59:27.338902+01:00",
-      "brief_slug": "2026-09-28-2259-smb-cyber-intelligence-brief-azure-tenant-attacks-exposed-cloud-databases-and-br"
-    },
-    "cb8a6ba8d9499fad": {
-      "url": "https://thehackernews.com/2026/09/bitget-says-attacker-exploited-third.html",
-      "title": "Bitget Says Attacker Exploited Third-Party Security Product Flaw to Steal $388M",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-28T22:59:27.338902+01:00",
-      "brief_slug": "2026-09-28-2259-smb-cyber-intelligence-brief-azure-tenant-attacks-exposed-cloud-databases-and-br"
-    },
-    "8ae589a85d811f9a": {
-      "url": "https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances/",
-      "title": "Defending Against Active Exploitation of Citrix NetScaler ADC and Gateway Appliances",
-      "source": "Google Threat Intelligence",
-      "seen_at": "2026-09-29T15:04:01.691722+01:00",
-      "brief_slug": "2026-09-29-1504-smb-cyber-brief-active-citrix-netscaler-exploitation-renewed-data-theft-extortio"
-    },
-    "c919c2b059f3ef35": {
-      "url": "https://krebsonsecurity.com/2026/09/dutch-police-arrest-reformed-hacker-in-shiny-hunters-investigation/",
-      "title": "Dutch Police Arrest ‘Reformed’ Hacker in Shiny Hunters Investigation",
-      "source": "Krebs on Security",
-      "seen_at": "2026-09-29T15:04:01.691722+01:00",
-      "brief_slug": "2026-09-29-1504-smb-cyber-brief-active-citrix-netscaler-exploitation-renewed-data-theft-extortio"
-    },
-    "e36cbd6c6f999e6b": {
-      "url": "https://www.bleepingcomputer.com/news/security/dutch-police-confirm-arrest-in-shinyhunters-hacking-investigation/",
-      "title": "Dutch police confirm arrest in ShinyHunters hacking investigation",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-29T15:04:01.691722+01:00",
-      "brief_slug": "2026-09-29-1504-smb-cyber-brief-active-citrix-netscaler-exploitation-renewed-data-theft-extortio"
-    },
-    "b8f9491162447465": {
-      "url": "https://thehackernews.com/2026/09/dutch-police-arrest-24-year-old.html",
-      "title": "Dutch Police Arrest 24-Year-Old Amsterdam Man in ShinyHunters Investigation",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-29T15:04:01.691722+01:00",
-      "brief_slug": "2026-09-29-1504-smb-cyber-brief-active-citrix-netscaler-exploitation-renewed-data-theft-extortio"
-    },
-    "e28c990b80ea9b19": {
-      "url": "https://www.bleepingcomputer.com/news/security/vietnamese-man-charged-in-16-million-pig-butchering-crypto-scam/",
-      "title": "Vietnamese man charged in $16 million 'pig butchering' crypto scam",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-29T15:04:01.691722+01:00",
-      "brief_slug": "2026-09-29-1504-smb-cyber-brief-active-citrix-netscaler-exploitation-renewed-data-theft-extortio"
-    },
     "c4e96687c6145568": {
       "url": "https://www.bleepingcomputer.com/news/security/former-us-air-force-members-sent-to-prison-over-bec-attacks/",
       "title": "Former US Air Force members sent to prison over BEC attacks",
@@ -4591,9 +4521,59 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-27T20:39:25.149515+00:00",
       "brief_slug": "2026-12-27-2039-vodafone-breach-watch-for-follow-on-payment-scams-and-account-takeover-attempts"
+    },
+    "6b6899539012a119": {
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-28T17:45:16.780924+00:00",
+      "brief_slug": "2026-12-28-1745-today-s-smb-cyber-look-out-msp-tool-disruption-ai-credential-exposure-and-malici"
+    },
+    "253a7835f2b99045": {
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-28T17:45:16.780924+00:00",
+      "brief_slug": "2026-12-28-1745-today-s-smb-cyber-look-out-msp-tool-disruption-ai-credential-exposure-and-malici"
+    },
+    "c9236509423e6aa4": {
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-28T17:45:16.780924+00:00",
+      "brief_slug": "2026-12-28-1745-today-s-smb-cyber-look-out-msp-tool-disruption-ai-credential-exposure-and-malici"
+    },
+    "4f0ea43b164b5f1a": {
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-28T17:45:16.780924+00:00",
+      "brief_slug": "2026-12-28-1745-today-s-smb-cyber-look-out-msp-tool-disruption-ai-credential-exposure-and-malici"
+    },
+    "574c930342af3379": {
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-28T17:45:16.780924+00:00",
+      "brief_slug": "2026-12-28-1745-today-s-smb-cyber-look-out-msp-tool-disruption-ai-credential-exposure-and-malici"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-28-1745-today-s-smb-cyber-look-out-msp-tool-disruption-ai-credential-exposure-and-malici",
+      "headline": "Today’s SMB cyber look-out: MSP tool disruption, AI credential exposure, and malicious software packages",
+      "risk_level": "High",
+      "todays_lookout": "Supplier/SaaS disruption + credential theft and follow-on phishing",
+      "published_at": "2026-12-28T17:45:16.780924+00:00",
+      "published_label": "Monday 28 December 2026, 17:45 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+        "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+        "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+      ]
+    },
     {
       "slug": "2026-12-27-2039-vodafone-breach-watch-for-follow-on-payment-scams-and-account-takeover-attempts",
       "headline": "Vodafone breach: watch for follow‑on payment scams and account takeover attempts",
@@ -6688,36 +6668,6 @@
         "https://www.bleepingcomputer.com/news/security/former-us-air-force-members-sent-to-prison-over-bec-attacks/",
         "https://thehackernews.com/2026/09/french-tax-data-theft-using-stolen.html",
         "https://www.bleepingcomputer.com/news/security/hackers-exploit-citrix-netscaler-zero-day-to-deploy-web-shells/"
-      ]
-    },
-    {
-      "slug": "2026-09-29-1504-smb-cyber-brief-active-citrix-netscaler-exploitation-renewed-data-theft-extortio",
-      "headline": "SMB Cyber Brief: Active Citrix NetScaler exploitation + renewed data-theft/extortion risk",
-      "risk_level": "High",
-      "todays_lookout": "Remote access & supplier exposure, plus fraud and extortion follow-ons",
-      "published_at": "2026-09-29T15:04:01.691722+01:00",
-      "published_label": "Tuesday 29 September 2026, 15:04 UK time",
-      "source_urls": [
-        "https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances/",
-        "https://krebsonsecurity.com/2026/09/dutch-police-arrest-reformed-hacker-in-shiny-hunters-investigation/",
-        "https://www.bleepingcomputer.com/news/security/dutch-police-confirm-arrest-in-shinyhunters-hacking-investigation/",
-        "https://thehackernews.com/2026/09/dutch-police-arrest-24-year-old.html",
-        "https://www.bleepingcomputer.com/news/security/vietnamese-man-charged-in-16-million-pig-butchering-crypto-scam/"
-      ]
-    },
-    {
-      "slug": "2026-09-28-2259-smb-cyber-intelligence-brief-azure-tenant-attacks-exposed-cloud-databases-and-br",
-      "headline": "SMB Cyber Intelligence Brief: Azure tenant attacks, exposed cloud databases, and breach-driven phishing",
-      "risk_level": "High",
-      "todays_lookout": "Cloud account takeover & data exposure (Azure / SaaS misconfig) plus breach-themed phishing",
-      "published_at": "2026-09-28T22:59:27.338902+01:00",
-      "published_label": "Monday 28 September 2026, 22:59 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/jadepuffer-agentic-ai-attacks-target-azure-destroy-cloud-resources/",
-        "https://www.bleepingcomputer.com/news/security/misconfigured-supabase-apps-expose-data-in-over-16-000-databases/",
-        "https://www.bleepingcomputer.com/news/security/times-car-confirms-data-breach-affecting-66-million-user-accounts/",
-        "https://www.bleepingcomputer.com/news/security/japans-keio-confirms-ransomware-attack-disrupted-business-systems/",
-        "https://thehackernews.com/2026/09/bitget-says-attacker-exploited-third.html"
       ]
     }
   ]
