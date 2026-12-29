@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Daily SMB cyber intelligence brief from Actions On Cyber. Plain-English cyber risks, scams, supplier incidents and practical actions for small and medium-sized businesses." />
+  <title>Citrix cloud breach + education SaaS outage: check supplier access and rotate credentials | Actions On Cyber</title>
+  <link rel="stylesheet" href="../../assets/styles.css?v=20261215-menu2" />
+  <link rel="icon" href="../../assets/actions-on-cyber-logo.png" type="image/png" />
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div>Free practical cybersecurity guidance for organisations without a security team.</div>
+    <a href="mailto:hello@actionsoncyber.com">hello@actionsoncyber.com</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../../index.html" class="brand" aria-label="Actions On Cyber home">
+      <img
+        src="../../assets/actions-on-cyber-logo.png"
+        alt="Actions On Cyber"
+      />
+    </a>
+
+    <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="../../pages/daily-int-brief.html">Daily Intelligence</a>
+      <a href="../../pages/daily-vulnerability-brief.html">Daily Vulnerabilities</a>
+      <a href="../../pages/field-manual.html">Field Manual</a>
+      <a href="../../pages/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Daily SMB Cyber Intelligence Brief</p>
+      <h1>Citrix cloud breach + education SaaS outage: check supplier access and rotate credentials</h1>
+      <p class="lede">What small and medium-sized businesses should look out for today.</p>
+      <div class="meta-row">
+        <span class="tag">High</span>
+        <span>Tuesday 29 December 2026, 15:45 UK time</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container content-grid">
+      <article class="content-main">
+        <div class="callout">
+          <strong>Today’s look-out:</strong> Supplier incident knock-on risk (device management, LMS) and MSP tool compromise
+        </div>
+
+        <h2>What to look out for today</h2>
+<ul>
+  <li><strong>Citrix Endpoint Management Cloud breach:</strong> Citrix says attackers accessed its Endpoint Management cloud service and stole sensitive data including credentials and API keys. Customers are being urged to rotate credentials.</li>
+  <li><strong>Blackboard outage linked to a security breach:</strong> Blackboard has confirmed a breach behind a global LMS outage impacting some customer environments (relevant to schools, training providers, charities and any organisation using Blackboard).</li>
+  <li><strong>MSP dependency risk:</strong> HaloPSA is warning self-hosted customers to go offline amid active zero-day attacks. If your IT provider uses HaloPSA, this is a potential route to widespread downstream impact.</li>
+</ul>
+
+<h2>Why this matters to smaller businesses</h2>
+<p>Supplier incidents can become <strong>your</strong> incident even if your own PCs and servers are fine. If a cloud platform that manages devices (Citrix) or a service you rely on for teaching/training (Blackboard) is breached or taken offline, SMEs can face:</p>
+<ul>
+  <li><strong>Account takeover and lateral access</strong> (stolen tokens/API keys can bypass normal login expectations).</li>
+  <li><strong>Business disruption</strong> (loss of access to LMS/portals, delays to onboarding, training or coursework deadlines).</li>
+  <li><strong>Increased phishing</strong> using real supplier context (attackers and copycats send believable “incident follow-up” emails).</li>
+  <li><strong>Knock-on risk via IT providers</strong> if MSP tooling is compromised or taken offline.</li>
+</ul>
+
+<h2>Warning signs</h2>
+<ul>
+  <li>Unexpected emails or calls claiming to be from <strong>Citrix</strong>, <strong>Blackboard</strong> or your IT provider asking you to “re-authenticate”, “re-enrol devices”, “confirm admin access” or “rotate keys” via a link.</li>
+  <li>New or unrecognised <strong>admin users</strong> or <strong>API keys/tokens</strong> appearing in Citrix/admin consoles (or alerts about token creation/usage).</li>
+  <li>Unusual device behaviour: devices being <strong>unenrolled</strong>, new management profiles pushed, or policy changes you didn’t request.</li>
+  <li>LMS access issues accompanied by requests to “log in again” or “reset password” from unfamiliar pages.</li>
+  <li>Sudden inability to reach your IT provider’s support portal, or rushed messages about emergency maintenance (could be genuine—treat as sensitive either way).</li>
+</ul>
+
+<h2>How attackers may exploit the situation</h2>
+<ul>
+  <li><strong>Phishing and fake support:</strong> using the news as bait (“Your Citrix/Blackboard account is affected—verify now”).</li>
+  <li><strong>Stolen secrets reuse:</strong> using exposed <strong>credentials/API keys/access tokens</strong> to access connected systems or automate access without a normal sign-in.</li>
+  <li><strong>Supply chain pivoting:</strong> if an MSP tool is compromised, attackers may target multiple customers through remote management, scripts, or helpdesk processes.</li>
+  <li><strong>Secondary fraud:</strong> once attackers have email or admin access, they may attempt invoice redirection or payroll/payment change scams.</li>
+</ul>
+
+<h2>What to do today</h2>
+<ul>
+  <li><strong>Work out whether you use Citrix Endpoint Management Cloud</strong> (directly or via an IT provider) and whether it holds any credentials, API keys or service accounts for you.</li>
+  <li><strong>Rotate credentials where relevant:</strong> prioritise admin accounts, service accounts, API keys, access tokens and any secrets stored/configured through the service.</li>
+  <li><strong>Harden sign-in quickly:</strong> ensure MFA is enabled for admin accounts and remove dormant/unused admins and old tokens.</li>
+  <li><strong>Brief staff (2 minutes):</strong> no one should click “incident follow-up” links. All supplier incident emails must be verified via your normal trusted contact route.</li>
+  <li><strong>If you use Blackboard:</strong> confirm your current service status, what was impacted in your tenant (if anything), and what user actions (if any) are required—prefer in-console notices or known account manager contacts.</li>
+  <li><strong>Check with your IT provider</strong> whether HaloPSA is used in your support stack and what containment steps are in place.</li>
+</ul>
+
+<h2>Ask your IT provider</h2>
+<ul>
+  <li>Do we use <strong>Citrix Endpoint Management Cloud</strong> for any devices/users? If yes, what credentials/tokens are stored there, and have they been rotated?</li>
+  <li>Can you provide a list of <strong>service accounts, API keys and integrations</strong> that could be affected and what was changed today?</li>
+  <li>What monitoring is in place for <strong>new admin creation</strong>, token generation, or suspicious device re-enrolment events?</li>
+  <li>Do you use <strong>HaloPSA</strong> (self-hosted or otherwise) in the tools you use to manage our environment? If yes, what immediate risk-reduction steps have you taken?</li>
+  <li>If Blackboard is used: what’s our continuity plan for teaching/training if the LMS is unavailable (workarounds, comms templates, alternative delivery)?</li>
+</ul>
+
+<h2>Patch watch - only one short paragraph, and only if relevant</h2>
+<p>If you run supplier platforms <strong>self-hosted</strong> (for example, PSA/helpdesk tooling), treat vendor advice to take systems offline during active attacks as a serious business-continuity decision. Prioritise rapid vendor guidance, isolation, and verified backups—coordinate changes with your IT provider to avoid rushed mistakes.</p>
+
+        <h2>One action today</h2>
+        <p>Confirm today whether your organisation (or your IT provider on your behalf) uses Citrix Endpoint Management Cloud and immediately rotate any related admin credentials, API keys and access tokens.</p>
+
+        <h2>Related Actions On Cyber resource</h2>
+        <p>CTA: Use the Actions On Cyber “Supplier Incident Quick Checklist” (verify comms, rotate access safely, review integrations, and update staff guidance).</p>
+
+        <h2>Sources</h2>
+        <ul><li><a href="https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/" rel="noopener noreferrer">Citrix discloses breach, urges customers to rotate credentials</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html" rel="noopener noreferrer">Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation</a> <span class="muted">(The Hacker News)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/" rel="noopener noreferrer">Blackboard confirms security breach behind global LMS outage</a> <span class="muted">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/" rel="noopener noreferrer">HaloPSA urges self-hosted users to go offline amid zero-day attacks</a> <span class="muted">(BleepingComputer)</span></li></ul>
+
+        <p class="muted">
+          This brief is for general awareness and does not replace advice from your IT provider,
+          legal adviser, insurer or incident response specialist.
+        </p>
+      </article>
+
+      <aside class="content-side">
+        <div class="card">
+          <h2>Need patch details?</h2>
+          <p>This intelligence brief focuses on what to look out for. For exploited vulnerabilities and patch priorities, use the Daily Vulnerability Brief.</p>
+          <a class="button" href="../daily-vulnerability-brief.html">View Vulnerability Brief</a>
+        </div>
+
+        <div class="card">
+          <h2>Ask your IT provider</h2>
+          <p>Use the questions in this brief to check supplier exposure, account protection, logging and business continuity.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Actions On Cyber. Practical cybersecurity guidance for small organisations.</p>
+  </div>
+</footer>
+<script src="../../assets/script.js?v=20261215-menu2"></script>
+</body>
+</html>

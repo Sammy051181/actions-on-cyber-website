@@ -1,47 +1,5 @@
 {
   "seen_urls": {
-    "c4e96687c6145568": {
-      "url": "https://www.bleepingcomputer.com/news/security/former-us-air-force-members-sent-to-prison-over-bec-attacks/",
-      "title": "Former US Air Force members sent to prison over BEC attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-29T21:45:58.069958+01:00",
-      "brief_slug": "2026-09-29-2145-today-s-smb-cyber-brief-payment-change-scams-stolen-passwords-and-active-citrix-"
-    },
-    "d45bad10f53fff65": {
-      "url": "https://thehackernews.com/2026/09/french-tax-data-theft-using-stolen.html",
-      "title": "French Tax Data Theft Using Stolen Staff Passwords Went Undetected for Seven Weeks",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-29T21:45:58.069958+01:00",
-      "brief_slug": "2026-09-29-2145-today-s-smb-cyber-brief-payment-change-scams-stolen-passwords-and-active-citrix-"
-    },
-    "3cb734ba29cf05d4": {
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-citrix-netscaler-zero-day-to-deploy-web-shells/",
-      "title": "Hackers exploit Citrix NetScaler zero-day to deploy web shells",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-29T21:45:58.069958+01:00",
-      "brief_slug": "2026-09-29-2145-today-s-smb-cyber-brief-payment-change-scams-stolen-passwords-and-active-citrix-"
-    },
-    "4e63cd870861b1c9": {
-      "url": "https://thehackernews.com/2026/09/us-focused-csuite-phishing-steals.html",
-      "title": "US-Focused CSuite Phishing Steals Microsoft 365 Sessions and Deploys RMM Tools for Remote Access",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-30T14:41:24.747668+01:00",
-      "brief_slug": "2026-09-30-1441-today-s-smb-cyber-lookout-microsoft-365-session-theft-phishing-fake-chatgpt-clic"
-    },
-    "aafd86b072fb4eb4": {
-      "url": "https://www.bleepingcomputer.com/news/security/custom-chatgpts-push-clickfix-attacks-to-deploy-rat-malware/",
-      "title": "Custom ChatGPTs push ClickFix attacks to deploy RAT malware",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-30T14:41:24.747668+01:00",
-      "brief_slug": "2026-09-30-1441-today-s-smb-cyber-lookout-microsoft-365-session-theft-phishing-fake-chatgpt-clic"
-    },
-    "8889e814016cf0b0": {
-      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-users-to-patch-severe-flaws-as-soon-as-possible/",
-      "title": "TeamViewer urges users to patch severe flaws “as soon as possible”",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-30T14:41:24.747668+01:00",
-      "brief_slug": "2026-09-30-1441-today-s-smb-cyber-lookout-microsoft-365-session-theft-phishing-fake-chatgpt-clic"
-    },
     "cb2af8d2a0d2744b": {
       "url": "https://thehackernews.com/2026/09/attackers-abuse-msp360-to-deploy.html",
       "title": "Attackers Abuse MSP360 to Deploy ScreenConnect in Dual-RMM Phishing Attacks",
@@ -4556,9 +4514,51 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-28T17:45:16.780924+00:00",
       "brief_slug": "2026-12-28-1745-today-s-smb-cyber-look-out-msp-tool-disruption-ai-credential-exposure-and-malici"
+    },
+    "e19ccfcf9c60494b": {
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-29T15:45:56.813357+00:00",
+      "brief_slug": "2026-12-29-1545-citrix-cloud-breach-education-saas-outage-check-supplier-access-and-rotate-crede"
+    },
+    "25292a9e203e600b": {
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-29T15:45:56.813357+00:00",
+      "brief_slug": "2026-12-29-1545-citrix-cloud-breach-education-saas-outage-check-supplier-access-and-rotate-crede"
+    },
+    "fe0500f066b85751": {
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-29T15:45:56.813357+00:00",
+      "brief_slug": "2026-12-29-1545-citrix-cloud-breach-education-saas-outage-check-supplier-access-and-rotate-crede"
+    },
+    "88d1867898fb0b68": {
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-29T15:45:56.813357+00:00",
+      "brief_slug": "2026-12-29-1545-citrix-cloud-breach-education-saas-outage-check-supplier-access-and-rotate-crede"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-29-1545-citrix-cloud-breach-education-saas-outage-check-supplier-access-and-rotate-crede",
+      "headline": "Citrix cloud breach + education SaaS outage: check supplier access and rotate credentials",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident knock-on risk (device management, LMS) and MSP tool compromise",
+      "published_at": "2026-12-29T15:45:56.813357+00:00",
+      "published_label": "Tuesday 29 December 2026, 15:45 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+        "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+        "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+      ]
+    },
     {
       "slug": "2026-12-28-1745-today-s-smb-cyber-look-out-msp-tool-disruption-ai-credential-exposure-and-malici",
       "headline": "Today’s SMB cyber look-out: MSP tool disruption, AI credential exposure, and malicious software packages",
@@ -6642,32 +6642,6 @@
         "https://www.bleepingcomputer.com/news/security/over-543-000-valid-credentials-exposed-in-public-github-repositories/",
         "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-pre-auth-rce-flaw-in-mikrotik-routeros/",
         "https://thehackernews.com/2026/09/attackers-exploit-netscaler-flaw-for.html"
-      ]
-    },
-    {
-      "slug": "2026-09-30-1441-today-s-smb-cyber-lookout-microsoft-365-session-theft-phishing-fake-chatgpt-clic",
-      "headline": "Today’s SMB cyber lookout: Microsoft 365 session theft phishing, fake “ChatGPT” ClickFix lures, and remote-access tool risk",
-      "risk_level": "High",
-      "todays_lookout": "Account takeover and remote-access footholds via phishing and ‘AI tool’ lures",
-      "published_at": "2026-09-30T14:41:24.747668+01:00",
-      "published_label": "Wednesday 30 September 2026, 14:41 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/us-focused-csuite-phishing-steals.html",
-        "https://www.bleepingcomputer.com/news/security/custom-chatgpts-push-clickfix-attacks-to-deploy-rat-malware/",
-        "https://www.bleepingcomputer.com/news/security/teamviewer-urges-users-to-patch-severe-flaws-as-soon-as-possible/"
-      ]
-    },
-    {
-      "slug": "2026-09-29-2145-today-s-smb-cyber-brief-payment-change-scams-stolen-passwords-and-active-citrix-",
-      "headline": "Today’s SMB Cyber Brief: Payment-change scams, stolen passwords, and active Citrix NetScaler exploitation",
-      "risk_level": "High",
-      "todays_lookout": "Invoice/payment change scams and supplier edge-system compromise",
-      "published_at": "2026-09-29T21:45:58.069958+01:00",
-      "published_label": "Tuesday 29 September 2026, 21:45 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/former-us-air-force-members-sent-to-prison-over-bec-attacks/",
-        "https://thehackernews.com/2026/09/french-tax-data-theft-using-stolen.html",
-        "https://www.bleepingcomputer.com/news/security/hackers-exploit-citrix-netscaler-zero-day-to-deploy-web-shells/"
       ]
     }
   ]
