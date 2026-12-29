@@ -1,40 +1,5 @@
 {
   "seen_urls": {
-    "cb2af8d2a0d2744b": {
-      "url": "https://thehackernews.com/2026/09/attackers-abuse-msp360-to-deploy.html",
-      "title": "Attackers Abuse MSP360 to Deploy ScreenConnect in Dual-RMM Phishing Attacks",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-30T21:48:29.769454+01:00",
-      "brief_slug": "2026-09-30-2148-today-s-smb-cyber-brief-phishing-using-remote-management-tools-ai-lures-and-leak"
-    },
-    "72dbeeb1790cb6f9": {
-      "url": "https://thehackernews.com/2026/09/attackers-abuse-chatgpt-custom-gpts-to.html",
-      "title": "Attackers Abuse ChatGPT Custom GPTs to Deliver RAT via ClickFix Lures",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-30T21:48:29.769454+01:00",
-      "brief_slug": "2026-09-30-2148-today-s-smb-cyber-brief-phishing-using-remote-management-tools-ai-lures-and-leak"
-    },
-    "2ebaae643cd392ce": {
-      "url": "https://www.bleepingcomputer.com/news/security/over-543-000-valid-credentials-exposed-in-public-github-repositories/",
-      "title": "Over 543,000 valid credentials exposed in public GitHub repositories",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-30T21:48:29.769454+01:00",
-      "brief_slug": "2026-09-30-2148-today-s-smb-cyber-brief-phishing-using-remote-management-tools-ai-lures-and-leak"
-    },
-    "37d3b9649beab632": {
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-pre-auth-rce-flaw-in-mikrotik-routeros/",
-      "title": "CISA warns of critical pre-auth RCE flaw in MikroTik RouterOS",
-      "source": "BleepingComputer",
-      "seen_at": "2026-09-30T21:48:29.769454+01:00",
-      "brief_slug": "2026-09-30-2148-today-s-smb-cyber-brief-phishing-using-remote-management-tools-ai-lures-and-leak"
-    },
-    "7595f834fb9c59d6": {
-      "url": "https://thehackernews.com/2026/09/attackers-exploit-netscaler-flaw-for.html",
-      "title": "Attackers Exploit NetScaler Flaw for Root Access, Deploy WHIPSHOT and SLAPSHOT",
-      "source": "The Hacker News",
-      "seen_at": "2026-09-30T21:48:29.769454+01:00",
-      "brief_slug": "2026-09-30-2148-today-s-smb-cyber-brief-phishing-using-remote-management-tools-ai-lures-and-leak"
-    },
     "87574535fedc74f2": {
       "url": "https://thehackernews.com/2026/10/citrix-netscaler-post-exploitation.html",
       "title": "Citrix NetScaler Post-Exploitation Payload Creates Superuser, Maps Web Shell to CSS-Like URLs",
@@ -4542,9 +4507,75 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-29T15:45:56.813357+00:00",
       "brief_slug": "2026-12-29-1545-citrix-cloud-breach-education-saas-outage-check-supplier-access-and-rotate-crede"
+    },
+    "c31ad91e91a56981": {
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-29T22:12:53.316445+00:00",
+      "brief_slug": "2026-12-29-2212-today-s-sme-cyber-look-out-supplier-breaches-developer-supply-chain-risk-and-edg"
+    },
+    "61e898a4bad8cab8": {
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-29T22:12:53.316445+00:00",
+      "brief_slug": "2026-12-29-2212-today-s-sme-cyber-look-out-supplier-breaches-developer-supply-chain-risk-and-edg"
+    },
+    "de87d45eda48046e": {
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-29T22:12:53.316445+00:00",
+      "brief_slug": "2026-12-29-2212-today-s-sme-cyber-look-out-supplier-breaches-developer-supply-chain-risk-and-edg"
+    },
+    "2f3dff4861db88da": {
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-29T22:12:53.316445+00:00",
+      "brief_slug": "2026-12-29-2212-today-s-sme-cyber-look-out-supplier-breaches-developer-supply-chain-risk-and-edg"
+    },
+    "4421ce592d73d19d": {
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-29T22:12:53.316445+00:00",
+      "brief_slug": "2026-12-29-2212-today-s-sme-cyber-look-out-supplier-breaches-developer-supply-chain-risk-and-edg"
+    },
+    "d64f7e627609de26": {
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-29T22:12:53.316445+00:00",
+      "brief_slug": "2026-12-29-2212-today-s-sme-cyber-look-out-supplier-breaches-developer-supply-chain-risk-and-edg"
+    },
+    "f1b4936fcbbad5c8": {
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-29T22:12:53.316445+00:00",
+      "brief_slug": "2026-12-29-2212-today-s-sme-cyber-look-out-supplier-breaches-developer-supply-chain-risk-and-edg"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-29-2212-today-s-sme-cyber-look-out-supplier-breaches-developer-supply-chain-risk-and-edg",
+      "headline": "Today’s SME cyber look-out: supplier breaches, developer supply-chain risk, and edge device attacks",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams, credential theft and supply-chain tampering",
+      "published_at": "2026-12-29T22:12:53.316445+00:00",
+      "published_label": "Tuesday 29 December 2026, 22:12 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+        "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+        "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+        "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+        "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+        "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+      ]
+    },
     {
       "slug": "2026-12-29-1545-citrix-cloud-breach-education-saas-outage-check-supplier-access-and-rotate-crede",
       "headline": "Citrix cloud breach + education SaaS outage: check supplier access and rotate credentials",
@@ -6627,21 +6658,6 @@
         "https://www.bleepingcomputer.com/news/security/bitget-hacked-via-zero-day-in-third-party-security-products/",
         "https://thehackernews.com/2026/10/bitget-confirms-third-party-zero-day.html",
         "https://www.bleepingcomputer.com/news/microsoft/microsoft-enables-windows-settings-backup-by-default-for-orgs/"
-      ]
-    },
-    {
-      "slug": "2026-09-30-2148-today-s-smb-cyber-brief-phishing-using-remote-management-tools-ai-lures-and-leak",
-      "headline": "Today’s SMB Cyber Brief: Phishing using remote‑management tools, AI lures, and leaked logins",
-      "risk_level": "High",
-      "todays_lookout": "Phishing that installs remote-management tools + AI-themed malware lures",
-      "published_at": "2026-09-30T21:48:29.769454+01:00",
-      "published_label": "Wednesday 30 September 2026, 21:48 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/09/attackers-abuse-msp360-to-deploy.html",
-        "https://thehackernews.com/2026/09/attackers-abuse-chatgpt-custom-gpts-to.html",
-        "https://www.bleepingcomputer.com/news/security/over-543-000-valid-credentials-exposed-in-public-github-repositories/",
-        "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-pre-auth-rce-flaw-in-mikrotik-routeros/",
-        "https://thehackernews.com/2026/09/attackers-exploit-netscaler-flaw-for.html"
       ]
     }
   ]
