@@ -4556,9 +4556,59 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-29T22:12:53.316445+00:00",
       "brief_slug": "2026-12-29-2212-today-s-sme-cyber-look-out-supplier-breaches-developer-supply-chain-risk-and-edg"
+    },
+    "ffd98c4b9480cf0b": {
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-30T15:04:43.451433+00:00",
+      "brief_slug": "2026-12-30-1504-today-s-sme-cyber-lookout-fake-updates-stealing-passwords-supplier-breach-impers"
+    },
+    "66b76588d56088e3": {
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-30T15:04:43.451433+00:00",
+      "brief_slug": "2026-12-30-1504-today-s-sme-cyber-lookout-fake-updates-stealing-passwords-supplier-breach-impers"
+    },
+    "051b920a557d2ddd": {
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-30T15:04:43.451433+00:00",
+      "brief_slug": "2026-12-30-1504-today-s-sme-cyber-lookout-fake-updates-stealing-passwords-supplier-breach-impers"
+    },
+    "fcefd9a3dd7ae26d": {
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-30T15:04:43.451433+00:00",
+      "brief_slug": "2026-12-30-1504-today-s-sme-cyber-lookout-fake-updates-stealing-passwords-supplier-breach-impers"
+    },
+    "587a6d821979789c": {
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-30T15:04:43.451433+00:00",
+      "brief_slug": "2026-12-30-1504-today-s-sme-cyber-lookout-fake-updates-stealing-passwords-supplier-breach-impers"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-30-1504-today-s-sme-cyber-lookout-fake-updates-stealing-passwords-supplier-breach-impers",
+      "headline": "Today’s SME cyber lookout: fake updates stealing passwords + supplier breach impersonation risk",
+      "risk_level": "High",
+      "todays_lookout": "Password/session-stealing malware and supplier-incident impersonation scams",
+      "published_at": "2026-12-30T15:04:43.451433+00:00",
+      "published_label": "Wednesday 30 December 2026, 15:04 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+        "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+        "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+        "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+        "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+      ]
+    },
     {
       "slug": "2026-12-29-2212-today-s-sme-cyber-look-out-supplier-breaches-developer-supply-chain-risk-and-edg",
       "headline": "Today’s SME cyber look-out: supplier breaches, developer supply-chain risk, and edge device attacks",
