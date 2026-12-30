@@ -1,68 +1,5 @@
 {
   "seen_urls": {
-    "87574535fedc74f2": {
-      "url": "https://thehackernews.com/2026/10/citrix-netscaler-post-exploitation.html",
-      "title": "Citrix NetScaler Post-Exploitation Payload Creates Superuser, Maps Web Shell to CSS-Like URLs",
-      "source": "The Hacker News",
-      "seen_at": "2026-10-01T15:27:15.635235+01:00",
-      "brief_slug": "2026-10-01-1527-today-s-sme-cyber-look-out-supplier-incident-scams-internet-facing-gateway-risk"
-    },
-    "65e6681dca63920a": {
-      "url": "https://thehackernews.com/2026/10/metamask-security-incident-prompts-exit.html",
-      "title": "MetaMask Security Incident Prompts Exit of Affected Ethereum Validators",
-      "source": "The Hacker News",
-      "seen_at": "2026-10-01T15:27:15.635235+01:00",
-      "brief_slug": "2026-10-01-1527-today-s-sme-cyber-look-out-supplier-incident-scams-internet-facing-gateway-risk"
-    },
-    "a3f893b99aeb7d30": {
-      "url": "https://www.bleepingcomputer.com/news/security/metamask-discloses-security-incident-affecting-its-infrastructure/",
-      "title": "Metamask discloses security incident affecting its infrastructure",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-01T15:27:15.635235+01:00",
-      "brief_slug": "2026-10-01-1527-today-s-sme-cyber-look-out-supplier-incident-scams-internet-facing-gateway-risk"
-    },
-    "52ffe63dd45a7f65": {
-      "url": "https://www.bleepingcomputer.com/news/security/bitget-hacked-via-zero-day-in-third-party-security-products/",
-      "title": "Bitget hacked via zero-day in third-party security products",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-01T15:27:15.635235+01:00",
-      "brief_slug": "2026-10-01-1527-today-s-sme-cyber-look-out-supplier-incident-scams-internet-facing-gateway-risk"
-    },
-    "b4409a570832e0f9": {
-      "url": "https://thehackernews.com/2026/10/bitget-confirms-third-party-zero-day.html",
-      "title": "Bitget Confirms Third-Party Zero-Day Behind $387.5 Million Cryptocurrency Theft",
-      "source": "The Hacker News",
-      "seen_at": "2026-10-01T15:27:15.635235+01:00",
-      "brief_slug": "2026-10-01-1527-today-s-sme-cyber-look-out-supplier-incident-scams-internet-facing-gateway-risk"
-    },
-    "52279358df2a64a6": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-enables-windows-settings-backup-by-default-for-orgs/",
-      "title": "Microsoft enables Windows settings backup by default for orgs",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-01T15:27:15.635235+01:00",
-      "brief_slug": "2026-10-01-1527-today-s-sme-cyber-look-out-supplier-incident-scams-internet-facing-gateway-risk"
-    },
-    "624e1a7a08049095": {
-      "url": "https://www.bleepingcomputer.com/news/security/police-dismantle-killsec-ransomware-gang-allegedly-led-by-16-year-old/",
-      "title": "Police dismantle KillSec ransomware gang allegedly led by 16-year-old",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-01T22:01:17.971672+01:00",
-      "brief_slug": "2026-10-01-2201-ransomware-disruption-risk-continues-plus-self-healing-wordpress-backdoors-to-wa"
-    },
-    "1ba8da53d09e9934": {
-      "url": "https://thehackernews.com/2026/10/police-arrest-16-year-old-suspected-of.html",
-      "title": "Police Arrest 16-Year-Old Suspected of Running KillSec, Seize Ransomware Leak Site and Servers",
-      "source": "The Hacker News",
-      "seen_at": "2026-10-01T22:01:17.971672+01:00",
-      "brief_slug": "2026-10-01-2201-ransomware-disruption-risk-continues-plus-self-healing-wordpress-backdoors-to-wa"
-    },
-    "dcd4b62c704ac0a9": {
-      "url": "https://thehackernews.com/2026/10/wordpress-backdoor-rebuilds-itself.html",
-      "title": "WordPress Backdoor Rebuilds Itself After Cleanup Using Files, Database, and Shared Memory",
-      "source": "The Hacker News",
-      "seen_at": "2026-10-01T22:01:17.971672+01:00",
-      "brief_slug": "2026-10-01-2201-ransomware-disruption-risk-continues-plus-self-healing-wordpress-backdoors-to-wa"
-    },
     "8b472bb05c2f3c15": {
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-says-threat-actors-are-ahead-in-the-early-ai-race/",
       "title": "Microsoft says threat actors are ahead in the early AI race",
@@ -4591,9 +4528,43 @@
       "source": "BleepingComputer",
       "seen_at": "2026-12-30T15:04:43.451433+00:00",
       "brief_slug": "2026-12-30-1504-today-s-sme-cyber-lookout-fake-updates-stealing-passwords-supplier-breach-impers"
+    },
+    "57c79ee1ef3be58a": {
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-30T22:04:19.767992+00:00",
+      "brief_slug": "2026-12-30-2204-today-s-smb-cyber-lookout-fake-it-support-personalised-phishing-using-real-custo"
+    },
+    "629a24309f39db1d": {
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-30T22:04:19.767992+00:00",
+      "brief_slug": "2026-12-30-2204-today-s-smb-cyber-lookout-fake-it-support-personalised-phishing-using-real-custo"
+    },
+    "7a6fc91346725b66": {
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "seen_at": "2026-12-30T22:04:19.767992+00:00",
+      "brief_slug": "2026-12-30-2204-today-s-smb-cyber-lookout-fake-it-support-personalised-phishing-using-real-custo"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-30-2204-today-s-smb-cyber-lookout-fake-it-support-personalised-phishing-using-real-custo",
+      "headline": "Today’s SMB cyber lookout: fake IT support + personalised phishing using real customer data",
+      "risk_level": "High",
+      "todays_lookout": "Impersonation-led compromise (fake IT support) and highly personalised phishing using leaked/real data",
+      "published_at": "2026-12-30T22:04:19.767992+00:00",
+      "published_label": "Wednesday 30 December 2026, 22:04 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+        "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+        "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+      ]
+    },
     {
       "slug": "2026-12-30-1504-today-s-sme-cyber-lookout-fake-updates-stealing-passwords-supplier-breach-impers",
       "headline": "Today’s SME cyber lookout: fake updates stealing passwords + supplier breach impersonation risk",
@@ -6679,35 +6650,6 @@
         "https://cloud.google.com/blog/topics/threat-intelligence/vulnerability-discovery-and-exploitation-trends-in-the-ai-era/",
         "https://www.bleepingcomputer.com/news/security/autonomous-ai-agents-tried-to-hack-us-canadian-government-websites/",
         "https://thehackernews.com/2026/10/android-17-advanced-protection-locks.html"
-      ]
-    },
-    {
-      "slug": "2026-10-01-2201-ransomware-disruption-risk-continues-plus-self-healing-wordpress-backdoors-to-wa",
-      "headline": "Ransomware disruption risk continues, plus “self-healing” WordPress backdoors to watch for",
-      "risk_level": "Moderate",
-      "todays_lookout": "Ransomware disruption + website (WordPress) persistence after ‘cleanup’",
-      "published_at": "2026-10-01T22:01:17.971672+01:00",
-      "published_label": "Thursday 01 October 2026, 22:01 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/police-dismantle-killsec-ransomware-gang-allegedly-led-by-16-year-old/",
-        "https://thehackernews.com/2026/10/police-arrest-16-year-old-suspected-of.html",
-        "https://thehackernews.com/2026/10/wordpress-backdoor-rebuilds-itself.html"
-      ]
-    },
-    {
-      "slug": "2026-10-01-1527-today-s-sme-cyber-look-out-supplier-incident-scams-internet-facing-gateway-risk",
-      "headline": "Today’s SME cyber look-out: supplier incident scams + internet-facing gateway risk",
-      "risk_level": "High",
-      "todays_lookout": "Supplier/infrastructure incident scams and internet-facing remote access gateway compromise",
-      "published_at": "2026-10-01T15:27:15.635235+01:00",
-      "published_label": "Thursday 01 October 2026, 15:27 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/10/citrix-netscaler-post-exploitation.html",
-        "https://thehackernews.com/2026/10/metamask-security-incident-prompts-exit.html",
-        "https://www.bleepingcomputer.com/news/security/metamask-discloses-security-incident-affecting-its-infrastructure/",
-        "https://www.bleepingcomputer.com/news/security/bitget-hacked-via-zero-day-in-third-party-security-products/",
-        "https://thehackernews.com/2026/10/bitget-confirms-third-party-zero-day.html",
-        "https://www.bleepingcomputer.com/news/microsoft/microsoft-enables-windows-settings-backup-by-default-for-orgs/"
       ]
     }
   ]
