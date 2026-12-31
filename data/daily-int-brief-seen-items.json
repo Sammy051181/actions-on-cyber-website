@@ -1,26 +1,5 @@
 {
   "seen_urls": {
-    "1a019c2da70684a5": {
-      "url": "https://www.bleepingcomputer.com/news/security/frontline-education-data-breach-impacts-school-district-employees/",
-      "title": "Frontline Education breach exposes school district employee data",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-02T21:43:31.778369+01:00",
-      "brief_slug": "2026-10-02-2143-supplier-breach-sharepoint-led-ransomware-what-smes-should-watch-today"
-    },
-    "e611cb20ae49777d": {
-      "url": "https://www.bleepingcomputer.com/news/security/warlock-ransomware-breach-sharepoint-in-water-telecom-operator-attacks/",
-      "title": "Warlock ransomware breach SharePoint in water, telecom operator attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-02T21:43:31.778369+01:00",
-      "brief_slug": "2026-10-02-2143-supplier-breach-sharepoint-led-ransomware-what-smes-should-watch-today"
-    },
-    "2fb0abb39d719228": {
-      "url": "https://thehackernews.com/2026/10/antino-backdoor-uses-outlook-and.html",
-      "title": "Antino Backdoor Uses Outlook and OneDrive for C2 in China-Nexus Espionage Campaign",
-      "source": "The Hacker News",
-      "seen_at": "2026-10-02T21:43:31.778369+01:00",
-      "brief_slug": "2026-10-02-2143-supplier-breach-sharepoint-led-ransomware-what-smes-should-watch-today"
-    },
     "b8b4a1085f35e638": {
       "url": "https://www.bleepingcomputer.com/news/security/microsofts-x-account-hacked-in-crypto-token-pump-and-dump-scheme/",
       "title": "Microsoft’s X account hacked in crypto pump-and-dump scheme",
@@ -4542,9 +4521,59 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-31T15:16:29.517234+00:00",
       "brief_slug": "2026-12-31-1516-zoho-breach-expect-impersonation-and-account-takeover-follow-on-attempts"
+    },
+    "58bff2b7022783af": {
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-31T21:52:00.824989+00:00",
+      "brief_slug": "2026-12-31-2152-today-s-sme-cyber-look-out-breach-follow-up-phishing-msp-tooling-risk"
+    },
+    "561b229bfefdece7": {
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-31T21:52:00.824989+00:00",
+      "brief_slug": "2026-12-31-2152-today-s-sme-cyber-look-out-breach-follow-up-phishing-msp-tooling-risk"
+    },
+    "58c9aaacdb16caa3": {
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-31T21:52:00.824989+00:00",
+      "brief_slug": "2026-12-31-2152-today-s-sme-cyber-look-out-breach-follow-up-phishing-msp-tooling-risk"
+    },
+    "2dc73d200a53e785": {
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-31T21:52:00.824989+00:00",
+      "brief_slug": "2026-12-31-2152-today-s-sme-cyber-look-out-breach-follow-up-phishing-msp-tooling-risk"
+    },
+    "ba716f0bd7e73a89": {
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-31T21:52:00.824989+00:00",
+      "brief_slug": "2026-12-31-2152-today-s-sme-cyber-look-out-breach-follow-up-phishing-msp-tooling-risk"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-31-2152-today-s-sme-cyber-look-out-breach-follow-up-phishing-msp-tooling-risk",
+      "headline": "Today’s SME cyber look-out: “breach follow-up” phishing + MSP tooling risk",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams, stolen email lists, and MSP/PSA dependency risk",
+      "published_at": "2026-12-31T21:52:00.824989+00:00",
+      "published_label": "Thursday 31 December 2026, 21:52 UK time",
+      "source_urls": [
+        "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+        "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+        "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+        "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+        "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+      ]
+    },
     {
       "slug": "2026-12-31-1516-zoho-breach-expect-impersonation-and-account-takeover-follow-on-attempts",
       "headline": "Zoho breach: expect impersonation and account-takeover follow-on attempts",
@@ -6629,19 +6658,6 @@
         "https://thehackernews.com/2026/10/gitlab-patches-critical-self-hosted-ai.html",
         "https://www.bleepingcomputer.com/news/security/gitlab-warns-of-critical-rce-vulnerability-in-ai-gateway-service/",
         "https://www.bleepingcomputer.com/news/security/the-edr-blind-spot-3-ways-browser-attacks-evade-endpoint-telemetry/"
-      ]
-    },
-    {
-      "slug": "2026-10-02-2143-supplier-breach-sharepoint-led-ransomware-what-smes-should-watch-today",
-      "headline": "Supplier breach + SharePoint-led ransomware: what SMEs should watch today",
-      "risk_level": "High",
-      "todays_lookout": "Supplier incident scams and ransomware initial access via common business platforms",
-      "published_at": "2026-10-02T21:43:31.778369+01:00",
-      "published_label": "Friday 02 October 2026, 21:43 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/frontline-education-data-breach-impacts-school-district-employees/",
-        "https://www.bleepingcomputer.com/news/security/warlock-ransomware-breach-sharepoint-in-water-telecom-operator-attacks/",
-        "https://thehackernews.com/2026/10/antino-backdoor-uses-outlook-and.html"
       ]
     }
   ]
