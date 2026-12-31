@@ -1,33 +1,5 @@
 {
   "seen_urls": {
-    "8b472bb05c2f3c15": {
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-says-threat-actors-are-ahead-in-the-early-ai-race/",
-      "title": "Microsoft says threat actors are ahead in the early AI race",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-02T14:51:11.576821+01:00",
-      "brief_slug": "2026-10-02-1451-ai-assisted-scams-are-speeding-up-tighten-identity-checks-and-mobile-protections"
-    },
-    "ab41583e705d2644": {
-      "url": "https://cloud.google.com/blog/topics/threat-intelligence/vulnerability-discovery-and-exploitation-trends-in-the-ai-era/",
-      "title": "Vulnerability Discovery and Exploitation Trends in the AI Era",
-      "source": "Google Threat Intelligence",
-      "seen_at": "2026-10-02T14:51:11.576821+01:00",
-      "brief_slug": "2026-10-02-1451-ai-assisted-scams-are-speeding-up-tighten-identity-checks-and-mobile-protections"
-    },
-    "b2099d009ed00ab3": {
-      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-agents-tried-to-hack-us-canadian-government-websites/",
-      "title": "Autonomous AI agents tried to hack US, Canadian government websites",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-02T14:51:11.576821+01:00",
-      "brief_slug": "2026-10-02-1451-ai-assisted-scams-are-speeding-up-tighten-identity-checks-and-mobile-protections"
-    },
-    "e9bd716f670acca9": {
-      "url": "https://thehackernews.com/2026/10/android-17-advanced-protection-locks.html",
-      "title": "Android 17 Advanced Protection Locks Accessibility Services to Verified Accessibility Tools",
-      "source": "The Hacker News",
-      "seen_at": "2026-10-02T14:51:11.576821+01:00",
-      "brief_slug": "2026-10-02-1451-ai-assisted-scams-are-speeding-up-tighten-identity-checks-and-mobile-protections"
-    },
     "1a019c2da70684a5": {
       "url": "https://www.bleepingcomputer.com/news/security/frontline-education-data-breach-impacts-school-district-employees/",
       "title": "Frontline Education breach exposes school district employee data",
@@ -4549,9 +4521,43 @@
       "source": "CISA Cybersecurity Advisories",
       "seen_at": "2026-12-30T22:04:19.767992+00:00",
       "brief_slug": "2026-12-30-2204-today-s-smb-cyber-lookout-fake-it-support-personalised-phishing-using-real-custo"
+    },
+    "04d40ad366e0b0af": {
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-31T15:16:29.517234+00:00",
+      "brief_slug": "2026-12-31-1516-zoho-breach-expect-impersonation-and-account-takeover-follow-on-attempts"
+    },
+    "016367f8df8f297f": {
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "source": "BleepingComputer",
+      "seen_at": "2026-12-31T15:16:29.517234+00:00",
+      "brief_slug": "2026-12-31-1516-zoho-breach-expect-impersonation-and-account-takeover-follow-on-attempts"
+    },
+    "03d57a6186f15125": {
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "source": "The Hacker News",
+      "seen_at": "2026-12-31T15:16:29.517234+00:00",
+      "brief_slug": "2026-12-31-1516-zoho-breach-expect-impersonation-and-account-takeover-follow-on-attempts"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2026-12-31-1516-zoho-breach-expect-impersonation-and-account-takeover-follow-on-attempts",
+      "headline": "Zoho breach: expect impersonation and account-takeover follow-on attempts",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams and account takeover attempts (Zoho)",
+      "published_at": "2026-12-31T15:16:29.517234+00:00",
+      "published_label": "Thursday 31 December 2026, 15:16 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+        "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+        "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+      ]
+    },
     {
       "slug": "2026-12-30-2204-today-s-smb-cyber-lookout-fake-it-support-personalised-phishing-using-real-custo",
       "headline": "Today’s SMB cyber lookout: fake IT support + personalised phishing using real customer data",
@@ -6636,20 +6642,6 @@
         "https://www.bleepingcomputer.com/news/security/frontline-education-data-breach-impacts-school-district-employees/",
         "https://www.bleepingcomputer.com/news/security/warlock-ransomware-breach-sharepoint-in-water-telecom-operator-attacks/",
         "https://thehackernews.com/2026/10/antino-backdoor-uses-outlook-and.html"
-      ]
-    },
-    {
-      "slug": "2026-10-02-1451-ai-assisted-scams-are-speeding-up-tighten-identity-checks-and-mobile-protections",
-      "headline": "AI-assisted scams are speeding up: tighten identity checks and mobile protections",
-      "risk_level": "Moderate",
-      "todays_lookout": "AI-boosted phishing and faster attacker follow-through (especially around identity and mobile devices)",
-      "published_at": "2026-10-02T14:51:11.576821+01:00",
-      "published_label": "Friday 02 October 2026, 14:51 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/microsoft-says-threat-actors-are-ahead-in-the-early-ai-race/",
-        "https://cloud.google.com/blog/topics/threat-intelligence/vulnerability-discovery-and-exploitation-trends-in-the-ai-era/",
-        "https://www.bleepingcomputer.com/news/security/autonomous-ai-agents-tried-to-hack-us-canadian-government-websites/",
-        "https://thehackernews.com/2026/10/android-17-advanced-protection-locks.html"
       ]
     }
   ]
