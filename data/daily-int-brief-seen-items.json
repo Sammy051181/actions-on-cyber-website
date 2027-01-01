@@ -1,33 +1,5 @@
 {
   "seen_urls": {
-    "d5d7c3b1775bb907": {
-      "url": "https://thehackernews.com/2026/10/warlock-exploits-sharepoint-flaws-to.html",
-      "title": "Warlock Exploits SharePoint Flaws to Disable Security Tools and Deploy Ransomware",
-      "source": "The Hacker News",
-      "seen_at": "2026-10-03T20:13:01.070702+01:00",
-      "brief_slug": "2026-10-03-2013-weekend-watch-sharepoint-driven-ransomware-activity-and-fortimail-zero-day-explo"
-    },
-    "b4ba5b4eb39d7246": {
-      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimail-flaw-exploited-in-zero-day-attacks/",
-      "title": "Fortinet warns of critical FortiMail flaw exploited in zero-day attacks",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-03T20:13:01.070702+01:00",
-      "brief_slug": "2026-10-03-2013-weekend-watch-sharepoint-driven-ransomware-activity-and-fortimail-zero-day-explo"
-    },
-    "da984ff8e8ff4eb9": {
-      "url": "https://thehackernews.com/2026/10/critical-fortimail-zero-day-flaw.html",
-      "title": "Critical FortiMail Zero-Day Flaw Exploited in Attacks Allows Unauthenticated Arbitrary File Writes",
-      "source": "The Hacker News",
-      "seen_at": "2026-10-03T20:13:01.070702+01:00",
-      "brief_slug": "2026-10-03-2013-weekend-watch-sharepoint-driven-ransomware-activity-and-fortimail-zero-day-explo"
-    },
-    "c24f61f66f613431": {
-      "url": "https://www.bleepingcomputer.com/news/security/danish-university-dtu-breach-exposes-data-of-up-to-200-000-people/",
-      "title": "Danish university DTU breach exposes data of up to 200,000 people",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-03T20:13:01.070702+01:00",
-      "brief_slug": "2026-10-03-2013-weekend-watch-sharepoint-driven-ransomware-activity-and-fortimail-zero-day-explo"
-    },
     "aac5cc1a7d26e13f": {
       "url": "https://thehackernews.com/2026/10/china-aligned-ta419-targets-us-ai.html",
       "title": "China-Aligned TA419 Targets U.S. AI Policy Experts With Microsoft AitM Phishing",
@@ -4556,9 +4528,59 @@
       "source": "The Hacker News",
       "seen_at": "2027-01-01T15:48:31.519270+00:00",
       "brief_slug": "2027-01-01-1548-today-s-sme-cyber-look-out-supplier-saas-incidents-and-msp-tool-exploitation"
+    },
+    "dfc2bca2489a669a": {
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "source": "The Hacker News",
+      "seen_at": "2027-01-01T22:15:03.511034+00:00",
+      "brief_slug": "2027-01-01-2215-today-s-sme-cyber-look-out-supplier-breach-fallout-actively-exploited-business-p"
+    },
+    "31ef4a9a04c132ab": {
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "source": "The Hacker News",
+      "seen_at": "2027-01-01T22:15:03.511034+00:00",
+      "brief_slug": "2027-01-01-2215-today-s-sme-cyber-look-out-supplier-breach-fallout-actively-exploited-business-p"
+    },
+    "c0218c2005577d25": {
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "seen_at": "2027-01-01T22:15:03.511034+00:00",
+      "brief_slug": "2027-01-01-2215-today-s-sme-cyber-look-out-supplier-breach-fallout-actively-exploited-business-p"
+    },
+    "96c37ed15d188963": {
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "source": "BleepingComputer",
+      "seen_at": "2027-01-01T22:15:03.511034+00:00",
+      "brief_slug": "2027-01-01-2215-today-s-sme-cyber-look-out-supplier-breach-fallout-actively-exploited-business-p"
+    },
+    "11c38d95ae146e62": {
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "source": "The Hacker News",
+      "seen_at": "2027-01-01T22:15:03.511034+00:00",
+      "brief_slug": "2027-01-01-2215-today-s-sme-cyber-look-out-supplier-breach-fallout-actively-exploited-business-p"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2027-01-01-2215-today-s-sme-cyber-look-out-supplier-breach-fallout-actively-exploited-business-p",
+      "headline": "Today’s SME cyber look-out: supplier breach fallout, actively exploited business platforms, and iPhone session hijacks",
+      "risk_level": "High",
+      "todays_lookout": "Supplier incident scams + account hijack and remote access risk",
+      "published_at": "2027-01-01T22:15:03.511034+00:00",
+      "published_label": "Friday 01 January 2027, 22:15 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+        "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+        "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+      ]
+    },
     {
       "slug": "2027-01-01-1548-today-s-sme-cyber-look-out-supplier-saas-incidents-and-msp-tool-exploitation",
       "headline": "Today’s SME cyber look-out: supplier SaaS incidents and MSP tool exploitation",
@@ -6644,20 +6666,6 @@
         "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropic-asks-claude-users-to-share-voice-data-for-ai-model-training/",
         "https://www.bleepingcomputer.com/news/google/google-gemini-could-soon-get-full-access-to-your-macs-files-apps-and-the-web/",
         "https://thehackernews.com/2026/10/dell-csm-flaws-enable-unauthenticated.html"
-      ]
-    },
-    {
-      "slug": "2026-10-03-2013-weekend-watch-sharepoint-driven-ransomware-activity-and-fortimail-zero-day-explo",
-      "headline": "Weekend watch: SharePoint-driven ransomware activity and FortiMail zero-day exploitation",
-      "risk_level": "High",
-      "todays_lookout": "Ransomware entry via internet-facing services + follow-on phishing using breach and IT reset themes",
-      "published_at": "2026-10-03T20:13:01.070702+01:00",
-      "published_label": "Saturday 03 October 2026, 20:13 UK time",
-      "source_urls": [
-        "https://thehackernews.com/2026/10/warlock-exploits-sharepoint-flaws-to.html",
-        "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimail-flaw-exploited-in-zero-day-attacks/",
-        "https://thehackernews.com/2026/10/critical-fortimail-zero-day-flaw.html",
-        "https://www.bleepingcomputer.com/news/security/danish-university-dtu-breach-exposes-data-of-up-to-200-000-people/"
       ]
     }
   ]
