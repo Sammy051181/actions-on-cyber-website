@@ -1,33 +1,5 @@
 {
   "seen_urls": {
-    "b8b4a1085f35e638": {
-      "url": "https://www.bleepingcomputer.com/news/security/microsofts-x-account-hacked-in-crypto-token-pump-and-dump-scheme/",
-      "title": "Microsoft’s X account hacked in crypto pump-and-dump scheme",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-03T13:32:52.021929+01:00",
-      "brief_slug": "2026-10-03-1332-weekend-watch-social-account-takeovers-self-hosted-ai-service-risk"
-    },
-    "5ef20bc514671882": {
-      "url": "https://thehackernews.com/2026/10/gitlab-patches-critical-self-hosted-ai.html",
-      "title": "GitLab Patches Critical 9.9 AI Gateway Flaw Allowing Command Execution on Self-Hosted Servers",
-      "source": "The Hacker News",
-      "seen_at": "2026-10-03T13:32:52.021929+01:00",
-      "brief_slug": "2026-10-03-1332-weekend-watch-social-account-takeovers-self-hosted-ai-service-risk"
-    },
-    "9814dffcb60cd9ff": {
-      "url": "https://www.bleepingcomputer.com/news/security/gitlab-warns-of-critical-rce-vulnerability-in-ai-gateway-service/",
-      "title": "GitLab warns of critical RCE vulnerability in AI Gateway service",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-03T13:32:52.021929+01:00",
-      "brief_slug": "2026-10-03-1332-weekend-watch-social-account-takeovers-self-hosted-ai-service-risk"
-    },
-    "f4b6d95f5f5a5e70": {
-      "url": "https://www.bleepingcomputer.com/news/security/the-edr-blind-spot-3-ways-browser-attacks-evade-endpoint-telemetry/",
-      "title": "The EDR blind spot: 3 ways browser attacks evade endpoint telemetry",
-      "source": "BleepingComputer",
-      "seen_at": "2026-10-03T13:32:52.021929+01:00",
-      "brief_slug": "2026-10-03-1332-weekend-watch-social-account-takeovers-self-hosted-ai-service-risk"
-    },
     "d5d7c3b1775bb907": {
       "url": "https://thehackernews.com/2026/10/warlock-exploits-sharepoint-flaws-to.html",
       "title": "Warlock Exploits SharePoint Flaws to Disable Security Tools and Deploy Ransomware",
@@ -4556,9 +4528,51 @@
       "source": "The Hacker News",
       "seen_at": "2026-12-31T21:52:00.824989+00:00",
       "brief_slug": "2026-12-31-2152-today-s-sme-cyber-look-out-breach-follow-up-phishing-msp-tooling-risk"
+    },
+    "64e59c38ea92d225": {
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "source": "The Hacker News",
+      "seen_at": "2027-01-01T15:48:31.519270+00:00",
+      "brief_slug": "2027-01-01-1548-today-s-sme-cyber-look-out-supplier-saas-incidents-and-msp-tool-exploitation"
+    },
+    "98d3e29258be9eec": {
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "source": "The Hacker News",
+      "seen_at": "2027-01-01T15:48:31.519270+00:00",
+      "brief_slug": "2027-01-01-1548-today-s-sme-cyber-look-out-supplier-saas-incidents-and-msp-tool-exploitation"
+    },
+    "2af8dee2903e13a3": {
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "source": "The Hacker News",
+      "seen_at": "2027-01-01T15:48:31.519270+00:00",
+      "brief_slug": "2027-01-01-1548-today-s-sme-cyber-look-out-supplier-saas-incidents-and-msp-tool-exploitation"
+    },
+    "be7ca6734dad1b28": {
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "source": "The Hacker News",
+      "seen_at": "2027-01-01T15:48:31.519270+00:00",
+      "brief_slug": "2027-01-01-1548-today-s-sme-cyber-look-out-supplier-saas-incidents-and-msp-tool-exploitation"
     }
   },
   "published_briefs": [
+    {
+      "slug": "2027-01-01-1548-today-s-sme-cyber-look-out-supplier-saas-incidents-and-msp-tool-exploitation",
+      "headline": "Today’s SME cyber look-out: supplier SaaS incidents and MSP tool exploitation",
+      "risk_level": "High",
+      "todays_lookout": "Supplier/SaaS incident scams and exposed integrations (Zapier/Foxit/AI tools) plus MSP platform exploitation risk",
+      "published_at": "2027-01-01T15:48:31.519270+00:00",
+      "published_label": "Friday 01 January 2027, 15:48 UK time",
+      "source_urls": [
+        "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+        "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+        "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+      ]
+    },
     {
       "slug": "2026-12-31-2152-today-s-sme-cyber-look-out-breach-follow-up-phishing-msp-tooling-risk",
       "headline": "Today’s SME cyber look-out: “breach follow-up” phishing + MSP tooling risk",
@@ -6644,20 +6658,6 @@
         "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimail-flaw-exploited-in-zero-day-attacks/",
         "https://thehackernews.com/2026/10/critical-fortimail-zero-day-flaw.html",
         "https://www.bleepingcomputer.com/news/security/danish-university-dtu-breach-exposes-data-of-up-to-200-000-people/"
-      ]
-    },
-    {
-      "slug": "2026-10-03-1332-weekend-watch-social-account-takeovers-self-hosted-ai-service-risk",
-      "headline": "Weekend watch: social account takeovers + self-hosted AI service risk",
-      "risk_level": "Moderate",
-      "todays_lookout": "Account takeover scams and supplier/self-hosted SaaS dependency risk",
-      "published_at": "2026-10-03T13:32:52.021929+01:00",
-      "published_label": "Saturday 03 October 2026, 13:32 UK time",
-      "source_urls": [
-        "https://www.bleepingcomputer.com/news/security/microsofts-x-account-hacked-in-crypto-token-pump-and-dump-scheme/",
-        "https://thehackernews.com/2026/10/gitlab-patches-critical-self-hosted-ai.html",
-        "https://www.bleepingcomputer.com/news/security/gitlab-warns-of-critical-rce-vulnerability-in-ai-gateway-service/",
-        "https://www.bleepingcomputer.com/news/security/the-edr-blind-spot-3-ways-browser-attacks-evade-endpoint-telemetry/"
       ]
     }
   ]
